@@ -1,0 +1,18 @@
+/* Bundled fonts for every PDF theme: OFL-licensed Google Fonts, static TTFs (licences next to
+   each family as OFL.txt). Paths are relative to static/, the PDF's base URL; the Streamlit
+   app serves the same files from app/static/fonts/.
+   Barlow Condensed — display headlines · Barlow — text and labels · Instrument Serif — AI interpretation. */
+
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; font-style: normal; src: url("fonts/barlowcondensed/BarlowCondensed-Bold.ttf"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 800; font-style: normal; src: url("fonts/barlowcondensed/BarlowCondensed-ExtraBold.ttf"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 900; font-style: normal; src: url("fonts/barlowcondensed/BarlowCondensed-Black.ttf"); }
+
+@font-face { font-family: "Barlow"; font-weight: 400; font-style: normal; src: url("fonts/barlow/Barlow-Regular.ttf"); }
+@font-face { font-family: "Barlow"; font-weight: 400; font-style: italic; src: url("fonts/barlow/Barlow-Italic.ttf"); }
+@font-face { font-family: "Barlow"; font-weight: 500; font-style: normal; src: url("fonts/barlow/Barlow-Medium.ttf"); }
+@font-face { font-family: "Barlow"; font-weight: 600; font-style: normal; src: url("fonts/barlow/Barlow-SemiBold.ttf"); }
+@font-face { font-family: "Barlow"; font-weight: 700; font-style: normal; src: url("fonts/barlow/Barlow-Bold.ttf"); }
+@font-face { font-family: "Barlow"; font-weight: 800; font-style: normal; src: url("fonts/barlow/Barlow-ExtraBold.ttf"); }
+
+@font-face { font-family: "Instrument Serif"; font-weight: 400; font-style: normal; src: url("fonts/instrumentserif/InstrumentSerif-Regular.ttf"); }
+@font-face { font-family: "Instrument Serif"; font-weight: 400; font-style: italic; src: url("fonts/instrumentserif/InstrumentSerif-Italic.ttf"); }

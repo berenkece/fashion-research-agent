@@ -1,0 +1,780 @@
+{
+  "key": "0ede8eea699349f1",
+  "label": "Jonathan Anderson at Loewe",
+  "saved_at": "2026-12-08T08:15:45.450543Z",
+  "query": {
+    "raw_query": "Jonathan Anderson at Loewe",
+    "intent": "brand_director_era",
+    "targets": [
+      {
+        "brand": "Loewe",
+        "director": "Jonathan Anderson",
+        "season_type": null,
+        "season_candidates": [],
+        "season_year": null,
+        "line": null,
+        "collection_name": null,
+        "year_from": null,
+        "year_to": null,
+        "resolved_director_ids": [
+          "jonathan-anderson"
+        ],
+        "resolution_outcome": "resolved",
+        "resolution_notes": [
+          "Jonathan Anderson: 2013–2025 (womenswear_rtw, menswear, pre_collection)"
+        ]
+      }
+    ],
+    "topic": null,
+    "comparison_axes": [],
+    "as_of_date": "2026-12-08",
+    "season_context": null,
+    "parse_notes": []
+  },
+  "report": {
+    "title": "Loewe · Jonathan Anderson",
+    "intent": "brand_director_era",
+    "header": {
+      "kind_label": "House under a designer",
+      "headline": "Jonathan Anderson",
+      "subtitle": "at Loewe 2013–2025",
+      "status": null,
+      "status_note": null,
+      "context_label": null,
+      "context_values": [],
+      "key_facts": [],
+      "timeline": [],
+      "tenures": [
+        {
+          "label": "Jonathan Anderson",
+          "years": "2013–2025",
+          "year_from": 2013,
+          "year_to": 2025,
+          "lines": [
+            "Womenswear ready-to-wear",
+            "Menswear",
+            "Pre-collections"
+          ]
+        }
+      ],
+      "sides": [],
+      "uneven": false
+    },
+    "raw_query": "Jonathan Anderson at Loewe",
+    "as_of_date": "2026-12-08",
+    "notices": [],
+    "sections": [
+      {
+        "title": "Period overview",
+        "claims": [
+          {
+            "text": "Under Jonathan Anderson, Loewe became known for turning craft, art references and accessories into a distinct modern fashion language.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S14",
+              "S25",
+              "S26"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Visual Research",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Inspirations & point of view",
+        "claims": [
+          {
+            "text": "Anderson’s Loewe work drew repeatedly on art history and contemporary art, including painters, photographers, sculptors and designers, as a recurring source of inspiration.",
+            "kind": "fact",
+            "source_ids": [
+              "S12",
+              "S13",
+              "S17",
+              "S18"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "For the spring 2025 collection, Anderson described the idea as “radical reduction,” stripping the clothes back while keeping imagination, whimsy and craft.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S5",
+              "S9"
+            ],
+            "status": "verified",
+            "origin": "web",
+            "attribution": "designer",
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "Jonathan Anderson’s Loewe is read as a practice repeatedly fed by art history and contemporary art, drawing on painters, photographers, sculptors and designers as a continuing imaginative framework. Within that broader outlook, Anderson described spring 2025 in terms of radical reduction: paring clothes back while preserving whimsy, imagination and craft, which suggests a point of view built on tension between restraint and invention.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S12",
+              "S13",
+              "S17",
+              "S18",
+              "S5",
+              "S9"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Design language of the period",
+        "claims": [
+          {
+            "text": "Across the period, Loewe’s design language centered on sculptural, often geometric silhouettes, with craft and material experimentation remaining constant.",
+            "kind": "fact",
+            "source_ids": [
+              "S12",
+              "S15",
+              "S21",
+              "S24"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "Across Anderson’s tenure, Loewe developed a design language centered on sculptural, often geometric silhouettes, with craft and material experimentation acting as the constant through line. That vocabulary appears in the period’s shifts of scale and construction, from shrunken or supersized silhouettes in spring 2023 to spring 2025’s hoop dresses, weighted hems and delicate cage structures, while spring 2024’s balance of classic and eccentric daywear shows how the house translated experimentation into more everyday categories.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S12",
+              "S15",
+              "S21",
+              "S24",
+              "S5",
+              "S9",
+              "S8"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Key collections",
+        "claims": [
+          {
+            "text": "The spring 2025 ready-to-wear show featured hoop dresses with weighted hems, silk georgette over delicate cages, and styling that included mirrored aviator frames and padded high-top sneakers.",
+            "kind": "fact",
+            "source_ids": [
+              "S5",
+              "S9"
+            ],
+            "status": "verified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "The spring 2024 ready-to-wear collection focused on daywear that balanced classic and eccentric elements.",
+            "kind": "fact",
+            "source_ids": [
+              "S8"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "The women’s spring 2023 ready-to-wear collection was built around either shrunken or supersized silhouettes.",
+            "kind": "fact",
+            "source_ids": [
+              "S8"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "The fall 2025 ready-to-wear show was staged in a sprawling palatial mansion filled with surreal fruit installations, underscoring Anderson’s cultural intelligence and theatrical approach to presentation.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S7"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Perspectives",
+        "claims": [
+          {
+            "text": "Critics described Anderson’s Loewe as a “designer’s designer” practice defined by exacting silhouettes, far-flung cultural references and strong concepts.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S5"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          },
+          {
+            "text": "WWD said Anderson’s fall 2023 work kept reducing fashion to its bluntest elements while still remaining a stunner.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S8"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "In fashion discourse, Anderson’s Loewe came to stand for a distinct modern language that fused craft, art reference and accessories, giving the house a particularly recognizable position. Critics often framed it as a designer’s-designer body of work, valued for exacting silhouettes, expansive cultural references and strong concepts; readings of the collections also emphasized a drive to reduce fashion to blunt essentials without losing visual force.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S14",
+              "S25",
+              "S26",
+              "S5",
+              "S8"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Industry context",
+        "claims": [
+          {
+            "text": "Loewe’s 2024 activity included the Crafted World exhibition in Shanghai and sponsorship of the Metropolitan Museum of Art’s spring 2024 Costume Institute exhibition.",
+            "kind": "fact",
+            "source_ids": [
+              "S22"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Who led the house",
+        "claims": [
+          {
+            "text": "Jonathan Anderson: 2013–2025 (womenswear ready-to-wear, menswear, pre-collections).",
+            "kind": "fact",
+            "source_ids": [
+              "S11"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Jonathan Anderson stepped down from Loewe in March 2025.",
+            "kind": "fact",
+            "source_ids": [
+              "S11",
+              "S22"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Gaps & Conflicts",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "References",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      }
+    ],
+    "comparison": null,
+    "sources": [
+      {
+        "source_id": "S1",
+        "collection_id": null,
+        "title": "The winner of the LOEWE FOUNDATION Craft Prize 2019 is…",
+        "publisher": "Loewe",
+        "url": "https://craftprize.loewe.com/en/craftprize2019",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S2",
+        "collection_id": null,
+        "title": "LOEWE Craft Prize 2017",
+        "publisher": "Loewe",
+        "url": "https://craftprize.loewe.com/en/craftprize2017",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S3",
+        "collection_id": null,
+        "title": "Winner of the LOEWE FOUNDATION Craft Prize 2022",
+        "publisher": "Loewe",
+        "url": "https://craftprize.loewe.com/en/craftprize2022",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S4",
+        "collection_id": null,
+        "title": "LOEWE Craft Prize 2018",
+        "publisher": "Loewe",
+        "url": "https://craftprize.loewe.com/en/craftprize2018",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S5",
+        "collection_id": null,
+        "title": "Loewe Spring 2025 Ready-to-Wear Runway, Fashion Show & Collection Review: Hoop Dresses Are Thrust Into the 21st Century.",
+        "publisher": "WWD",
+        "url": "https://wwd.com/runway/spring-2025/paris/loewe/review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S6",
+        "collection_id": null,
+        "title": "New creative directors - LOEWE",
+        "publisher": "Loewe",
+        "url": "https://www.loewe.com/usa/en/pd/stories/new-creative-directors.html",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S7",
+        "collection_id": null,
+        "title": "Loewe Fall 2025 Ready to Wear Runway, Fashion Show & Collection Review",
+        "publisher": "WWD",
+        "url": "https://wwd.com/runway/fall-2025/paris/loewe/review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S8",
+        "collection_id": null,
+        "title": "Loewe",
+        "publisher": "WWD",
+        "url": "https://wwd.com/fashion-shows-reviews/fashion-designer/loewe",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S9",
+        "collection_id": null,
+        "title": "Loewe Spring 2025 Review: Radical Reduction",
+        "publisher": "ELLE",
+        "url": "https://www.elle.com/runway/a62267723/loewe-spring-2025-review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S10",
+        "collection_id": null,
+        "title": "Loewe Spring 2027 Review: New England Sportswear Meets Spanish Drama",
+        "publisher": "ELLE",
+        "url": "https://www.elle.com/runway/a73992653/loewe-spring-2027-review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S11",
+        "collection_id": null,
+        "title": "Jonathan Anderson (fashion designer)",
+        "publisher": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Jonathan_Anderson_(fashion_designer)",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S12",
+        "collection_id": null,
+        "title": "Tracing Jonathan Anderson’s Loewe legacy – HERO",
+        "publisher": "hero-magazine.com",
+        "url": "https://hero-magazine.com/article/275862/tracing-jonathan-andersons-loewe-legacy",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S13",
+        "collection_id": null,
+        "title": "LOEWE AND HIS RELATIONSHIP WITH ART",
+        "publisher": "magazine-acumen.com",
+        "url": "https://magazine-acumen.com/en/Fashion/Loewe-and-his-relationship-with-art",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S14",
+        "collection_id": null,
+        "title": "Jonathan Anderson leaves Loewe",
+        "publisher": "drapersonline.com",
+        "url": "https://www.drapersonline.com/news/jonathan-anderson-leaves-loewe",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S15",
+        "collection_id": null,
+        "title": "Jonathan Anderson’s Best Fashion Moments Over The Years",
+        "publisher": "coveteur.com",
+        "url": "https://coveteur.com/best-jonathan-anderson-fashion-moments",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S16",
+        "collection_id": null,
+        "title": "Jonathan Anderson: How a Buried-Reference Craft Methodology Built the 2020s Loewe Operation - The Cut Index",
+        "publisher": "thecutindex.com",
+        "url": "https://thecutindex.com/jonathan-anderson-how-a-buried-reference-craft-methodology-built-the-2020s-loewe-operation",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S17",
+        "collection_id": null,
+        "title": "Discover the artistic references behind Jonathan Anderson’s new Loewe Campaign – HERO",
+        "publisher": "hero-magazine.com",
+        "url": "https://hero-magazine.com/article/224557/discover-the-artistic-references-behind-jonathan-andersons-new-loewe-campaign",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S18",
+        "collection_id": null,
+        "title": "Loewe Under Jonathan Anderson: Art Meets Leather – SELVANE",
+        "publisher": "selvane.co",
+        "url": "https://www.selvane.co/es/blogs/knowledge/loewe-under-jonathan-anderson-art-meets-leather",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S19",
+        "collection_id": null,
+        "title": "THE LOEWE BAGS BY JONATHAN ANDERSON | OTTODISANPIETRO",
+        "publisher": "ottodisanpietro.com",
+        "url": "https://ottodisanpietro.com/blogs/editorial/the-loewe-bags-by-jonathan-anderson",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S20",
+        "collection_id": null,
+        "title": "LOEWE: History, Designers, Bags, Shoes and Sizing",
+        "publisher": "vetirapp.com",
+        "url": "https://www.vetirapp.com/designers/loewe",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S21",
+        "collection_id": null,
+        "title": "A Love Letter to Jonathan Anderson’s Loewe: The Imaginative, The Impra – Le Mill",
+        "publisher": "lemillindia.com",
+        "url": "https://lemillindia.com/blogs/journal/a-love-letter-to-jonathan-andersons-loewe",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S22",
+        "collection_id": null,
+        "title": "Loewe (fashion brand)",
+        "publisher": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Loewe_(fashion_brand)",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S23",
+        "collection_id": null,
+        "title": "Dior Doesn’t Belong to Jonathan Anderson",
+        "publisher": "thefashionnotebook.substack.com",
+        "url": "https://thefashionnotebook.substack.com/p/dior-doesnt-belong-to-jonathan-anderson",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S24",
+        "collection_id": null,
+        "title": "Loewe: A Jonathan Anderson Retrospective - Academy by FASHIONPHILE",
+        "publisher": "fashionphile.com",
+        "url": "https://www.fashionphile.com/blogs/academy/loewe-a-jonathan-anderson-retrospective",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S25",
+        "collection_id": null,
+        "title": "Loewe Says Farewell to Jonathan Anderson After 11 Years | PAVE ...",
+        "publisher": "pavelook.com",
+        "url": "https://pavelook.com/post/loewe-says-farewell-to-jonathan-anderson-after-11-years",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      },
+      {
+        "source_id": "S26",
+        "collection_id": null,
+        "title": "Design Research: Loewe at 180 - Le Cime Journal",
+        "publisher": "lecime.substack.com",
+        "url": "https://lecime.substack.com/p/design-research-loewe-at-180",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:45.438893Z"
+      }
+    ],
+    "context_sources": [],
+    "images": [
+      {
+        "image_id": "I1",
+        "collection_id": null,
+        "image_url": "http://assets.vogue.com/photos/67b7627270d5e8d63eed7fc8/master/pass/JONATHANANDE-VOGUEB-20225-STORY.jpg",
+        "source_url": "https://www.vogue.com/article/who-is-the-next-jonathan-anderson",
+        "caption": "Jonathan Anderson — Who is the next Jonathan Anderson? | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Jonathan Anderson",
+        "subject": "Jonathan Anderson",
+        "target": "Loewe · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Who is the next Jonathan Anderson? | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I2",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/66f6ac924110e85248dc2d62/master/w_2560%2Cc_limit/00001-loewe-spring-2025-ready-to-wear-credit-gorunway.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/loewe",
+        "caption": "Loewe Spring/Summer 2025 — Loewe Spring 2025 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Loewe Spring/Summer 2025",
+        "subject": "Loewe Spring/Summer 2025",
+        "target": "Loewe · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Loewe Spring 2025 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I3",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/66f6ac99451e29a2d0490925/master/w_2560%2Cc_limit/00006-loewe-spring-2025-ready-to-wear-credit-gorunway.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/loewe",
+        "caption": "Loewe Spring/Summer 2025 — Loewe Spring 2025 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Loewe Spring/Summer 2025",
+        "subject": "Loewe Spring/Summer 2025",
+        "target": "Loewe · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Loewe Spring 2025 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I4",
+        "collection_id": null,
+        "image_url": "https://wwd.com/wp-content/uploads/2025/03/loewe-fall-25-r-ho-001.jpeg?w=1280",
+        "source_url": "https://wwd.com/fashion-news/shows-reviews/gallery/loewe-fall-2025-ready-to-wear-collection-1237038962/",
+        "caption": "Loewe Fall/Winter 2025 — Loewe Fall 2025 Ready-to-Wear Runway, Fashion Show & Collection Review  [PHOTOS] The",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (WWD) names Loewe Fall/Winter 2025",
+        "subject": "Loewe Fall/Winter 2025",
+        "target": "Loewe · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Loewe Fall 2025 Ready-to-Wear Runway, Fashion Show & Collection Review  [PHOTOS] The",
+        "source_publisher": "WWD",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I5",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/67cf391fb674750f93aa4711/master/w_2560%2Cc_limit/00008-loewe-fall-2025-ready-to-wear-credit-brand.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2025-ready-to-wear/loewe",
+        "caption": "Loewe Fall/Winter 2025 — Loewe Fall 2025 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Loewe Fall/Winter 2025",
+        "subject": "Loewe Fall/Winter 2025",
+        "target": "Loewe · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Loewe Fall 2025 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I6",
+        "collection_id": null,
+        "image_url": "https://wwd.com/wp-content/uploads/2023/09/loewe-rtw-spring-24-pfw-0001.jpg",
+        "source_url": "https://wwd.com/runway/spring-2024/paris/loewe/review/",
+        "caption": "Loewe Spring/Summer 2024 — Loewe Took High-waisted Pants to New Extremes for Spring 2024",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (WWD) names Loewe Spring/Summer 2024",
+        "subject": "Loewe Spring/Summer 2024",
+        "target": "Loewe · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Loewe Took High-waisted Pants to New Extremes for Spring 2024",
+        "source_publisher": "WWD",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I7",
+        "collection_id": null,
+        "image_url": "https://cdn.mos.cms.futurecdn.net/taXxSxMepUYYaH4mShnHun.jpg",
+        "source_url": "https://www.whowhatwear.com/fashion/runway/loewe-paris-fashion-week-spring-summer-2025",
+        "caption": "Loewe Spring/Summer 2025 — 5 Ways Loewe's Spring 2025 Show Spoke to Us | Who What Wear",
+        "verification_status": "unverified",
+        "verification_reason": "source page is tier 3 (whowhatwear.com)",
+        "subject": "Loewe Spring/Summer 2025",
+        "target": "Loewe · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "5 Ways Loewe's Spring 2025 Show Spoke to Us | Who What Wear",
+        "source_publisher": "whowhatwear.com",
+        "source_tier": 3
+      },
+      {
+        "image_id": "I8",
+        "collection_id": null,
+        "image_url": "https://cdn.galeriemagazine.com/wp-content/uploads/2025/04/LOEWE_FW25_PRESENTATION_MANNEQUINS_RGB_CROPPED_4X5_34-575x719.jpg?strip=all&quality=92&webp=92&sharp=1&sharp=1&fit=575%2C719",
+        "source_url": "https://galeriemagazine.com/loewe-fall-winter-2025-paris-fashion-week/",
+        "caption": "Loewe Fall/Winter 2025 — Inside Loewe's Fall 2025 Presentation at Paris Fashion Week - Galerie  Magazine",
+        "verification_status": "unverified",
+        "verification_reason": "source page is tier 3 (galeriemagazine.com)",
+        "subject": "Loewe Fall/Winter 2025",
+        "target": "Loewe · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Inside Loewe's Fall 2025 Presentation at Paris Fashion Week - Galerie  Magazine",
+        "source_publisher": "galeriemagazine.com",
+        "source_tier": 3
+      },
+      {
+        "image_id": "I9",
+        "collection_id": null,
+        "image_url": "https://wwd.com/wp-content/uploads/2024/03/loewe-fall-2024-rtw-001.jpg",
+        "source_url": "https://wwd.com/runway/fall-2024/paris/loewe/review/",
+        "caption": "Loewe Spring/Summer 2024 — Loewe Fall 2024 Ready-to-Wear Runway, Fashion Show & Collection Review",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name SS 2024",
+        "subject": "Loewe Spring/Summer 2024",
+        "target": "Loewe · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Loewe Fall 2024 Ready-to-Wear Runway, Fashion Show & Collection Review",
+        "source_publisher": "WWD",
+        "source_tier": 1
+      }
+    ],
+    "gaps_and_conflicts": [],
+    "errors": []
+  }
+}

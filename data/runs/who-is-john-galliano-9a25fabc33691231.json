@@ -1,0 +1,793 @@
+{
+  "key": "9a25fabc33691231",
+  "label": "Who is John Galliano?",
+  "saved_at": "2026-12-08T08:15:42.395153Z",
+  "query": {
+    "raw_query": "Who is John Galliano?",
+    "intent": "person_profile",
+    "targets": [
+      {
+        "brand": null,
+        "director": "John Galliano",
+        "season_type": null,
+        "season_candidates": [],
+        "season_year": null,
+        "line": null,
+        "collection_name": null,
+        "year_from": null,
+        "year_to": null,
+        "resolved_director_ids": [
+          "john-galliano"
+        ],
+        "resolution_outcome": "resolved",
+        "resolution_notes": [
+          "Dior — John Galliano: 1996–2011 (couture, womenswear_rtw)"
+        ]
+      }
+    ],
+    "topic": null,
+    "comparison_axes": [],
+    "as_of_date": "2026-12-08",
+    "season_context": null,
+    "parse_notes": []
+  },
+  "report": {
+    "title": "John Galliano",
+    "intent": "person_profile",
+    "header": {
+      "kind_label": "Person profile",
+      "headline": "John Galliano",
+      "subtitle": null,
+      "status": null,
+      "status_note": null,
+      "context_label": "Houses covered",
+      "context_values": [
+        "Dior"
+      ],
+      "key_facts": [],
+      "timeline": [
+        {
+          "when": "1996–2011",
+          "text": "Dior · creative director",
+          "highlight": false,
+          "source_ids": []
+        },
+        {
+          "when": "2011",
+          "text": "Dismissed by Dior",
+          "highlight": true,
+          "source_ids": [
+            "S22"
+          ]
+        }
+      ],
+      "tenures": [],
+      "sides": [],
+      "uneven": false
+    },
+    "raw_query": "Who is John Galliano?",
+    "as_of_date": "2026-12-08",
+    "notices": [],
+    "sections": [
+      {
+        "title": "Overview",
+        "claims": [
+          {
+            "text": "John Galliano is known for bringing a rock ’n’ roll sense of extravagance to Dior and for reinventing the house’s couture tradition through dreamlike, highly theatrical shows.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "house",
+            "notes": []
+          },
+          {
+            "text": "His work at Dior fused eclectic historical and cultural references with the craftsmanship of the house ateliers, turning each presentation into a spectacle of the extraordinary.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S1",
+              "S17"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Visual Research",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Inspirations & point of view",
+        "claims": [
+          {
+            "text": "He often used real historical women and flamboyant outsiders as reference points, including Nancy Cunard, the Marchesa Casati and Misia Sert.",
+            "kind": "fact",
+            "source_ids": [
+              "S18"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "Galliano’s Dior work is read as an exercise in transforming historical and cultural reference into heightened fashion narrative. He repeatedly drew on figures such as historical women and flamboyant outsiders, while critics describe the result as an eclectic fusion of references realized through the house ateliers and staged as extraordinary spectacle.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S18",
+              "S1",
+              "S17"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Design signature",
+        "claims": [
+          {
+            "text": "A recurring Galliano signature at Dior was the bias cut, used alongside corsetry, draping, rich embellishment and dramatic silhouettes.",
+            "kind": "fact",
+            "source_ids": [
+              "S10",
+              "S13",
+              "S16"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "His work at Dior was also marked by theatrical layering, luxurious fabrics and a taste for sensual, glamorous finishes.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S13",
+              "S17"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "At Dior, Galliano’s signature centered on cut and construction pushed toward drama: bias cut, corsetry, draping, rich embellishment and emphatic silhouettes recur as defining tools. Critics also identify theatrical layering, luxurious fabrics and sensual, glamorous finishes as key to how these clothes projected extravagance rather than restraint.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S10",
+              "S13",
+              "S16",
+              "S17"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Key collections",
+        "claims": [
+          {
+            "text": "Christian Dior’s Fall 2000 Haute Couture collection under Galliano reimagined Marie Antoinette through exaggerated silhouettes, corseted bodices and ornate bows, lace and embroidery.",
+            "kind": "fact",
+            "source_ids": [
+              "S10",
+              "S21"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Dior’s Spring-Summer 2007 Couture collection translated a Madame Butterfly idea into kimonos, obi belts, geisha makeup, origami folds and ceramic-like motifs.",
+            "kind": "fact",
+            "source_ids": [
+              "S10"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Dior’s Spring-Summer 2006 collection, called Remove Before Flight, mixed club-kid energy with military references and aviation details such as bright orange tags.",
+            "kind": "fact",
+            "source_ids": [
+              "S15"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Dior’s Autumn-Winter 2004 collection drew on Victorian romanticism, with voluminous skirts, corseted bodices and lavish embellishment.",
+            "kind": "fact",
+            "source_ids": [
+              "S13"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Perspectives",
+        "claims": [
+          {
+            "text": "Critics and commentators describe Galliano’s Dior work as a bold, glamorous and theatrical reinvention of the house that made spectacle central to its identity.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S1",
+              "S13",
+              "S17",
+              "S4"
+            ],
+            "status": "verified",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          },
+          {
+            "text": "Industry observers have also noted that Galliano’s Dior shows could shock audiences before eventually winning them over.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S6"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "Commentary on Galliano’s Dior tenure consistently frames it as a bold and glamorous reinvention of the house in which spectacle became a core part of Dior’s identity. Observers also note that the work could initially unsettle or shock audiences, suggesting that provocation was part of how its impact was registered.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S1",
+              "S13",
+              "S17",
+              "S4",
+              "S6"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Influence & legacy",
+        "claims": [
+          {
+            "text": "His Dior collections helped establish a lasting dialogue between the house’s women’s and men’s divisions through a shared fashion language.",
+            "kind": "fact",
+            "source_ids": [
+              "S6"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Galliano’s Dior era is credited with redefining haute couture as a contemporary, highly expressive form built on silhouette, illusion and spectacle.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S17",
+              "S1"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "Galliano’s Dior era is credited with recasting haute couture as a contemporary and highly expressive practice, with silhouette, illusion and spectacle treated as central creative means. His collections are also associated with creating a durable exchange between Dior’s women’s and men’s divisions through a shared fashion language.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S17",
+              "S1",
+              "S6"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Career in brief",
+        "claims": [
+          {
+            "text": "Dior — John Galliano: 1996–2011 (haute couture, womenswear ready-to-wear).",
+            "kind": "fact",
+            "source_ids": [
+              "S20"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Dior dismissed John Galliano on 1 March 2011.",
+            "kind": "fact",
+            "source_ids": [
+              "S22"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Galliano was appointed to Dior in 1996.",
+            "kind": "fact",
+            "source_ids": [
+              "S1",
+              "S17",
+              "S20"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "He studied at Central Saint Martins and graduated in 1984 with a fashion design degree.",
+            "kind": "fact",
+            "source_ids": [
+              "S20"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Gaps & Conflicts",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "References",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      }
+    ],
+    "comparison": null,
+    "sources": [
+      {
+        "source_id": "S1",
+        "collection_id": null,
+        "title": "History",
+        "publisher": "Dior",
+        "url": "https://www.galeriedior.com/en/history",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S2",
+        "collection_id": null,
+        "title": "Dior Couture Spring 2026 Runway, Fashion Show & Collection Review",
+        "publisher": "WWD",
+        "url": "https://wwd.com/runway/spring-couture-2026/paris/christian-dior/review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S3",
+        "collection_id": null,
+        "title": "DIOR | Dior Galerie | FRANCE | Paris | 11 rue François Premier",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/fashion/stores/en_gb/france/paris/11-rue-fran%C3%A7ois-premier",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S4",
+        "collection_id": null,
+        "title": "Dior Men's Fall 2026 Ready-to-Wear Runway, Fashion Show & Collection Review",
+        "publisher": "WWD",
+        "url": "https://wwd.com/runway/mens-fall-2026/paris/christian-dior/review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S5",
+        "collection_id": null,
+        "title": "DIOR | Dior Galerie | FRANCE | Paris | 11 rue François Premier",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/fashion/stores/en_cz/france/paris/11-rue-fran%C3%A7ois-premier",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S6",
+        "collection_id": null,
+        "title": "Dior Spring 2026 Ready-to-Wear Runway, Fashion Show & Collection Review",
+        "publisher": "WWD",
+        "url": "https://wwd.com/runway/spring-2026/paris/christian-dior/review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S7",
+        "collection_id": null,
+        "title": "AZZEDINE ALAÏA'S DIOR COLLECTION",
+        "publisher": "Dior",
+        "url": "https://www.galeriedior.com/en/events/the-azzedine-alaia-dior-collection",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S8",
+        "collection_id": null,
+        "title": "Dior Spring 2026 Review: A New Chapter Brings a New Look",
+        "publisher": "ELLE",
+        "url": "https://www.elle.com/runway/a68150806/dior-spring-2026-review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S9",
+        "collection_id": null,
+        "title": "John Galliano | Hazel Stainer",
+        "publisher": "hazelstainer.wordpress.com",
+        "url": "https://hazelstainer.wordpress.com/tag/john-galliano",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S10",
+        "collection_id": null,
+        "title": "Galliano at Dior: A Theatrical Chronicle",
+        "publisher": "pavelook.com",
+        "url": "https://pavelook.com/post/galliano-at-dior-a-theatrical-chronicle",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S11",
+        "collection_id": null,
+        "title": "John Galliano - Galliano at Dior - 1996 to 2011- Blue 17 Vintage Clothing",
+        "publisher": "blue17.co.uk",
+        "url": "https://www.blue17.co.uk/vintage-blog/john-galliano-at-dior",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S12",
+        "collection_id": null,
+        "title": "Dior presents last collection by disgraced designer John Galliano - CBS News",
+        "publisher": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/dior-presents-last-collection-by-disgraced-designer-john-galliano",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S13",
+        "collection_id": null,
+        "title": "Dissecting the Genius of John Galliano | Handbags & Fashion | Sotheby’s",
+        "publisher": "sothebys.com",
+        "url": "https://www.sothebys.com/en/articles/designer-in-focus-dissecting-the-genius-of-john-galliano",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S14",
+        "collection_id": null,
+        "title": "John Galliano",
+        "publisher": "yalebooks.yale.edu",
+        "url": "https://yalebooks.yale.edu/book/9780300228953/john-galliano",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S15",
+        "collection_id": null,
+        "title": "The Galliano Era: A Guide to John Galliano’s Legacy at Dior",
+        "publisher": "whatgoesaroundnyc.com",
+        "url": "https://www.whatgoesaroundnyc.com/en-us/blog-aguidetojohngallianoslegacyatdior.html",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S16",
+        "collection_id": null,
+        "title": "We look back at 12 John Galliano legacy collections - RUSSH",
+        "publisher": "russh.com",
+        "url": "https://www.russh.com/john-galliano-best-collections-legacy",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S17",
+        "collection_id": null,
+        "title": "Dior by John Galliano",
+        "publisher": "midori.rs",
+        "url": "https://midori.rs/dior-by-john-galliano.html",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S18",
+        "collection_id": null,
+        "title": "Essay: John Galliano - Modernity and Spectacle | SHOWstudio",
+        "publisher": "showstudio.com",
+        "url": "https://www.showstudio.com/projects/past_present_couture/john_galliano_modernity_and_spectacle",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S19",
+        "collection_id": null,
+        "title": "John Galliano Archives - University of Fashion Blog",
+        "publisher": "universityoffashion.com",
+        "url": "https://www.universityoffashion.com/blog/tag/john-galliano",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S20",
+        "collection_id": null,
+        "title": "John Galliano",
+        "publisher": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/John_Galliano",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S21",
+        "collection_id": null,
+        "title": "4,709 John Galliano Couture Stock Photos and High-Res Images - Getty Images",
+        "publisher": "gettyimages.com",
+        "url": "https://www.gettyimages.com/photos/john-galliano-couture",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:34.949443Z"
+      },
+      {
+        "source_id": "S22",
+        "collection_id": null,
+        "title": "Curated tenure data source",
+        "publisher": "m.washingtontimes.com",
+        "url": "https://m.washingtontimes.com/news/2011/mar/4/dior-show-limps-overshadowed-galliano-firing/",
+        "publication_date": null,
+        "source_type": "seed",
+        "tier": 3,
+        "retrieved_at": "2026-11-30T00:00:00Z"
+      }
+    ],
+    "context_sources": [],
+    "images": [
+      {
+        "image_id": "I1",
+        "collection_id": null,
+        "image_url": "https://img.businessoffashion.com/resizer/v2/YFRRWJF6J5DZBGYNHLAPRDMEGA.png?auth=6db2692ef4c835d8491dfdbe4ef01490d0e42b277bbc69d5e99e0b50bd7f9fd7&width=1440",
+        "source_url": "https://www.businessoffashion.com/articles/retail/zara-taps-john-galliano-to-design-seasonal-collections/",
+        "caption": "John Galliano — Zara Taps John Galliano to Design Seasonal Collections | BoF",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (The Business of Fashion) names John Galliano",
+        "subject": "John Galliano",
+        "target": "John Galliano",
+        "fallback_note": null,
+        "source_title": "Zara Taps John Galliano to Design Seasonal Collections | BoF",
+        "source_publisher": "The Business of Fashion",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I2",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/577552e1d09a25322d76141c/master/w_2560%2Cc_limit/CHRISTIAN-DIOR-FALL-2000-HC-45.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2000-couture/christian-dior",
+        "caption": "Dior Haute Couture Fall/Winter 2000 — Christian Dior Fall 2000 Couture Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior Haute Couture Fall/Winter 2000",
+        "subject": "Dior Haute Couture Fall/Winter 2000",
+        "target": "John Galliano",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall 2000 Couture Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I3",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/57741cc302a8e72432996a57/master/w_2560%2Cc_limit/CHRISTIAN-DIOR-FALL-2000-HC-01.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2000-couture/christian-dior/slideshow/collection",
+        "caption": "Dior Haute Couture Fall/Winter 2000 — Christian Dior Fall 2000 Couture Fashion Show | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior Haute Couture Fall/Winter 2000",
+        "subject": "Dior Haute Couture Fall/Winter 2000",
+        "target": "John Galliano",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall 2000 Couture Fashion Show | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I4",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/68108f9d31f5b66745a17150/master/w_2560%2Cc_limit/00010h-christian-dior-spring-2007-couture-emma-pei.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2007-couture/christian-dior",
+        "caption": "Dior Haute Couture Spring/Summer 2007 — Christian Dior Spring 2007 Couture Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior Haute Couture Spring/Summer 2007",
+        "subject": "Dior Haute Couture Spring/Summer 2007",
+        "target": "John Galliano",
+        "fallback_note": null,
+        "source_title": "Christian Dior Spring 2007 Couture Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I5",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/68108fa0dd12e864066e4e22/master/w_2560%2Cc_limit/00050h-christian-dior-spring-2007-couture-inguna-butane.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2007-couture/christian-dior",
+        "caption": "Dior Haute Couture Spring/Summer 2007 — Christian Dior Spring 2007 Couture Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior Haute Couture Spring/Summer 2007",
+        "subject": "Dior Haute Couture Spring/Summer 2007",
+        "target": "John Galliano",
+        "fallback_note": null,
+        "source_title": "Christian Dior Spring 2007 Couture Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I6",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/67e293679d250733c8134394/master/w_2560%2Cc_limit/00060h-christian-dior-spring-2006-ready-to-wear.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2006-ready-to-wear/christian-dior",
+        "caption": "Dior Spring/Summer 2006 — Christian Dior Spring 2006 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior Spring/Summer 2006",
+        "subject": "Dior Spring/Summer 2006",
+        "target": "John Galliano",
+        "fallback_note": null,
+        "source_title": "Christian Dior Spring 2006 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I7",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/5a14ac1e7b829d0de501f7bb/master/w_2560%2Cc_limit/CHRISTIAN-DIOR-FALL-2000-RTW-05-2D3T9625.JPG",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2000-ready-to-wear/christian-dior",
+        "caption": "Dior Haute Couture Fall/Winter 2000 — Christian Dior Fall 2000 Ready-to-Wear Collection | Vogue",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name COUTURE_FW 2000",
+        "subject": "Dior Haute Couture Fall/Winter 2000",
+        "target": "John Galliano",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall 2000 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I8",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/5adf9c3ddd36a16842883851/master/w_2560%2Cc_limit/christian-dior-spring-2006-couture-04.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2006-couture/christian-dior",
+        "caption": "Dior Spring/Summer 2006 — Christian Dior Spring 2006 Couture Collection | Vogue",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name SS 2006",
+        "subject": "Dior Spring/Summer 2006",
+        "target": "John Galliano",
+        "fallback_note": null,
+        "source_title": "Christian Dior Spring 2006 Couture Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I9",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/5adf9c3df8acad647e0a2a55/master/w_2560%2Cc_limit/christian-dior-spring-2006-couture-05-erin-oconnor.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2006-couture/christian-dior",
+        "caption": "Dior Spring/Summer 2006 — Christian Dior Spring 2006 Couture Collection | Vogue",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name SS 2006",
+        "subject": "Dior Spring/Summer 2006",
+        "target": "John Galliano",
+        "fallback_note": null,
+        "source_title": "Christian Dior Spring 2006 Couture Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      }
+    ],
+    "gaps_and_conflicts": [],
+    "errors": []
+  }
+}

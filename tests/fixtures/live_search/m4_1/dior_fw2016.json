@@ -1,0 +1,209 @@
+{
+  "raw_query": "Dior FW2016",
+  "as_of_date": "2026-12-02",
+  "captured_at": "2026-12-02T08:44:50+00:00",
+  "provider": "tavily",
+  "note": "Tavily /search responses captured live; parsed query built by hand (no LLM). Article text removed: `content` lists only the names, years and season words found in it, padded with dots to the original length (the validator keeps the longer of two copies of a page).",
+  "parsed_query": {
+    "raw_query": "Dior FW2016",
+    "intent": "collection",
+    "targets": [
+      {
+        "brand": "Dior",
+        "director": null,
+        "season_type": "FW",
+        "season_candidates": [],
+        "season_year": 2016,
+        "line": "womenswear_rtw",
+        "collection_name": null,
+        "year_from": null,
+        "year_to": null,
+        "resolved_director_ids": [
+          "lucie-meier",
+          "serge-ruffieux"
+        ],
+        "resolution_outcome": "resolved",
+        "resolution_notes": [
+          "Lucie Meier & Serge Ruffieux (interim) inferred from seed tenure for womenswear_rtw FW 2016",
+          "first womenswear_rtw collection under Lucie Meier & Serge Ruffieux",
+          "previous: Raf Simons (creative_director, tenure ended 2015-10-22)",
+          "last womenswear_rtw collection under Lucie Meier & Serge Ruffieux; tenure ended 2016-07-08",
+          "other lines that season: menswear (FW 2016): Kris Van Assche"
+        ]
+      }
+    ],
+    "topic": null,
+    "comparison_axes": [],
+    "as_of_date": "2026-12-02",
+    "season_context": null,
+    "parse_notes": []
+  },
+  "calls": [
+    {
+      "request": {
+        "query": "Dior Fall 2016 Ready-to-Wear review",
+        "max_results": 5,
+        "search_depth": "basic",
+        "exclude_domains": [
+          "reddit.com",
+          "quora.com",
+          "purseforum.com",
+          "instagram.com",
+          "facebook.com",
+          "tiktok.com",
+          "x.com",
+          "twitter.com",
+          "threads.net",
+          "threads.com",
+          "pinterest.com",
+          "pinterest.ca",
+          "pinterest.co.uk",
+          "pinterest.fr",
+          "pinterest.de",
+          "pinterest.com.au",
+          "tumblr.com",
+          "youtube.com",
+          "youtu.be",
+          "weibo.com",
+          "xiaohongshu.com"
+        ]
+      },
+      "status_code": 200,
+      "response": {
+        "query": "Dior Fall 2016 Ready-to-Wear review",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://wwd.com/runway/fall-ready-to-wear-2016/paris/christian-dior/review",
+            "title": "Dior RTW Fall 2016 Review - WWD",
+            "content": "................................................................................................................................................",
+            "score": 0.7108291,
+            "raw_content": null,
+            "id": "0c26b9-00"
+          },
+          {
+            "url": "https://wwd.com/fashion-news/shows-reviews/gallery/christian-dior-rtw-fall-10380071",
+            "title": "Christian Dior RTW Fall 2016 - WWD",
+            "content": "2016 · Fall · Ready-to-Wear · Christian Dior..................................................................................................",
+            "score": 0.5921361,
+            "raw_content": null,
+            "id": "e7bbd9-01"
+          },
+          {
+            "url": "https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/christian-dior",
+            "title": "Christian Dior Fall 2016 Ready-to-Wear Collection | Vogue",
+            "content": "...........................................................................................................................................",
+            "score": 0.53199965,
+            "raw_content": null,
+            "id": "8d8d14-02"
+          },
+          {
+            "url": "https://www.barelytherebeauty.com/2016/08/dior-fall-2016-makeup-skyline-swatches-review.html",
+            "title": "dior skyline fall 2016 swatches & first impressions",
+            "content": "...........................................................................................................................................",
+            "score": 0.3068385,
+            "raw_content": null,
+            "id": "89b180-03"
+          },
+          {
+            "url": "https://tavily.com/knowledge/company/hkvndreRISuU",
+            "title": "Parfums Christian Dior",
+            "content": "Christian Dior · dior · Couture · couture · Dior · House of Dior............................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................",
+            "score": 0.023916386,
+            "raw_content": null,
+            "id": "372e73-04"
+          }
+        ],
+        "response_time": 1.03,
+        "request_id": "8b98aeb3-8eee-4382-815d-f783cd7456f9"
+      },
+      "round": 0,
+      "task_id": "T1"
+    },
+    {
+      "request": {
+        "query": "Lucie Meier and Serge Ruffieux Dior Fall/Winter 2016 collection",
+        "max_results": 5,
+        "search_depth": "basic",
+        "exclude_domains": [
+          "reddit.com",
+          "quora.com",
+          "purseforum.com",
+          "instagram.com",
+          "facebook.com",
+          "tiktok.com",
+          "x.com",
+          "twitter.com",
+          "threads.net",
+          "threads.com",
+          "pinterest.com",
+          "pinterest.ca",
+          "pinterest.co.uk",
+          "pinterest.fr",
+          "pinterest.de",
+          "pinterest.com.au",
+          "tumblr.com",
+          "youtube.com",
+          "youtu.be",
+          "weibo.com",
+          "xiaohongshu.com"
+        ]
+      },
+      "status_code": 200,
+      "response": {
+        "query": "Lucie Meier and Serge Ruffieux Dior Fall/Winter 2016 collection",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.showstudio.com/collections/autumn-winter-2016-haute-couture/christian_dior",
+            "title": "Christian Dior A/W 16 Haute Couture",
+            "content": "Lucie Meier · Serge Ruffieux · Autumn · Winter · 2016 · Couture.......................................................................................",
+            "score": 0.7320175,
+            "raw_content": null,
+            "id": "6accaf-00"
+          },
+          {
+            "url": "https://www.vogue.com/fashion-shows/fall-2016-couture/christian-dior",
+            "title": "Christian Dior Fall 2016 Couture Collection",
+            "content": "Lucie Meier · Serge Ruffieux · Fall · Winter · couture.....................................................................................",
+            "score": 0.7295198,
+            "raw_content": null,
+            "id": "60b622-01"
+          },
+          {
+            "url": "https://www.alamy.com/stock-photo-a-model-wears-a-creation-by-serge-ruffieux-and-lucie-meier-as-part-109403234.html",
+            "title": "A model wears a creation by Serge Ruffieux and Lucie Meier as part ...",
+            "content": "Serge Ruffieux · Lucie Meier · Christian Dior · fall · winter · 2016 · 2017...........................................................................",
+            "score": 0.6970936,
+            "raw_content": null,
+            "id": "4f76f2-02"
+          },
+          {
+            "url": "https://fashionbombdaily.com/2016/07/06/show-review-christian-dior-fall-2016-couture",
+            "title": "Show Review: Christian Dior Fall 2016 Couture",
+            "content": "Lucie Meier · Serge Ruffieux · Dior · couture............................................................................................",
+            "score": 0.67672676,
+            "raw_content": null,
+            "id": "bfabeb-03"
+          },
+          {
+            "url": "https://www.gettyimages.com/photos/lucie-meier-serge-ruffieux",
+            "title": "Lucie Meier Serge Ruffieux Stock Photos",
+            "content": "Lucie Meier · Serge Ruffieux · Christian Dior · Couture · Fall · Winter · 2016 · 2017.............................................",
+            "score": 0.60830325,
+            "raw_content": null,
+            "id": "6f137a-04"
+          }
+        ],
+        "response_time": 0.93,
+        "request_id": "0d7f388d-d69e-46b4-b5b6-19a92af8e845"
+      },
+      "round": 0,
+      "task_id": "T1"
+    }
+  ]
+}

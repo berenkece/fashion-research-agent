@@ -1,0 +1,18 @@
+[
+  {"director_id": "christian-dior", "name": "Christian Dior", "source_url": "https://en.wikipedia.org/wiki/Christian_Dior", "last_verified": "2026-11-30"},
+  {"director_id": "yves-saint-laurent", "name": "Yves Saint Laurent", "aliases": ["YSL"], "source_url": "https://en.wikipedia.org/wiki/Yves_Saint_Laurent_(designer)", "last_verified": "2026-11-30"},
+  {"director_id": "marc-bohan", "name": "Marc Bohan", "source_url": "https://en.wikipedia.org/wiki/Marc_Bohan", "last_verified": "2026-11-30"},
+  {"director_id": "gianfranco-ferre", "name": "Gianfranco Ferré", "source_url": "https://en.wikipedia.org/wiki/Gianfranco_Ferr%C3%A9", "last_verified": "2026-11-30"},
+  {"director_id": "john-galliano", "name": "John Galliano", "source_url": "https://en.wikipedia.org/wiki/John_Galliano", "last_verified": "2026-11-30"},
+  {"director_id": "bill-gaytten", "name": "Bill Gaytten", "source_url": "https://m.washingtontimes.com/news/2011/jul/5/without-creative-director-storied-dior-has-lost-it/", "last_verified": "2026-11-30"},
+  {"director_id": "raf-simons", "name": "Raf Simons", "source_url": "https://en.wikipedia.org/wiki/Raf_Simons", "last_verified": "2026-11-30"},
+  {"director_id": "lucie-meier", "name": "Lucie Meier", "source_url": "https://www.dazeddigital.com/fashion/article/29436/1/what-happened-at-dior-s-first-show-since-raf-s-departure", "last_verified": "2026-11-30"},
+  {"director_id": "serge-ruffieux", "name": "Serge Ruffieux", "source_url": "https://www.dazeddigital.com/fashion/article/29436/1/what-happened-at-dior-s-first-show-since-raf-s-departure", "last_verified": "2026-11-30"},
+  {"director_id": "maria-grazia-chiuri", "name": "Maria Grazia Chiuri", "source_url": "https://en.wikipedia.org/wiki/Maria_Grazia_Chiuri", "last_verified": "2026-11-30"},
+  {"director_id": "jonathan-anderson", "name": "Jonathan Anderson", "aliases": ["J.W. Anderson", "JW Anderson"], "source_url": "https://en.wikipedia.org/wiki/Jonathan_Anderson_(fashion_designer)", "last_verified": "2026-11-30"},
+  {"director_id": "hedi-slimane", "name": "Hedi Slimane", "source_url": "https://en.wikipedia.org/wiki/Hedi_Slimane", "last_verified": "2026-11-30"},
+  {"director_id": "kris-van-assche", "name": "Kris Van Assche", "source_url": "https://www.scmp.com/article/604236/origins-kris-van-assche", "last_verified": "2026-11-30"},
+  {"director_id": "kim-jones", "name": "Kim Jones", "source_url": "https://www.dazeddigital.com/fashion/article/39417/1/kris-van-assche-out-kim-jones-louis-vuitton-in-at-dior-homme", "last_verified": "2026-11-30"},
+  {"director_id": "jack-mccollough", "name": "Jack McCollough", "source_url": "https://www.loewe.com/int/en/stories/new-creative-directors.html", "last_verified": "2026-11-30"},
+  {"director_id": "lazaro-hernandez", "name": "Lazaro Hernandez", "source_url": "https://www.loewe.com/int/en/stories/new-creative-directors.html", "last_verified": "2026-11-30"}
+]

@@ -1,0 +1,959 @@
+{
+  "key": "c1c3029e1f71d33c",
+  "label": "What was Dior like in the 1990s?",
+  "saved_at": "2026-12-08T08:15:59.035983Z",
+  "query": {
+    "raw_query": "What was Dior like in the 1990s?",
+    "intent": "brand_period",
+    "targets": [
+      {
+        "brand": "Dior",
+        "director": null,
+        "season_type": null,
+        "season_candidates": [],
+        "season_year": null,
+        "line": null,
+        "collection_name": null,
+        "year_from": 1990,
+        "year_to": 1999,
+        "resolved_director_ids": [
+          "gianfranco-ferre",
+          "john-galliano"
+        ],
+        "resolution_outcome": "resolved",
+        "resolution_notes": [
+          "Gianfranco Ferré: 1990–1996 (womenswear_rtw, couture)",
+          "John Galliano: 1996–1999 (womenswear_rtw, couture)",
+          "menswear: no tenure in seed for 1990–1999",
+          "pre_collection: no tenure in seed for 1990–1999"
+        ]
+      }
+    ],
+    "topic": null,
+    "comparison_axes": [],
+    "as_of_date": "2026-12-08",
+    "season_context": null,
+    "parse_notes": []
+  },
+  "report": {
+    "title": "Dior · 1990–1999",
+    "intent": "brand_period",
+    "header": {
+      "kind_label": "Brand in a period",
+      "headline": "Dior",
+      "subtitle": "1990–99",
+      "status": null,
+      "status_note": null,
+      "context_label": null,
+      "context_values": [],
+      "key_facts": [],
+      "timeline": [],
+      "tenures": [
+        {
+          "label": "Gianfranco Ferré",
+          "years": "1990–1996",
+          "year_from": 1990,
+          "year_to": 1996,
+          "lines": [
+            "Womenswear ready-to-wear",
+            "Haute couture"
+          ]
+        },
+        {
+          "label": "John Galliano",
+          "years": "1996–1999",
+          "year_from": 1996,
+          "year_to": 1999,
+          "lines": [
+            "Womenswear ready-to-wear",
+            "Haute couture"
+          ]
+        }
+      ],
+      "sides": [],
+      "uneven": false
+    },
+    "raw_query": "What was Dior like in the 1990s?",
+    "as_of_date": "2026-12-08",
+    "notices": [],
+    "sections": [
+      {
+        "title": "Period overview",
+        "claims": [
+          {
+            "text": "Dior’s 1990s revival of the New Look was part of a broader fashion turn toward reworking history.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S15"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Visual Research",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Inspirations & point of view",
+        "claims": [],
+        "analysis": [],
+        "subsections": [
+          {
+            "title": "Gianfranco Ferré (1990–1996)",
+            "claims": [
+              {
+                "text": "Ferré’s Fall-Winter 1995-1996 haute couture collection drew on Paul Cézanne’s palette.",
+                "kind": "fact",
+                "source_ids": [
+                  "S5"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              }
+            ],
+            "analysis": [
+              {
+                "text": "Ferré’s point of view at Dior joined painterly reference with a disciplined couture structure. The Cézanne-based palette noted for Fall-Winter 1995–1996 suggests an approach that treated inspiration as something to be translated into color and then stabilized through the house’s formal vocabulary.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S5"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            ],
+            "subsections": [],
+            "note": null
+          },
+          {
+            "title": "John Galliano (1996–1999)",
+            "claims": [
+              {
+                "text": "Galliano’s Dior work fused the house’s haute couture tradition with his dreamlike imagination and eclectic sources.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S5"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": "house",
+                "notes": []
+              }
+            ],
+            "analysis": [
+              {
+                "text": "Dior presented Galliano’s work as a fusion of haute couture tradition with his dreamlike imagination and eclectic sources. In that framing, the period’s point of view is defined by using the house’s couture base as a platform for expansive, image-driven invention rather than restraint.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S5"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            ],
+            "subsections": [],
+            "note": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "title": "Design language of the period",
+        "claims": [],
+        "analysis": [],
+        "subsections": [
+          {
+            "title": "Gianfranco Ferré (1990–1996)",
+            "claims": [
+              {
+                "text": "Ferré’s Fall-Winter 1995-1996 haute couture collection combined architectural suits with grand evening dresses.",
+                "kind": "fact",
+                "source_ids": [
+                  "S5"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "Ferré’s Dior collections were described as a more baroque take on the house’s codes.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S13"
+                ],
+                "status": "unverified",
+                "origin": "web",
+                "attribution": "critic",
+                "notes": []
+              },
+              {
+                "text": "Ferré’s Dior was characterized by fitted silhouettes and couture opulence.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S14"
+                ],
+                "status": "unverified",
+                "origin": "web",
+                "attribution": "critic",
+                "notes": []
+              }
+            ],
+            "analysis": [
+              {
+                "text": "Ferré’s Dior was defined by sharply controlled construction paired with overt luxury. It was described as a more baroque reading of the house codes, built through fitted silhouettes, couture opulence, and the combination of architectural suits with grand evening dresses; the New Look also remained a live reference rather than a static citation.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S13",
+                  "S14",
+                  "S3",
+                  "S5"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            ],
+            "subsections": [],
+            "note": null
+          },
+          {
+            "title": "John Galliano (1996–1999)",
+            "claims": [],
+            "analysis": [
+              {
+                "text": "Galliano’s design language in this period is only lightly documented here, but it is framed by Dior as couture tradition pushed through dreamlike and eclectic transformation. That suggests a vocabulary less centered on refinement than on theatrical recombination of references within the house’s couture system.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S5"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            ],
+            "subsections": [],
+            "note": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "title": "Key collections",
+        "claims": [],
+        "analysis": [],
+        "subsections": [
+          {
+            "title": "Gianfranco Ferré (1990–1996)",
+            "claims": [
+              {
+                "text": "Ferré’s Fall 1992 couture collection was shown in Paris on July 24, 1992.",
+                "kind": "fact",
+                "source_ids": [
+                  "S3"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "Ferré’s Fall 1992 ready-to-wear show featured the house’s New Look silhouette evolution.",
+                "kind": "fact",
+                "source_ids": [
+                  "S3"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "Ferré’s Fall 1993 couture collection was shown in Paris and is documented in a studio image from January 11, 1995.",
+                "kind": "fact",
+                "source_ids": [
+                  "S3"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              }
+            ],
+            "analysis": [],
+            "subsections": [],
+            "note": null
+          },
+          {
+            "title": "John Galliano (1996–1999)",
+            "claims": [
+              {
+                "text": "Galliano’s Spring 1997 Maasai collection, Fall 1997 Mata Hari collection, and Fall 1998 Diorient Express collection were among the strongest auction performers from his Dior years.",
+                "kind": "fact",
+                "source_ids": [
+                  "S8",
+                  "S9"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              }
+            ],
+            "analysis": [],
+            "subsections": [],
+            "note": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "title": "Perspectives",
+        "claims": [],
+        "analysis": [],
+        "subsections": [
+          {
+            "title": "Gianfranco Ferré (1990–1996)",
+            "claims": [
+              {
+                "text": "Ferré’s Dior work in the 1990s was read as opulent, glamorous, feminine, and sharply structured.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S8",
+                  "S9"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": "critic",
+                "notes": []
+              }
+            ],
+            "analysis": [
+              {
+                "text": "Ferré’s tenure was read as opulent, glamorous, feminine, and sharply structured, positioning his Dior as a polished and formal articulation of the house. At the same time, his work helped distill recognizable house codes such as cannage and medallion chairs, giving his period weight in how Dior’s identity was clarified.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S8",
+                  "S9",
+                  "S6"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            ],
+            "subsections": [],
+            "note": null
+          },
+          {
+            "title": "John Galliano (1996–1999)",
+            "claims": [
+              {
+                "text": "Galliano’s Dior shows were conceived as spectacular journeys into the extraordinary.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S5"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": "house",
+                "notes": []
+              },
+              {
+                "text": "Galliano’s 1990s Dior collections were often described as culturally insensitive, which added to his renown.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S8",
+                  "S9"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": "critic",
+                "notes": []
+              }
+            ],
+            "analysis": [
+              {
+                "text": "Galliano’s Dior was framed by the house as a sequence of spectacular journeys into the extraordinary, emphasizing showmaking as part of the work’s meaning. Critical reception also attached renown to the collections through repeated descriptions of cultural insensitivity, so the period stands as both highly visible and contentious.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S5",
+                  "S8",
+                  "S9"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            ],
+            "subsections": [],
+            "note": null
+          },
+          {
+            "title": "Across the period",
+            "claims": [
+              {
+                "text": "Galliano’s Dior work was seen as a sharp stylistic break from Ferré’s more refined approach.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S13"
+                ],
+                "status": "unverified",
+                "origin": "web",
+                "attribution": "critic",
+                "notes": []
+              }
+            ],
+            "analysis": [
+              {
+                "text": "Across the 1990s, Dior’s womenswear moved from Ferré’s refined, structured opulence to what was seen as a sharp stylistic break under Galliano. Read against a broader fashion interest in reworking history and reviving the New Look, the decade stands as a period in which the house’s past was not simply preserved but reinterpreted through markedly different sensibilities.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S13",
+                  "S15"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            ],
+            "subsections": [],
+            "note": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "title": "Industry context",
+        "claims": [],
+        "analysis": [],
+        "subsections": [
+          {
+            "title": "Gianfranco Ferré (1990–1996)",
+            "claims": [
+              {
+                "text": "Ferré’s Dior work helped distill house codes such as the cannage motif and medallion chairs.",
+                "kind": "fact",
+                "source_ids": [
+                  "S6"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              }
+            ],
+            "analysis": [],
+            "subsections": [],
+            "note": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "title": "Who led the house",
+        "claims": [
+          {
+            "text": "Gianfranco Ferré: 1990–1996 (womenswear ready-to-wear, haute couture).",
+            "kind": "fact",
+            "source_ids": [
+              "S31"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "John Galliano: 1996–1999 (womenswear ready-to-wear, haute couture).",
+            "kind": "fact",
+            "source_ids": [
+              "S32"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Gaps & Conflicts",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "References",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      }
+    ],
+    "comparison": null,
+    "sources": [
+      {
+        "source_id": "S1",
+        "collection_id": null,
+        "title": "1990-1999 | Fashion History Timeline",
+        "publisher": "The Museum at FIT",
+        "url": "https://fashionhistory.fitnyc.edu/1990-1999",
+        "publication_date": null,
+        "source_type": "museum",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S2",
+        "collection_id": null,
+        "title": "Dior to Release Book 'Dior by Gianfranco Ferré'",
+        "publisher": "WWD",
+        "url": "https://wwd.com/fashion-news/fashion-scoops/feature/dior-to-release-book-dior-by-gianfranco-ferre-1202920150",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S3",
+        "collection_id": null,
+        "title": "Christian Dior's Blueprint for Modern Couture [PHOTOS]",
+        "publisher": "WWD",
+        "url": "https://wwd.com/fashion-news/fashion-features/gallery/christian-dior-new-look-silhouette-photos-1236801126",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S4",
+        "collection_id": null,
+        "title": "John Galliano Photos Through the Years",
+        "publisher": "WWD",
+        "url": "https://wwd.com/pop-culture/celebrity-news/gallery/john-galliano-photos-1236087326",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S5",
+        "collection_id": null,
+        "title": "History",
+        "publisher": "Dior",
+        "url": "https://www.galeriedior.com/en/history",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S6",
+        "collection_id": null,
+        "title": "Dior Fall 2025 Ready-to-Wear Runway, Fashion Show & Collection Review: Orlando in Bloom",
+        "publisher": "WWD",
+        "url": "https://wwd.com/runway/fall-2025/paris/christian-dior/review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S7",
+        "collection_id": null,
+        "title": "Christian Dior - The Metropolitan Museum of Art",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/met-publications/christian-dior",
+        "publication_date": null,
+        "source_type": "museum",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S8",
+        "collection_id": null,
+        "title": "A Dior Gown By John Galliano Fetches Hundreds of Thousands",
+        "publisher": "Harper's Bazaar",
+        "url": "https://harpersbazaar.com/a70191870/mouna-ayoub-auction-christian-dior-couture-john-galliano",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S9",
+        "collection_id": null,
+        "title": "A Dior Gown By John Galliano Fetches Hundreds of Thousands",
+        "publisher": "Harper's Bazaar",
+        "url": "https://harpersbazaar.com/fashion/a70191870/mouna-ayoub-auction-christian-dior-couture-john-galliano",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S10",
+        "collection_id": null,
+        "title": "Dior Fall/Winter 2025: Full of Fashion History Throwbacks",
+        "publisher": "ELLE",
+        "url": "https://www.elle.com/runway/a64035553/dior-fall-winter-2025-review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S11",
+        "collection_id": null,
+        "title": "John Galliano Fall 1999 - 43 For Sale on 1stDibs | john galliano 1999, john galliano dior 1999, galliano dior 1999",
+        "publisher": "1stdibs.com",
+        "url": "https://www.1stdibs.com/buy/john-galliano-fall-1999",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S12",
+        "collection_id": null,
+        "title": "Many Archives, One Fashion Story: Gianfranco Ferré at Christian Dior | European Fashion Heritage Association",
+        "publisher": "fashionheritage.eu",
+        "url": "https://fashionheritage.eu/many-archives-one-fashion-story-gianfranco-ferre-at-christian-dior",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S13",
+        "collection_id": null,
+        "title": "Vintage Dior Jewelry: History, Authenticity, and Value – La Fille des Cordeliers",
+        "publisher": "lafilledescordeliers.com",
+        "url": "https://lafilledescordeliers.com/en/blogs/histoires-maisons-luxe/bijoux-vintage-dior-histoire-authenticite-valeur",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S14",
+        "collection_id": null,
+        "title": "History Of Christian Dior - GLAM OBSERVER",
+        "publisher": "glamobserver.com",
+        "url": "https://glamobserver.com/the-complete-history-of-christian-dior-the-origins-creative-directors-through-the-years-and-iconic-pieces",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S15",
+        "collection_id": null,
+        "title": "How Christian Dior revolutionized fashion 70 years ago",
+        "publisher": "dw.com",
+        "url": "https://www.dw.com/en/the-new-look-how-christian-dior-revolutionized-fashion-70-years-ago/a-37491236",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S16",
+        "collection_id": null,
+        "title": "Cyberpunk and Cyberculture: Science Fiction and the Work of William Gibson 9781472545558, 9780485004120, 9780485006070 - DOKUMEN.PUB",
+        "publisher": "dokumen.pub",
+        "url": "https://dokumen.pub/cyberpunk-and-cyberculture-science-fiction-and-the-work-of-william-gibson-9781472545558-9780485004120-9780485006070.html",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S17",
+        "collection_id": null,
+        "title": "OUR HISTORY – MaruschkadeMargo",
+        "publisher": "maruschkademargo.com",
+        "url": "https://maruschkademargo.com/pages/our-history",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S18",
+        "collection_id": null,
+        "title": "Fashion in Le Monde and The Guardian : A Critical",
+        "publisher": "research.gold.ac.uk",
+        "url": "https://research.gold.ac.uk/id/eprint/28992/1/SOC_thesis_Rocamora_2002.pdf",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S19",
+        "collection_id": null,
+        "title": "Dirty Looks: Exhibition Guide | Barbican",
+        "publisher": "barbican.org.uk",
+        "url": "https://www.barbican.org.uk/exhibition-guides/dirty-looks-exhibition-guide",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S20",
+        "collection_id": null,
+        "title": "Fashion's Influence on Garment Mass Production",
+        "publisher": "vuir.vu.edu.au",
+        "url": "https://vuir.vu.edu.au/340/1/WELLER%20Sally-thesis.pdf",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S31",
+        "collection_id": null,
+        "title": "Curated tenure data source",
+        "publisher": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Gianfranco_Ferr%C3%A9",
+        "publication_date": null,
+        "source_type": "seed",
+        "tier": 3,
+        "retrieved_at": "2026-11-30T00:00:00Z"
+      },
+      {
+        "source_id": "S32",
+        "collection_id": null,
+        "title": "Curated tenure data source",
+        "publisher": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/John_Galliano",
+        "publication_date": null,
+        "source_type": "seed",
+        "tier": 3,
+        "retrieved_at": "2026-11-30T00:00:00Z"
+      }
+    ],
+    "context_sources": [
+      {
+        "source_id": "S21",
+        "collection_id": null,
+        "title": "Dior Couture Spring 2026 Runway, Fashion Show & Collection Review",
+        "publisher": "WWD",
+        "url": "https://wwd.com/runway/spring-couture-2026/paris/christian-dior/review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S22",
+        "collection_id": null,
+        "title": "เครื่องสำอางและเมคอัพ Dior มอบงานผิวสวยสมบูรณ์แบบในทุกลุค | DIOR TH | DIOR TH",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/th_th/beauty/%E0%B9%80%E0%B8%A1%E0%B8%84%E0%B8%AD%E0%B8%B1%E0%B8%9E/%E0%B9%83%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S23",
+        "collection_id": null,
+        "title": "เครื่องสำอางและเมคอัพ Dior มอบงานผิวสวยสมบูรณ์แบบในทุกลุค | DIOR TH | DIOR TH",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/th_th/beauty/เมคอัพ/ใบหน้า/ความงามรูปแบบแท่งจาก-dior",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S24",
+        "collection_id": null,
+        "title": "Dior Lipstick: Dior Addict, Rouge Dior | DIOR US",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/en_us/beauty/makeup/lips/lipsticks",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S25",
+        "collection_id": null,
+        "title": "Lipstick according to Dior: Dior Addict, Rouge Dior, Diorific | DIOR",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/en_lt/beauty/makeup/lips/lipsticks",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S26",
+        "collection_id": null,
+        "title": "Lipstick according to Dior: Dior Addict, Rouge Dior, Diorific | DIOR AT",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/en_at/beauty/makeup/lips/lipsticks",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S27",
+        "collection_id": null,
+        "title": "The legacy of Dior: This is how an eternal ICON was built – Análisis, Cultura y Mindset de la moda.",
+        "publisher": "fashionthinking.mx",
+        "url": "https://fashionthinking.mx/2025/07/04/the-legacy-of-dior-this-is-how-an-eternal-icon-was-built",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S28",
+        "collection_id": null,
+        "title": "Bohové a králové - Thomasová Dana - Metafora.cz",
+        "publisher": "metafora.cz",
+        "url": "https://www.metafora.cz/bohove-a-kralove-10806",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S29",
+        "collection_id": null,
+        "title": "Dior",
+        "publisher": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Dior",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      },
+      {
+        "source_id": "S30",
+        "collection_id": null,
+        "title": "Christian Dior Archives - University of Fashion Blog",
+        "publisher": "universityoffashion.com",
+        "url": "https://www.universityoffashion.com/blog/tag/christian-dior",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:46.971519Z"
+      }
+    ],
+    "images": [
+      {
+        "image_id": "I1",
+        "collection_id": null,
+        "image_url": "https://media.christiandior.com/cdn-cgi/image/width=3000,format=auto,quality=80/pm_11872_1419_1419876-4k9jljommx-whr.jpg",
+        "source_url": "https://www.dior.com/en_us/fashion/house-of-dior-new-york",
+        "caption": "Dior — House of Dior New York - Fashion & Accessories | DIOR US",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Dior) names Dior",
+        "subject": "Dior",
+        "target": "Dior · 1990–1999",
+        "fallback_note": null,
+        "source_title": "House of Dior New York - Fashion & Accessories | DIOR US",
+        "source_publisher": "Dior",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I2",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/61ba08616dd462e5f4886766/master/w_1600%2Cc_limit/CN00105819.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-1999-couture/christian-dior",
+        "caption": "Dior 1990s — Christian Dior Spring 1999 Couture Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior 1990s",
+        "subject": "Dior 1990s",
+        "target": "Dior · 1990–1999",
+        "fallback_note": null,
+        "source_title": "Christian Dior Spring 1999 Couture Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I3",
+        "collection_id": null,
+        "image_url": "https://timelessvixen.com/cdn/shop/files/Look95_1200x.jpg?v=1767568112",
+        "source_url": "https://timelessvixen.com/products/1995-christian-dior-by-gianfranco-ferre-runway-plaid-silk-metallic-corded-strapless-hourglass-gown?srsltid=AY6E961n6A1ffwGVAr9P3WIHRTpSnC9lWl-le9hoLGPV3DPzAysDjG55",
+        "caption": "Dior Haute Couture Fall/Winter 1995 — 1995 Christian Dior by Ferré Plaid Silk Metallic-Corded Strapless Gown -  Timeless Vixen",
+        "verification_status": "unverified",
+        "verification_reason": "source page is tier 3 (timelessvixen.com)",
+        "subject": "Dior Haute Couture Fall/Winter 1995",
+        "target": "Dior · 1990–1999",
+        "fallback_note": null,
+        "source_title": "1995 Christian Dior by Ferré Plaid Silk Metallic-Corded Strapless Gown -  Timeless Vixen",
+        "source_publisher": "timelessvixen.com",
+        "source_tier": 3
+      },
+      {
+        "image_id": "I4",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/6386515db14c85ad9e3d881b/master/w_2560%2Cc_limit/005-john-galliano-fall-1995-ready-to-wear-CN00118711.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/john-galliano",
+        "caption": "Dior Haute Couture Fall/Winter 1995 — John Galliano Fall 1995 Ready-to-Wear Collection | Vogue",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name Dior",
+        "subject": "Dior Haute Couture Fall/Winter 1995",
+        "target": "Dior · 1990–1999",
+        "fallback_note": null,
+        "source_title": "John Galliano Fall 1995 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I5",
+        "collection_id": null,
+        "image_url": "https://media.gettyimages.com/id/1429147638/photo/gianfranco-ferre-for-christian-dior-fall-1992-ready-to-wear-runway-show.jpg?s=594x594&w=gi&k=20&c=x2TP3Imr5wNC8VyDizBPEs-kdH2WJF_TE6wLzqvLFSs=",
+        "source_url": "https://www.gettyimages.com/detail/news-photo/gianfranco-ferre-for-christian-dior-fall-1992-ready-to-wear-news-photo/1429147638",
+        "caption": "Dior Fall/Winter 1992 — Gianfranco Ferre for Christian Dior Fall 1992 Ready to Wear Runway... News  Photo - Getty Images",
+        "verification_status": "unverified",
+        "verification_reason": "source page is tier 3 (gettyimages.com)",
+        "subject": "Dior Fall/Winter 1992",
+        "target": "Dior · 1990–1999",
+        "fallback_note": null,
+        "source_title": "Gianfranco Ferre for Christian Dior Fall 1992 Ready to Wear Runway... News  Photo - Getty Images",
+        "source_publisher": "gettyimages.com",
+        "source_tier": 3
+      }
+    ],
+    "gaps_and_conflicts": [
+      "Dior · 1990–1999: menswear: no tenure in seed for 1990–1999.",
+      "Dior · 1990–1999: pre-collections: no tenure in seed for 1990–1999."
+    ],
+    "errors": []
+  }
+}

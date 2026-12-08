@@ -1,0 +1,105 @@
+# Source tiers (D8, extended by user decision 2026-11-30).
+#
+# A domain entry matches that host and all its subdomains (vogue.com matches www.vogue.com).
+# Houses' own websites are tier 1 too; their domains live in data/seed/brands.json
+# (`official_domains`), so adding a house never touches this file.
+#
+# Status rules: >= 2 independent tier-1/2 publishers -> verified; 1 -> single_source;
+# tier 3 only -> unverified. Independence = different publisher, not different domain.
+#
+# Anything not listed here and not blocked is tier 3: it can appear in a report as a
+# citable reference but can never verify a fact on its own (blogs, Wikipedia, ...).
+
+tier_1:
+  - {publisher: Vogue, type: press, domains: [vogue.com, vogue.co.uk, vogue.fr, vogue.it, vogue.de, vogue.es]}
+  - {publisher: WWD, type: press, domains: [wwd.com]}
+  - {publisher: The Business of Fashion, type: press, domains: [businessoffashion.com]}
+  - {publisher: The New York Times, type: press, domains: [nytimes.com]}
+  - {publisher: Reuters, type: press, domains: [reuters.com]}
+  - {publisher: Associated Press, type: press, domains: [apnews.com]}
+  # Museums and archives
+  - {publisher: The Metropolitan Museum of Art, type: museum, domains: [metmuseum.org]}
+  - {publisher: Victoria and Albert Museum, type: museum, domains: [vam.ac.uk]}
+  - {publisher: Palais Galliera, type: museum, domains: [palaisgalliera.paris.fr]}
+  - {publisher: Musée des Arts Décoratifs, type: museum, domains: [madparis.fr]}
+  - {publisher: The Museum at FIT, type: museum, domains: [fitnyc.edu]}
+
+tier_2:
+  # D8 list
+  - {publisher: Dazed, type: press, domains: [dazeddigital.com]}
+  - {publisher: i-D, type: press, domains: [i-d.co, i-d.vice.com]}
+  - {publisher: Harper's Bazaar, type: press, domains: [harpersbazaar.com, harpersbazaar.co.uk]}
+  - {publisher: ELLE, type: press, domains: [elle.com, elle.fr]}
+  - {publisher: The Guardian, type: press, domains: [theguardian.com]}
+  - {publisher: FashionUnited, type: press, domains: [fashionunited.com, fashionunited.uk]}
+  - {publisher: Hypebeast, type: press, domains: [hypebeast.com]}
+  - {publisher: Wallpaper*, type: press, domains: [wallpaper.com]}
+  # Fashion trade press
+  - {publisher: FashionNetwork, type: press, domains: [fashionnetwork.com]}
+  - {publisher: Fashion Week Daily, type: press, domains: [fashionweekdaily.com]}
+  - {publisher: Fashionista, type: press, domains: [fashionista.com]}
+  # Critics and editorial magazines
+  - {publisher: The Cut, type: press, domains: [thecut.com]}
+  - {publisher: W Magazine, type: press, domains: [wmagazine.com]}
+  - {publisher: AnOther, type: press, domains: [anothermag.com]}
+  - {publisher: System Magazine, type: press, domains: [system-magazine.com]}
+  - {publisher: 032c, type: press, domains: [032c.com]}
+  # General press
+  - {publisher: Financial Times, type: press, domains: [ft.com]}
+  - {publisher: The Washington Post, type: press, domains: [washingtonpost.com]}
+  - {publisher: Le Monde, type: press, domains: [lemonde.fr]}
+  - {publisher: Le Figaro, type: press, domains: [lefigaro.fr]}
+  - {publisher: South China Morning Post, type: press, domains: [scmp.com]}
+  - {publisher: The Independent, type: press, domains: [independent.co.uk]}
+
+# Never used as evidence: forums and social media (user decision 2026-11-30).
+blocked:
+  # Matched by registrable-domain label (the name right before the public suffix), so every
+  # country domain and subdomain is covered: "pinterest" blocks pinterest.com, pinterest.ca,
+  # pinterest.co.uk, uk.pinterest.com, ...
+  platforms:
+    - reddit
+    - quora
+    - purseforum
+    - instagram
+    - facebook
+    - tiktok
+    - x
+    - twitter
+    - threads
+    - pinterest
+    - tumblr
+    - youtube
+    - youtu
+    - weibo
+    - xiaohongshu
+  # Exact domains blocked in addition to the platforms (none yet).
+  domains: []
+  # Forum sections on otherwise normal sites (forums.example.com, example.com/forum/...).
+  host_prefixes: [forum., forums., community., boards.]
+  path_markers: [/forum/, /forums/, /threads/, /showthread]
+  # Sent to the search provider as exclude_domains on every call so blocked pages don't take
+  # result slots. Each must be blocked by the rules above (tested). A domain missing here is
+  # still rejected by the validator; this list only saves slots.
+  search_exclude_domains:
+    - reddit.com
+    - quora.com
+    - purseforum.com
+    - instagram.com
+    - facebook.com
+    - tiktok.com
+    - x.com
+    - twitter.com
+    - threads.net
+    - threads.com
+    - pinterest.com
+    - pinterest.ca
+    - pinterest.co.uk
+    - pinterest.fr
+    - pinterest.de
+    - pinterest.com.au
+    - tumblr.com
+    - youtube.com
+    - youtu.be
+    - weibo.com
+    - xiaohongshu.com

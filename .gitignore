@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Environment and secrets
+.env
+*.env
+
+# Cache and generated data
+data/cache.sqlite
+output/
+
+# Local tooling
+.DS_Store
+.ruff_cache/
+.pytest_cache/
+
+# Local assistant instructions (kept on disk, not in the repo)
+CLAUDE.md

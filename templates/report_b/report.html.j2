@@ -1,0 +1,230 @@
+{#- Theme B report. Every block renders only when the report has content for it, so
+    the layout follows the content: no fixed slots, no empty placeholders. -#}
+{%- macro cites(ids) -%}
+{%- if ids %}<sup class="cite">{% for i in ids %}[{{ i }}]{% endfor %}</sup>{% endif -%}
+{%- endmacro -%}
+
+{%- macro claim_text(claim) -%}
+{%- if claim.origin == "seed" -%}
+{{ claim.text }}{{ cites(claim.source_ids) }}
+{%- elif claim.kind == "interpretation" -%}
+<span class="view-tag">{% if claim.attribution == "house" %}House framing ({{ publisher(claim) }}){% elif claim.attribution == "designer" %}Designer's view{% else %}Critic's view{% endif %}</span>
+<span class="view">{{ claim.text }}</span>{{ cites(claim.source_ids) }}
+{%- else -%}
+{{ claim.text }}<span class="nowrap">{{ cites(claim.source_ids) }}<span class="st st-{{ claim.status }}" title="{{ claim.status }}"></span></span>
+{%- endif -%}
+{%- endmacro -%}
+
+{%- macro claims_block(section) -%}
+{%- for claim in section.claims %}<p>{{ claim_text(claim) }}</p>{% endfor -%}
+{%- for claim in section.analysis -%}
+<p class="ai{% if claim.text | length > 280 %} long{% endif %}">{{ claim.text }}</p>
+{%- if claim.source_ids %}<p class="ai-basis">AI interpretation, based on {% for i in claim.source_ids %}[{{ i }}]{% endfor %}</p>{% endif -%}
+{%- endfor -%}
+{%- endmacro -%}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ report.title }} — {{ header.kind_label }}</title>
+<style>{{ css | safe }}</style>{# our own theme file; all report text stays escaped #}
+</head>
+<body>
+<div class="masthead" style='string-set: runhead "{{ css_string(running_title) }}", generated "Generated {{ generated }}"'>
+  <div>FRA — Research report</div>
+  <div>{{ header.kind_label }}</div>
+  <div>{{ date_dots }}</div>
+</div>
+
+{#- ------------------------------------------------------------------ hero #}
+{%- if header.sides %}
+<div class="sides">
+  {%- for side in header.sides %}
+  <div class="side-col">
+    <div class="eyebrow">{{ "ABCDEFGH"[loop.index0] }} · {{ side.period or side.label }}</div>
+    <h1 class="display {{ hero_size(side.headline, len(header.sides)) }}{% if loop.index0 % 2 == 1 %} accent{% endif %}">{{ side.headline }}</h1>
+  </div>
+  {%- endfor %}
+</div>
+{%- else %}
+{%- set inline = report.intent.value in ("brand_period", "brand_director_era") %}
+<div class="hero{% if inline %} inline{% endif %}">
+  <div class="main">
+    <h1 class="display {{ hero_size(header.headline) }}">{{ header.headline }}</h1>
+    {%- if inline and header.subtitle %}
+    <div class="display accent nowrap {{ sub_size(header.subtitle) }}">{{ header.subtitle }}</div>
+    {%- endif %}
+  </div>
+  {%- if not inline and (header.subtitle or header.status or header.context_values) %}
+  <div class="side">
+    {%- if header.subtitle %}<div class="display accent {{ sub_size(header.subtitle, side=True) }}">{{ header.subtitle }}</div>{% endif %}
+    {%- if header.status %}<div><span class="badge">Status: {{ header.status }}</span></div>
+    {%- if header.status_note %}<div class="status-note">{{ header.status_note }}</div>{% endif %}{% endif %}
+    {%- if header.context_values %}
+    <div class="eyebrow">{{ header.context_label }}</div>
+    <div class="context-values">{% for value in header.context_values %}{{ value }}<br>{% endfor %}</div>
+    {%- endif %}
+  </div>
+  {%- endif %}
+</div>
+{%- endif %}
+
+{%- if header.key_facts %}
+<div class="facts">
+  {%- for fact in header.key_facts %}
+  <div class="fact"><div class="eyebrow">{{ fact.label }}</div><div class="value">{{ fact.value }}{{ cites(fact.source_ids) }}</div></div>
+  {%- endfor %}
+</div>
+{%- endif %}
+
+{%- for notice in report.notices %}<div class="notice">{{ notice }}</div>{% endfor %}
+
+{%- if header.timeline %}
+<div class="block">
+  <div class="block-title">{% if report.intent.value == "brand_overview" %}Creative-director timeline{% else %}Career timeline{% endif %}</div>
+  <div class="timeline">
+    {%- for entry in header.timeline %}
+    <div class="cell{% if entry.highlight %} highlight{% endif %}"><div class="when">{{ entry.when }}</div><div class="what">{{ entry.text }}{{ cites(entry.source_ids) }}</div></div>
+    {%- endfor %}
+  </div>
+</div>
+{%- endif %}
+
+{%- if header.tenures %}
+<div class="block">
+  <div class="block-title">Who led the house{% if header.tenures|length > 1 %} · split by tenure{% endif %}</div>
+  <div class="tenures">
+    {%- for band in header.tenures %}
+    <div class="tenure" style="flex: {{ [band.year_to - band.year_from, 1]|max }}"><div class="name">{{ band.label }}</div><div class="years">{{ band.years }}</div></div>
+    {%- endfor %}
+  </div>
+  <div class="band-note">Lines: {{ header.tenures | map(attribute="lines") | sum(start=[]) | unique | join(", ") }}. Resolved from curated tenure data.</div>
+</div>
+{%- endif %}
+
+{%- if header.sides and header.sides | selectattr("years") | list | length > 1 %}
+{%- set longest = header.sides | map(attribute="years") | select | max %}
+<div class="block bars">
+  <div class="block-title bars-title">{% if header.uneven %}Uneven evidence{% else %}Tenure length{% endif %}</div>
+  {%- for side in header.sides if side.years %}
+  <div class="bar-row"><div class="bar-label">{{ side.headline }}</div>
+    <div class="bar-track"><div class="bar side-{{ loop.index0 % 2 }}" style="width: {{ (100 * side.years / longest) | round(1) }}%"></div></div>
+    <div class="bar-value">~{{ side.years }} years</div></div>
+  {%- endfor %}
+  {%- if header.uneven %}<div class="band-note">Conclusions about the shorter tenure rest on far less evidence.</div>{% endif %}
+</div>
+{%- endif %}
+
+{#- -------------------------------------------------------------- sections #}
+{%- for item in sections %}
+{%- set section = item.section %}
+<div class="section{% if item.wide %} wide{% endif %}{% if item.kind == 'comparison' %} keep{% endif %}">
+  <div class="label">
+    <div><span class="num">{{ item.number }}</span> <span class="title">{{ item.title }}</span></div>
+    {%- if item.ai %}<div class="ai-tag">{% if item.kind == "comparison" %}AI summaries{% else %}+ AI interpretation{% endif %}</div>{% endif %}
+  </div>
+  <div class="content">
+  {%- if item.kind == "images" %}
+    <div class="images {{ item.grid }}">
+      {%- for image in item.images %}
+      <figure>
+        <div class="frame">
+          {%- if screen and image.image_url.startswith(("https://", "http://")) %}<img src="{{ image.image_url }}" alt="{{ image.caption }}" referrerpolicy="no-referrer" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'"><div class="link-card" style="display:none">Image could not be loaded here. {% if image.source_url.startswith(("https://", "http://")) %}<a href="{{ image.source_url }}" target="_blank" rel="noopener">Open the source page</a>{% endif %}</div>
+          {%- elif image.image_url in available %}<img src="{{ image.image_url }}" alt="{{ image.caption }}">
+          {%- else %}<div class="link-card">Image not embedded: see Image credits.</div>{% endif %}</div>
+        <figcaption><span class="subject">{{ image.subject | truncate(70) }}</span> · {{ image.source_publisher or "source" }}{% if image.source_tier %} · tier {{ image.source_tier }}{% endif %}
+        {%- if image.fallback_note %}<br><span class="fallback">{{ image.fallback_note }}</span>{% endif %}</figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  {%- elif item.kind == "comparison" %}
+    {%- set comparison = report.comparison %}
+    <table class="compare">
+      <tr><th></th>{% for side in comparison.sides %}<th>{{ side_names[loop.index0] }}</th>{% endfor %}</tr>
+      {%- for axis in comparison.axes %}
+      <tr><th>{{ axis.axis }}</th>
+        {%- for cell in axis.cells %}
+        <td>{% if cell.summary %}<div class="kw">{{ cell.keywords or "" }}{{ cites(cell.summary.source_ids) }}</div><div class="summary">{{ cell.summary.text }}</div>{% endif %}</td>
+        {%- endfor %}</tr>
+      {%- endfor %}
+    </table>
+    <div class="compare-note">AI summaries of the cited sources.</div>
+    {%- set notes = comparison.axes | selectattr("comparison") | list %}
+    {%- if notes %}
+    <div class="axis-notes">
+      {%- for axis in notes %}
+      <div class="axis"><div class="axis-name">{{ axis.axis }}</div><p class="ai">{{ axis.comparison.text }}</p></div>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+  {%- elif item.kind == "gaps" %}
+    {%- if report.gaps_and_conflicts %}
+    <ul class="gaps">{% for gap in report.gaps_and_conflicts %}<li class="{% if gap.startswith('Conflict') %}conflict{% endif %}">{{ gap }}</li>{% endfor %}</ul>
+    {%- else %}<p>None found.</p>{% endif %}
+  {%- elif item.kind == "cards" %}
+    <div class="cards">
+      {%- for claim in section.claims %}
+      <div class="card"><div class="letter">{{ "ABCDEFGHIJKLMNOPQRSTUVWXYZ"[loop.index0 % 26] }}</div><div>{{ claim_text(claim) }}</div>
+        {%- if claim.kind == "fact" and claim.origin == "web" %}<div class="status">Status: {{ claim.status | replace("_", " ") }}</div>{% endif %}</div>
+      {%- endfor %}
+    </div>
+    {%- for claim in section.analysis %}<p class="ai">{{ claim.text }}</p>{% endfor %}
+  {%- else %}
+    {{ claims_block(section) }}
+    {%- if section.subsections %}
+    {%- if section.subsections | length <= 3 and section.subsections | map(attribute="claims") | map("length") | sum <= 6 %}
+    <div class="columns">
+      {%- for sub in section.subsections %}<div class="col"><div class="col-title">{{ sub.title }}</div>{{ claims_block(sub) }}</div>{% endfor %}
+    </div>
+    {%- else %}
+    <div class="stack">
+      {%- for sub in section.subsections %}<div class="group"><div class="col-title">{{ sub.title }}</div>{{ claims_block(sub) }}</div>{% endfor %}
+    </div>
+    {%- endif %}
+    {%- endif %}
+  {%- endif %}
+  </div>
+</div>
+{%- endfor %}
+
+{#- ------------------------------------------------------------ references #}
+<div class="references">
+  <div class="ref-head"><div class="num">{{ references_number }}</div><div class="display title">References</div></div>
+  <h3 class="sub">How to read this report</h3>
+  <div class="legend">
+    <div><span class="st st-verified"></span><b>Verified</b>2+ tier 1–2 publishers, at least one independent of the house</div>
+    <div><span class="st st-single_source"></span><b>Single source</b>one tier 1–2 publisher, or the house alone</div>
+    <div><span class="st st-conflicting"></span><b>Conflicting</b>sources disagree</div>
+    <div><span class="st st-unverified"></span><b>Unverified</b>tier 3 only</div>
+  </div>
+  <p class="band-note">Sections marked <i>AI interpretation</i> are analysis, not sourced fact. Tenure facts come from curated tenure data.</p>
+  <table class="refs">
+    <tr><th>#</th><th>Title · publisher</th><th>Tier</th><th class="date">Retrieved</th></tr>
+    {%- for source in report.sources %}
+    <tr><td class="sid">{{ source.source_id }}</td>
+      <td>{{ source.title }}<div class="pub">{{ source.publisher }} · {{ source.url }}</div></td>
+      <td class="tier">{{ source.tier }}{% if source.source_type == "official" %} · house{% elif source.source_type == "seed" %} · tenure data{% endif %}</td>
+      <td class="date">{{ source.retrieved_at.strftime("%d.%m.%Y") }}</td></tr>
+    {%- endfor %}
+  </table>
+  {%- if report.context_sources %}
+  <h3 class="sub">Context sources (shown, not counted)</h3>
+  <table class="refs">
+    {%- for source in report.context_sources %}
+    <tr><td class="sid">{{ source.source_id }}</td><td>{{ source.title }}<div class="pub">{{ source.publisher }} · {{ source.url }}</div></td><td class="tier">{{ source.tier }}</td><td class="date">{{ source.retrieved_at.strftime("%d.%m.%Y") }}</td></tr>
+    {%- endfor %}
+  </table>
+  {%- endif %}
+  {%- if verified_images %}
+  <h3 class="sub">Image credits</h3>
+  <div class="credits">
+    {%- for image in verified_images | unique(attribute="source_url") %}<div><b>{{ image.subject | truncate(80) }}</b> · {{ image.source_publisher }} · {{ image.source_url }}</div>{% endfor %}
+  </div>
+  {%- endif %}
+  {%- if report.errors %}
+  <h3 class="sub">Errors</h3>
+  <div class="errors">{% for error in report.errors %}<div>{{ error }}</div>{% endfor %}</div>
+  {%- endif %}
+</div>
+</body>
+</html>

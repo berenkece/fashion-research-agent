@@ -1,0 +1,1030 @@
+{
+  "key": "f782051056a14114",
+  "label": "Who is Jonathan Anderson?",
+  "saved_at": "2026-12-08T08:15:43.821840Z",
+  "query": {
+    "raw_query": "Who is Jonathan Anderson?",
+    "intent": "person_profile",
+    "targets": [
+      {
+        "brand": null,
+        "director": "Jonathan Anderson",
+        "season_type": null,
+        "season_candidates": [],
+        "season_year": null,
+        "line": null,
+        "collection_name": null,
+        "year_from": null,
+        "year_to": null,
+        "resolved_director_ids": [
+          "jonathan-anderson"
+        ],
+        "resolution_outcome": "resolved",
+        "resolution_notes": [
+          "Loewe — Jonathan Anderson: 2013–2025 (womenswear_rtw, menswear, pre_collection)",
+          "Dior — Jonathan Anderson: 2025–present (menswear, couture, womenswear_rtw, pre_collection)"
+        ]
+      }
+    ],
+    "topic": null,
+    "comparison_axes": [],
+    "as_of_date": "2026-12-08",
+    "season_context": null,
+    "parse_notes": []
+  },
+  "report": {
+    "title": "Jonathan Anderson",
+    "intent": "person_profile",
+    "header": {
+      "kind_label": "Person profile",
+      "headline": "Jonathan Anderson",
+      "subtitle": null,
+      "status": null,
+      "status_note": null,
+      "context_label": "Houses covered",
+      "context_values": [
+        "Loewe",
+        "Dior"
+      ],
+      "key_facts": [],
+      "timeline": [
+        {
+          "when": "2013–2025",
+          "text": "Loewe · creative director",
+          "highlight": false,
+          "source_ids": []
+        },
+        {
+          "when": "2025–present",
+          "text": "Dior · creative director",
+          "highlight": false,
+          "source_ids": []
+        },
+        {
+          "when": "2025",
+          "text": "Left Loewe",
+          "highlight": false,
+          "source_ids": [
+            "S11",
+            "S25",
+            "S30"
+          ]
+        }
+      ],
+      "tenures": [],
+      "sides": [],
+      "uneven": false
+    },
+    "raw_query": "Who is Jonathan Anderson?",
+    "as_of_date": "2026-12-08",
+    "notices": [],
+    "sections": [
+      {
+        "title": "Overview",
+        "claims": [
+          {
+            "text": "Anderson is known for turning Loewe into a culturally minded house that combines craft with a cerebral, playful approach and Spanish references.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S11"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          },
+          {
+            "text": "Anderson’s collections are often described as exacting and conceptually rich, with silhouettes and cultural references that challenge how people look at clothes.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S6"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          },
+          {
+            "text": "His work is widely read as innovative and gender-fluid, with a strong emphasis on craftsmanship.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S26"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Visual Research",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Inspirations & point of view",
+        "claims": [
+          {
+            "text": "For Dior pre-fall 2027, Anderson framed the collection as a celebration of Irish craft and drew on Irish culture, textiles, writers, and his own heritage.",
+            "kind": "fact",
+            "source_ids": [
+              "S8"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Anderson has said that craft should be open and that contemporary work can break conventions through ancient techniques used in new forms.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S2"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "designer",
+            "notes": []
+          },
+          {
+            "text": "He has said that ceramics helped shape his thinking about clothing because he sees the body in relation to the vessel.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S32"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": "designer",
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "Anderson’s point of view is grounded in the idea that craft is not conservative but a means of opening fashion up, using old techniques to produce new forms. He has also linked his thinking to ceramics, treating clothing through a relation between body and vessel, which helps explain the structural and object-like cast of his work. At Dior, that outlook extends into a declared engagement with Irish craft and culture, tying personal heritage to textile and literary reference.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S2",
+              "S32",
+              "S8"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Design signature",
+        "claims": [
+          {
+            "text": "His work often pairs craft-heavy materials and techniques with a sense of distortion or surprise, such as leather, tweeds, pleats, cages, wiring, and hand-finished surfaces.",
+            "kind": "fact",
+            "source_ids": [
+              "S4",
+              "S6",
+              "S15",
+              "S16",
+              "S27"
+            ],
+            "status": "verified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "At Loewe, he became known for radical reduction, including one-silhouette dressing, shrunken or supersized proportions, and stripped-back daywear.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S13",
+              "S17",
+              "S6"
+            ],
+            "status": "verified",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          },
+          {
+            "text": "Anderson’s work repeatedly uses sculptural, geometric, and deliberately altered silhouettes.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S29",
+              "S6",
+              "S13"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "His design signature centers on sculptural, geometric silhouettes that are deliberately shifted away from ordinary proportion. At Loewe in particular, this often took the form of radical reduction, from one-silhouette dressing to shrunken or enlarged volumes and stripped-back daywear, while craft-intensive materials and handwork were used to introduce distortion, tension, or surprise. The result is a body of work recognized for making construction and surface feel both exacting and unstable at once.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S29",
+              "S6",
+              "S13",
+              "S17",
+              "S4",
+              "S15",
+              "S16",
+              "S27"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Key collections",
+        "claims": [
+          {
+            "text": "Loewe Spring 2025 was built around radical reduction, with hoop dresses in silk georgette over delicate cages and only a few styling gestures.",
+            "kind": "fact",
+            "source_ids": [
+              "S6",
+              "S17"
+            ],
+            "status": "verified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Loewe RTW Spring 2024 focused on daywear that balanced classic and eccentric elements.",
+            "kind": "fact",
+            "source_ids": [
+              "S13"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Loewe RTW Fall 2022 pushed the brand into surreal territory.",
+            "kind": "fact",
+            "source_ids": [
+              "S13",
+              "S29"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Dior Summer 2026 drew on 18th-century French influences and presented a romantic, pared-down update to the Lady Dior.",
+            "kind": "fact",
+            "source_ids": [
+              "S1",
+              "S31"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Perspectives",
+        "claims": [
+          {
+            "text": "Reviewers said his Loewe spring 2025 show showed that stripping away noise could still leave room for imagination, whimsy, and craft.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S6",
+              "S17"
+            ],
+            "status": "verified",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          },
+          {
+            "text": "Critics have called Anderson a designer’s designer because of his exacting silhouettes, far-flung references, and strong concepts.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S6"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          },
+          {
+            "text": "Commentators described his Dior work as a compounding of earlier ideas that was becoming more precise and seductive.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S16"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "Anderson is often positioned as a designer’s designer, valued for the rigor of his silhouettes, the breadth of his references, and the force of his concepts. Critical readings of the Loewe spring 2025 collection suggest that his work can become more imaginative, whimsical, and craft-focused as it becomes more reduced, while responses to Dior describe a sharpening and intensifying of ideas already present in his practice. Taken together, these views place him as a designer whose authority comes from precision rather than excess.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S6",
+              "S17",
+              "S16"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Influence & legacy",
+        "claims": [
+          {
+            "text": "Anderson created the Loewe Foundation Craft Prize in 2016 to celebrate excellence, artistic merit, and newness in modern craftsmanship.",
+            "kind": "fact",
+            "source_ids": [
+              "S19"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "He is credited with reshaping Loewe into a cultural brand with a prismatic identity that linked craft to abstraction and Spanish references.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S11"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "Anderson’s influence is closely tied to how Loewe was recast during his tenure as a cultural brand with a prismatic identity, connecting craft to abstraction and Spanish reference points. That legacy is not only aesthetic but institutional: the Loewe Foundation Craft Prize formalized his commitment to modern craftsmanship and helped make craft central to the house’s public cultural position. He is therefore read as having expanded the role of craft from technique into a broader framework for brand meaning and fashion discourse.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S19",
+              "S11",
+              "S28"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Career in brief",
+        "claims": [
+          {
+            "text": "Loewe — Jonathan Anderson: 2013–2025 (womenswear ready-to-wear, menswear, pre-collections).",
+            "kind": "fact",
+            "source_ids": [
+              "S28"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Dior — Jonathan Anderson: 2025–present (menswear, haute couture, womenswear ready-to-wear, pre-collections).",
+            "kind": "fact",
+            "source_ids": [
+              "S28"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Anderson launched JW Anderson in 2008 and later expanded it from menswear into womenswear.",
+            "kind": "fact",
+            "source_ids": [
+              "S11",
+              "S35"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "He was named creative director of Loewe in 2013 and later moved on to Dior in 2025.",
+            "kind": "fact",
+            "source_ids": [
+              "S11",
+              "S25",
+              "S30"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "He studied at the London College of Fashion and began his career in visual merchandising at Prada before starting his own label.",
+            "kind": "fact",
+            "source_ids": [
+              "S35",
+              "S27"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Gaps & Conflicts",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "References",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      }
+    ],
+    "comparison": null,
+    "sources": [
+      {
+        "source_id": "S1",
+        "collection_id": null,
+        "title": "Lady Dior by Jonathan Anderson - womens-fashion - Fashion & Accessories | DIOR",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/en_us/fashion/womens-fashion/bags/lady-dior-by-jonathan-anderson",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S2",
+        "collection_id": null,
+        "title": "The winner of the LOEWE FOUNDATION Craft Prize 2019 is…",
+        "publisher": "Loewe",
+        "url": "https://craftprize.loewe.com/en/craftprize2019",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S3",
+        "collection_id": null,
+        "title": "LOEWE Craft Prize 2017",
+        "publisher": "Loewe",
+        "url": "https://craftprize.loewe.com/en/craftprize2017",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S4",
+        "collection_id": null,
+        "title": "Winner of the LOEWE FOUNDATION Craft Prize 2022",
+        "publisher": "Loewe",
+        "url": "https://craftprize.loewe.com/en/craftprize2022",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S5",
+        "collection_id": null,
+        "title": "LOEWE Craft Prize 2018",
+        "publisher": "Loewe",
+        "url": "https://craftprize.loewe.com/en/craftprize2018",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S6",
+        "collection_id": null,
+        "title": "Loewe Spring 2025 Ready-to-Wear Runway, Fashion Show & Collection Review: Hoop Dresses Are Thrust Into the 21st Century.",
+        "publisher": "WWD",
+        "url": "https://wwd.com/runway/spring-2025/paris/loewe/review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S7",
+        "collection_id": null,
+        "title": "New creative directors - LOEWE",
+        "publisher": "Loewe",
+        "url": "https://www.loewe.com/usa/en/pd/stories/new-creative-directors.html",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S8",
+        "collection_id": null,
+        "title": "Dior Pre-Fall 2027 Ready-to-Wear Runway, Fashion Show & Collection Review",
+        "publisher": "WWD",
+        "url": "https://wwd.com/runway/pre-fall-2027/paris/christian-dior/review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S9",
+        "collection_id": null,
+        "title": "Discover the makeup look from the latest Dior fashion show | DIOR",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/en_int/beauty/page/make-up-look-dior-ready-to-wear-show.html",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S10",
+        "collection_id": null,
+        "title": "Loewe Fall 2025 Ready to Wear Runway, Fashion Show & Collection Review",
+        "publisher": "WWD",
+        "url": "https://wwd.com/runway/fall-2025/paris/loewe/review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S11",
+        "collection_id": null,
+        "title": "Speaker Details: WWD Apparel & Retail CEO Summit",
+        "publisher": "WWD",
+        "url": "https://www.events.wwd.com/ApparelandRetailCEOSummit/speaker/514817/jonathan-anderson",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S12",
+        "collection_id": null,
+        "title": "Discover the makeup look from the latest Dior fashion show | DIOR CA",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/en_ca/beauty/page/make-up-look-dior-ready-to-wear-show.html",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S13",
+        "collection_id": null,
+        "title": "Loewe",
+        "publisher": "WWD",
+        "url": "https://wwd.com/fashion-shows-reviews/fashion-designer/loewe",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S14",
+        "collection_id": null,
+        "title": "Make-up look : Dior prêt-à-porter lente-zomer 2024 show | DIOR BE",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/nl_be/beauty/page/make-up-look-dior-ready-to-wear-show.html",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S15",
+        "collection_id": null,
+        "title": "Jonathan Anderson Dior Fall/Winter 2026 Paris Fashion Week Runway Collection | Hypebeast",
+        "publisher": "Hypebeast",
+        "url": "https://hypebeast.com/2026/1/jonathan-anderson-dior-fall-winter-2026-paris-fashion-week-runway-collection",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S16",
+        "collection_id": null,
+        "title": "Jonathan Anderson Is “Moving the Heaviness of Heritage” at Dior | AnOther",
+        "publisher": "AnOther",
+        "url": "https://www.anothermag.com/fashion-beauty/17520/dior-jonathan-anderson-spring-summer-2027-review-paris-fashion-week",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S17",
+        "collection_id": null,
+        "title": "Loewe Spring 2025 Review: Radical Reduction",
+        "publisher": "ELLE",
+        "url": "https://www.elle.com/runway/a62267723/loewe-spring-2025-review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S18",
+        "collection_id": null,
+        "title": "Loewe Spring 2027 Review: New England Sportswear Meets Spanish Drama",
+        "publisher": "ELLE",
+        "url": "https://www.elle.com/runway/a73992653/loewe-spring-2027-review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S19",
+        "collection_id": null,
+        "title": "How Jonathan Anderson Became Fashion’s Most Prolific Designer | AnOther",
+        "publisher": "AnOther",
+        "url": "https://www.anothermag.com/fashion-beauty/11879/jonathan-anderson-jw-loewe-susannah-frankel-interview-another-magazine-aw19-2019",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S20",
+        "collection_id": null,
+        "title": "In conversation. Jonathan Anderson and Magdalene Odundo. - Issue 25 - System Magazine",
+        "publisher": "System Magazine",
+        "url": "https://system-magazine.com/issues/issue-25/in-conversation-jonathan-anderson-magdalene-odundo-andrew-bonacina",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S21",
+        "collection_id": null,
+        "title": "Loewe: A Jonathan Anderson Retrospective - Academy by FASHIONPHILE",
+        "publisher": "fashionphile.com",
+        "url": "https://www.fashionphile.com/blogs/academy/loewe-a-jonathan-anderson-retrospective",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S22",
+        "collection_id": null,
+        "title": "Jonathan Anderson’s Dior: Merging Raw Edge with Classicism",
+        "publisher": "lampoonmagazine.com",
+        "url": "https://lampoonmagazine.com/jonathan-anderson-dior-show-2025-men-roughness-classicism-dualism",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S23",
+        "collection_id": null,
+        "title": "Jonathan Anderson: Dior’s Visionary Creative Director Leading a New Fashion Era",
+        "publisher": "royalfashionpolice.substack.com",
+        "url": "https://royalfashionpolice.substack.com/p/jonathan-anderson-diors-visionary",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S24",
+        "collection_id": null,
+        "title": "THE LOEWE BAGS BY JONATHAN ANDERSON | OTTODISANPIETRO",
+        "publisher": "ottodisanpietro.com",
+        "url": "https://ottodisanpietro.com/blogs/editorial/the-loewe-bags-by-jonathan-anderson",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S25",
+        "collection_id": null,
+        "title": "Jonathan Anderson to succeed as Dior women's creative director - RUSSH",
+        "publisher": "russh.com",
+        "url": "https://www.russh.com/jonathan-anderson-dior-womens-creative-director",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S26",
+        "collection_id": null,
+        "title": "Jonathan Anderson Named Sole Creative Director at Dior",
+        "publisher": "thevanillaissue.com",
+        "url": "https://www.thevanillaissue.com/2025/06/jonathan-anderson-named-sole-creative-director-at-dior",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S27",
+        "collection_id": null,
+        "title": "Dior: Jonathan Anderson nommé directeur artistique des collections",
+        "publisher": "icibeyrouth.com",
+        "url": "https://icibeyrouth.com/articles/1317098/dior-jonathan-anderson-nomme-directeur-artistique-des-collections",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S28",
+        "collection_id": null,
+        "title": "Jonathan Anderson (fashion designer)",
+        "publisher": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Jonathan_Anderson_(fashion_designer)",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S29",
+        "collection_id": null,
+        "title": "Jonathan Anderson’s Best Fashion Moments Over The Years",
+        "publisher": "coveteur.com",
+        "url": "https://coveteur.com/best-jonathan-anderson-fashion-moments",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S30",
+        "collection_id": null,
+        "title": "Dior picks Jonathan Anderson | LinkedIn",
+        "publisher": "linkedin.com",
+        "url": "https://www.linkedin.com/news/story/dior-picks-jonathan-anderson-7382210",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S31",
+        "collection_id": null,
+        "title": "The Best of Dior 2025 Designs with Jonathan Anderson – Coco Approved Studio",
+        "publisher": "cocoapproved.com",
+        "url": "https://cocoapproved.com/blogs/style/dior-designs-under-jonathan-anderson-as-creative-director-2026-spring-summer-runway",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S32",
+        "collection_id": null,
+        "title": "PIN–UP | JONATHAN ANDERSON",
+        "publisher": "pinupmagazine.org",
+        "url": "https://www.pinupmagazine.org/articles/jonathan-anderson-interview",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S33",
+        "collection_id": null,
+        "title": "Jonathan Anderson Explores Romantic Lightness For Dior Spring 2027 | PurseBlog",
+        "publisher": "purseblog.com",
+        "url": "https://www.purseblog.com/dior/dior-spring-2027-review",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S34",
+        "collection_id": null,
+        "title": "Dior Doesn’t Belong to Jonathan Anderson",
+        "publisher": "thefashionnotebook.substack.com",
+        "url": "https://thefashionnotebook.substack.com/p/dior-doesnt-belong-to-jonathan-anderson",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S35",
+        "collection_id": null,
+        "title": "The Rise of Fashion Wunderkind Jonathan Anderson - CFDA",
+        "publisher": "cfda.com",
+        "url": "https://cfda.com/news/the-rise-of-fashion-wunderkind-jonathan-anderson",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      },
+      {
+        "source_id": "S36",
+        "collection_id": null,
+        "title": "Jonathan Anderson: Speed and Substance – SURFACE",
+        "publisher": "surfacemag.com",
+        "url": "https://www.surfacemag.com/articles/jonathan-anderson-speed-and-substance",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T08:15:43.805348Z"
+      }
+    ],
+    "context_sources": [],
+    "images": [
+      {
+        "image_id": "I1",
+        "collection_id": null,
+        "image_url": "http://assets.vogue.com/photos/67b7627270d5e8d63eed7fc8/master/pass/JONATHANANDE-VOGUEB-20225-STORY.jpg",
+        "source_url": "https://www.vogue.com/article/who-is-the-next-jonathan-anderson",
+        "caption": "Jonathan Anderson — Who is the next Jonathan Anderson? | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Jonathan Anderson",
+        "subject": "Jonathan Anderson",
+        "target": "Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Who is the next Jonathan Anderson? | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I2",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/66f6ac924110e85248dc2d62/master/w_2560%2Cc_limit/00001-loewe-spring-2025-ready-to-wear-credit-gorunway.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/loewe",
+        "caption": "Loewe Spring/Summer 2025 — Loewe Spring 2025 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Loewe Spring/Summer 2025",
+        "subject": "Loewe Spring/Summer 2025",
+        "target": "Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Loewe Spring 2025 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I3",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/66f6ac99451e29a2d0490925/master/w_2560%2Cc_limit/00006-loewe-spring-2025-ready-to-wear-credit-gorunway.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2025-ready-to-wear/loewe",
+        "caption": "Loewe Spring/Summer 2025 — Loewe Spring 2025 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Loewe Spring/Summer 2025",
+        "subject": "Loewe Spring/Summer 2025",
+        "target": "Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Loewe Spring 2025 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I4",
+        "collection_id": null,
+        "image_url": "https://wwd.com/wp-content/uploads/2023/09/loewe-rtw-spring-24-pfw-0001.jpg",
+        "source_url": "https://wwd.com/runway/spring-2024/paris/loewe/review/",
+        "caption": "Loewe Spring/Summer 2024 — Loewe Took High-waisted Pants to New Extremes for Spring 2024",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (WWD) names Loewe Spring/Summer 2024",
+        "subject": "Loewe Spring/Summer 2024",
+        "target": "Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Loewe Took High-waisted Pants to New Extremes for Spring 2024",
+        "source_publisher": "WWD",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I5",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/6516d53465c614b2d1364254/master/w_1280%2Cc_limit/00001%25E2%2580%2594loewe-spring-2024-ready-to-wear-credit-gorunway.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2024-ready-to-wear/loewe",
+        "caption": "Loewe Spring/Summer 2024 — Loewe Spring 2024 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Loewe Spring/Summer 2024",
+        "subject": "Loewe Spring/Summer 2024",
+        "target": "Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Loewe Spring 2024 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I6",
+        "collection_id": null,
+        "image_url": "https://cdn.mos.cms.futurecdn.net/RGGKxajTixWd2Fmami9XhZ.jpg",
+        "source_url": "https://www.wallpaper.com/fashion-beauty/jonathan-anderson-dior-womenswear-debut",
+        "caption": "Jonathan Anderson runway — Jonathan Anderson's first Dior womenswear collection recodes the archive |  Wallpaper*",
+        "verification_status": "verified",
+        "verification_reason": "tier-2 page (Wallpaper*) names Jonathan Anderson runway",
+        "subject": "Jonathan Anderson runway",
+        "target": "Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Jonathan Anderson's first Dior womenswear collection recodes the archive |  Wallpaper*",
+        "source_publisher": "Wallpaper*",
+        "source_tier": 2
+      },
+      {
+        "image_id": "I7",
+        "collection_id": null,
+        "image_url": "https://cdn.mos.cms.futurecdn.net/taXxSxMepUYYaH4mShnHun.jpg",
+        "source_url": "https://www.whowhatwear.com/fashion/runway/loewe-paris-fashion-week-spring-summer-2025",
+        "caption": "Loewe Spring/Summer 2025 — 5 Ways Loewe's Spring 2025 Show Spoke to Us | Who What Wear",
+        "verification_status": "unverified",
+        "verification_reason": "source page is tier 3 (whowhatwear.com)",
+        "subject": "Loewe Spring/Summer 2025",
+        "target": "Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "5 Ways Loewe's Spring 2025 Show Spoke to Us | Who What Wear",
+        "source_publisher": "whowhatwear.com",
+        "source_tier": 3
+      },
+      {
+        "image_id": "I8",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/6a056b8eedc263f1343d79c6/master/w_2560%2Cc_limit/00001-christian-dior-resort-2027-credit-gorunway.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/resort-2027/christian-dior",
+        "caption": "Dior Pre-Fall 2027 — Christian Dior Resort 2027 Collection | Vogue",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name PRE_FALL 2027",
+        "subject": "Dior Pre-Fall 2027",
+        "target": "Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Christian Dior Resort 2027 Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I9",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/6940256650a026d69f789ca7/master/w_2560%2Cc_limit/00003-christian-dior-pre-fall-2026-credit-brand.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/pre-fall-2026/christian-dior",
+        "caption": "Dior Pre-Fall 2027 — Christian Dior Pre-Fall 2026 Collection | Vogue",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name PRE_FALL 2027",
+        "subject": "Dior Pre-Fall 2027",
+        "target": "Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Christian Dior Pre-Fall 2026 Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      }
+    ],
+    "gaps_and_conflicts": [],
+    "errors": []
+  }
+}

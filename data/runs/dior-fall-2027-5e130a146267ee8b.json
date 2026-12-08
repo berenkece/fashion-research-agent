@@ -1,0 +1,520 @@
+{
+  "key": "5e130a146267ee8b",
+  "label": "Dior Fall 2027",
+  "saved_at": "2026-12-04T13:06:26.043650Z",
+  "query": {
+    "raw_query": "Dior Fall 2027",
+    "intent": "collection",
+    "targets": [
+      {
+        "brand": "Dior",
+        "director": null,
+        "season_type": null,
+        "season_candidates": [
+          "PRE_FALL",
+          "FW"
+        ],
+        "season_year": 2027,
+        "line": null,
+        "collection_name": null,
+        "year_from": null,
+        "year_to": null,
+        "resolved_director_ids": [
+          "jonathan-anderson"
+        ],
+        "resolution_outcome": "ambiguous",
+        "resolution_notes": [
+          "season 'Fall 2027' is ambiguous: PRE_FALL or FW",
+          "ambiguous season: PRE_FALL 2027 or FW 2027; resolved each candidate",
+          "PRE_FALL 2027 → Jonathan Anderson (resolved)",
+          "FW 2027 → Jonathan Anderson (resolved)"
+        ]
+      }
+    ],
+    "topic": null,
+    "comparison_axes": [],
+    "as_of_date": "2026-12-04",
+    "season_context": null,
+    "parse_notes": []
+  },
+  "report": {
+    "title": "Dior · Pre-Fall 2027 or Fall/Winter 2027",
+    "intent": "collection",
+    "header": {
+      "kind_label": "Collection report",
+      "headline": "Dior",
+      "subtitle": "Pre-Fall 2027 or Fall/Winter 2027",
+      "status": null,
+      "status_note": null,
+      "context_label": null,
+      "context_values": [],
+      "key_facts": [
+        {
+          "label": "House",
+          "value": "Dior",
+          "source_ids": []
+        },
+        {
+          "label": "Venue · Date",
+          "value": "Trinity College Dublin, Old Library · 4 Dec 2026",
+          "source_ids": [
+            "S1",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8"
+          ]
+        }
+      ],
+      "timeline": [],
+      "tenures": [],
+      "sides": [],
+      "uneven": false
+    },
+    "raw_query": "Dior Fall 2027",
+    "as_of_date": "2026-12-04",
+    "notices": [
+      "Dior Fall/Winter 2027 is not shown yet as of 2026-12-04: it is an announced collection. No looks or reviews exist yet; this report covers the announcement and context."
+    ],
+    "sections": [
+      {
+        "title": "Collection Overview",
+        "claims": [
+          {
+            "text": "Dior will present its Fall 2027 collection at Trinity College Dublin’s Old Library on 4 December 2026, and the house says this will be its first show in Ireland.",
+            "kind": "fact",
+            "source_ids": [
+              "S1",
+              "S3",
+              "S4",
+              "S5",
+              "S6",
+              "S7",
+              "S8"
+            ],
+            "status": "verified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "The collection is being shown as a runway presentation rather than a lookbook, marking a format shift for Dior’s pre-fall season.",
+            "kind": "fact",
+            "source_ids": [
+              "S2",
+              "S3"
+            ],
+            "status": "verified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Historical Context",
+        "claims": [
+          {
+            "text": "At the time of the show, Jonathan Anderson was Dior’s creative director and the presentation was framed as his first runway show in Ireland and in his home country.",
+            "kind": "fact",
+            "source_ids": [
+              "S3",
+              "S5",
+              "S7",
+              "S8"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "The announcement positioned the show as a personal milestone for Anderson because he began his fashion career in Dublin.",
+            "kind": "fact",
+            "source_ids": [
+              "S3",
+              "S4",
+              "S5",
+              "S7",
+              "S8"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Creative Direction",
+        "claims": [
+          {
+            "text": "Dior said the collection would be unveiled against the backdrop of Trinity College’s Old Library, an 18th-century building that houses a major academic and cultural institution.",
+            "kind": "fact",
+            "source_ids": [
+              "S2",
+              "S3",
+              "S7"
+            ],
+            "status": "verified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Design Language",
+        "claims": [
+          {
+            "text": "The show announcement used a four-leaf clover motif, which Dior and coverage around the event linked to Anderson’s tenure at the house.",
+            "kind": "fact",
+            "source_ids": [
+              "S2",
+              "S4",
+              "S5"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Visual Research",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Critical Analysis",
+        "claims": [
+          {
+            "text": "Coverage described the Dublin presentation as a significant moment for Dior because it combines Irish cultural history, literary associations and modern luxury branding.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S3",
+              "S8"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "The available claims frame the Dublin presentation as notable less for detailed design information than for how Dior is staging the collection through place, format and authorship. A runway presentation at Trinity College’s Old Library, described by the house as its first show in Ireland and a shift from the usual pre-fall format, suggests an effort to give this season greater event status and institutional resonance. Coverage also casts the setting as a meaningful convergence of Irish cultural references and luxury branding, but that critical reading is based on limited, single-source material and is not yet matched here by broader evidence about the collection itself.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S1",
+              "S3",
+              "S4",
+              "S5",
+              "S6",
+              "S7",
+              "S8",
+              "S2"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Gaps & Conflicts",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "References",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      }
+    ],
+    "comparison": null,
+    "sources": [
+      {
+        "source_id": "S1",
+        "collection_id": null,
+        "title": "Fall 2027 Show - womens-fashion - Fashion & Accessories | DIOR US",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/en_us/fashion/womens-fashion/ready-to-wear-shows/fall-2027-show",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-04T13:06:12.309656Z"
+      },
+      {
+        "source_id": "S2",
+        "collection_id": null,
+        "title": "Dior to Stage Pre-Fall 2027 Show at Trinity College Dublin in December",
+        "publisher": "WWD",
+        "url": "https://wwd.com/fashion-news/fashion-scoops/dior-pre-fall-2027-trinity-college-dublin-december-1239066661",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-04T13:06:12.309656Z"
+      },
+      {
+        "source_id": "S3",
+        "collection_id": null,
+        "title": "Dior to Stage Pre-Fall 2027 Show at Trinity College Dublin | Hypebeast",
+        "publisher": "Hypebeast",
+        "url": "https://hypebeast.com/2026/7/dior-jonathan-anderson-stage-pre-fall-2027-show-trinity-college-dublin-ireland",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-04T13:06:12.309656Z"
+      },
+      {
+        "source_id": "S4",
+        "collection_id": null,
+        "title": "Jonathan Anderson Announces Dior Fall 2027 Show at Trinity College Dublin – The University Times",
+        "publisher": "universitytimes.ie",
+        "url": "https://universitytimes.ie/2026/07/jonathan-anderson-announces-dior-fall-2027-show-at-trinity-college-dublin",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:06:12.309656Z"
+      },
+      {
+        "source_id": "S5",
+        "collection_id": null,
+        "title": "Dior to host Pre-Fall 2027 show in Trinity College Dublin's Old Library | Visit Trinity",
+        "publisher": "visittrinity.ie",
+        "url": "https://www.visittrinity.ie/blog/dior-to-host-pre-fall-2027-show-in-trinity-college-dublins-old-library",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:06:12.309656Z"
+      },
+      {
+        "source_id": "S6",
+        "collection_id": null,
+        "title": "Dior Fall 2027 Fashion Show - News & Events | Trinity College Dublin",
+        "publisher": "tcd.ie",
+        "url": "https://www.tcd.ie/news_events/articles/2026/dior-fall-2027-fashion-show--",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:06:12.309656Z"
+      },
+      {
+        "source_id": "S7",
+        "collection_id": null,
+        "title": "Dior: Jonathan Anderson to unveil Fall 2027 collection in Dublin",
+        "publisher": "bbc.com",
+        "url": "https://www.bbc.com/news/articles/c5yw8yy6nx9o",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:06:12.309656Z"
+      },
+      {
+        "source_id": "S8",
+        "collection_id": null,
+        "title": "Dior Fall 2027: Jonathan Anderson Announces First Ireland show",
+        "publisher": "harpersbazaar.com.au",
+        "url": "https://harpersbazaar.com.au/jonathan-anderson-dior-fall-2027-dublin-trinity-college",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:06:12.309656Z"
+      },
+      {
+        "source_id": "S9",
+        "collection_id": null,
+        "title": "Christian Dior Fall 2027 Womenswear | SHOWstudio",
+        "publisher": "showstudio.com",
+        "url": "https://www.showstudio.com/collections/pre-collections-2027/christian-dior-fall-2027-womenswear",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:06:12.309656Z"
+      }
+    ],
+    "context_sources": [
+      {
+        "source_id": "S10",
+        "collection_id": null,
+        "title": "Dior",
+        "publisher": "WWD",
+        "url": "https://wwd.com/fashion-shows-reviews/fashion-designer/christian-dior",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-04T13:06:12.309656Z"
+      },
+      {
+        "source_id": "S11",
+        "collection_id": null,
+        "title": "Christian Dior",
+        "publisher": "Dior",
+        "url": "https://on.dior.com/dior-yt",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-04T13:06:12.309656Z"
+      },
+      {
+        "source_id": "S12",
+        "collection_id": null,
+        "title": "Johnathan Anderson Brings DIOR To Dublin - Apple Podcasts",
+        "publisher": "podcasts.apple.com",
+        "url": "https://podcasts.apple.com/ca/podcast/johnathan-anderson-brings-dior-to-dublin/id119174408?i=1000805516049",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:06:12.309656Z"
+      },
+      {
+        "source_id": "S13",
+        "collection_id": null,
+        "title": "jonathan-anderson | SHOWstudio",
+        "publisher": "showstudio.com",
+        "url": "https://www.showstudio.com/tags/jonathan-anderson",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:06:12.309656Z"
+      }
+    ],
+    "images": [
+      {
+        "image_id": "I1",
+        "collection_id": null,
+        "image_url": "http://assets.vogue.com/photos/67b7627270d5e8d63eed7fc8/master/pass/JONATHANANDE-VOGUEB-20225-STORY.jpg",
+        "source_url": "https://www.vogue.com/article/who-is-the-next-jonathan-anderson",
+        "caption": "Jonathan Anderson — Who is the next Jonathan Anderson? | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Jonathan Anderson",
+        "subject": "Jonathan Anderson",
+        "target": "Dior · Pre-Fall 2027 or Fall/Winter 2027",
+        "fallback_note": "Not from this collection: Jonathan Anderson, its designer(s) of record.",
+        "source_title": "Who is the next Jonathan Anderson? | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I2",
+        "collection_id": null,
+        "image_url": "https://i.guim.co.uk/img/media/14d053010ccd6aac6b28d3501eb0c97809fef9a3/417_0_4167_3333/master/4167.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=52dbb5b5f0be068d84da60fc50cd9147",
+        "source_url": "https://www.theguardian.com/fashion/2025/jun/02/jonathan-anderson-profile-dior-loewe",
+        "caption": "Jonathan Anderson — Jonathan Anderson: the esoteric designer taking on the mantle at Dior |  Fashion | The Guardian",
+        "verification_status": "verified",
+        "verification_reason": "tier-2 page (The Guardian) names Jonathan Anderson",
+        "subject": "Jonathan Anderson",
+        "target": "Dior · Pre-Fall 2027 or Fall/Winter 2027",
+        "fallback_note": "Not from this collection: Jonathan Anderson, its designer(s) of record.",
+        "source_title": "Jonathan Anderson: the esoteric designer taking on the mantle at Dior |  Fashion | The Guardian",
+        "source_publisher": "The Guardian",
+        "source_tier": 2
+      },
+      {
+        "image_id": "I3",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/69778ad64104b1ab37810a24/master/w_2560%2Cc_limit/dior-couture-vogue-business-story.jpg",
+        "source_url": "https://www.vogue.com/article/i-have-already-placed-my-orders-first-reactions-to-jonathan-andersons-couture-debut-at-dior",
+        "caption": "Jonathan Anderson — I Have Already Placed My Orders”: First Reactions to Jonathan Anderson's  Couture Debut at Dior | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Jonathan Anderson",
+        "subject": "Jonathan Anderson",
+        "target": "Dior · Pre-Fall 2027 or Fall/Winter 2027",
+        "fallback_note": "Not from this collection: Jonathan Anderson, its designer(s) of record.",
+        "source_title": "I Have Already Placed My Orders”: First Reactions to Jonathan Anderson's  Couture Debut at Dior | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I4",
+        "collection_id": null,
+        "image_url": "https://img.businessoffashion.com/resizer/v2/ODNXVLKZLNFO5FUDUYKMJMW5WM.jpg?auth=fa2078e1e0a2c8eda76669cb893501406f724516ceba579e17143cbf3aeac077&width=1440",
+        "source_url": "https://www.businessoffashion.com/articles/fashion-week/dior-jonathan-anderson-exclusive-preview-haute-couture-spring-summer-2026/",
+        "caption": "Jonathan Anderson — Exclusive: How Jonathan Anderson Is 'Rebooting' Couture at Dior | BoF",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (The Business of Fashion) names Jonathan Anderson",
+        "subject": "Jonathan Anderson",
+        "target": "Dior · Pre-Fall 2027 or Fall/Winter 2027",
+        "fallback_note": "Not from this collection: Jonathan Anderson, its designer(s) of record.",
+        "source_title": "Exclusive: How Jonathan Anderson Is 'Rebooting' Couture at Dior | BoF",
+        "source_publisher": "The Business of Fashion",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I5",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/6a056b8eedc263f1343d79c6/master/w_2560%2Cc_limit/00001-christian-dior-resort-2027-credit-gorunway.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/resort-2027/christian-dior",
+        "caption": "Dior · Pre-Fall 2027 or Fall/Winter 2027 — Christian Dior Resort 2027 Collection | Vogue",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name PRE_FALL 2027",
+        "subject": "Dior · Pre-Fall 2027 or Fall/Winter 2027",
+        "target": "Dior · Pre-Fall 2027 or Fall/Winter 2027",
+        "fallback_note": null,
+        "source_title": "Christian Dior Resort 2027 Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I6",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/6940256650a026d69f789ca7/master/w_2560%2Cc_limit/00003-christian-dior-pre-fall-2026-credit-brand.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/pre-fall-2026/christian-dior",
+        "caption": "Dior · Pre-Fall 2027 or Fall/Winter 2027 — Christian Dior Pre-Fall 2026 Collection | Vogue",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name PRE_FALL 2027",
+        "subject": "Dior · Pre-Fall 2027 or Fall/Winter 2027",
+        "target": "Dior · Pre-Fall 2027 or Fall/Winter 2027",
+        "fallback_note": null,
+        "source_title": "Christian Dior Pre-Fall 2026 Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I7",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/6a4bd2f28def9353b9aca0e9/master/w_1280%2Cc_limit/00001-christian-dior-fall-2026-couture-credit-gorunway.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/christian-dior",
+        "caption": "Dior · Pre-Fall 2027 or Fall/Winter 2027 — Christian Dior Spring 2027 Ready-to-Wear Collection | Vogue",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name PRE_FALL 2027",
+        "subject": "Dior · Pre-Fall 2027 or Fall/Winter 2027",
+        "target": "Dior · Pre-Fall 2027 or Fall/Winter 2027",
+        "fallback_note": null,
+        "source_title": "Christian Dior Spring 2027 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      }
+    ],
+    "gaps_and_conflicts": [
+      "Dior · Pre-Fall 2027 or Fall/Winter 2027: tenure data outcome is ambiguous.",
+      "Dior · Pre-Fall 2027 or Fall/Winter 2027: ambiguous season: Pre-Fall 2027 or FW 2027; resolved each candidate."
+    ],
+    "errors": []
+  }
+}

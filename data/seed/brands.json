@@ -1,0 +1,4 @@
+[
+  {"brand_id": "dior", "name": "Dior", "aliases": ["Christian Dior", "House of Dior"], "line_aliases": [{"name": "Dior Homme", "lines": ["menswear"]}, {"name": "Dior Men", "lines": ["menswear"]}], "runway_name": "Christian Dior", "country": "France", "official_domains": ["dior.com", "galeriedior.com"], "source_url": "https://en.wikipedia.org/wiki/Dior", "last_verified": "2026-11-30"},
+  {"brand_id": "loewe", "name": "Loewe", "aliases": [], "country": "Spain", "official_domains": ["loewe.com"], "source_url": "https://en.wikipedia.org/wiki/Loewe_(fashion_brand)", "last_verified": "2026-11-30"}
+]

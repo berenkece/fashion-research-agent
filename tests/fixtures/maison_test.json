@@ -1,0 +1,21 @@
+{
+  "_comment": "Fictional house for generality tests (D6). Scenario: one director for all lines -> couture closes -> new director for menswear + couture (couture reopens) -> the first director returns. Not real data.",
+  "brands": [
+    {"brand_id": "maison_test", "name": "Maison Test", "aliases": ["MT"], "country": "Fictionland", "official_domains": ["maison-test.invalid"], "source_url": "https://fixture.invalid/maison-test", "last_verified": "2026-11-30"}
+  ],
+  "directors": [
+    {"director_id": "founder", "name": "Founder Designer", "source_url": "https://fixture.invalid/founder", "last_verified": "2026-11-30"},
+    {"director_id": "successor", "name": "Successor Designer", "source_url": "https://fixture.invalid/successor", "last_verified": "2026-11-30"}
+  ],
+  "brand_lines": [
+    {"brand_id": "maison_test", "line": "womenswear_rtw", "active_from": "2000-01-01", "active_to": null, "note": "RTW since founding", "source_url": "https://fixture.invalid/lines", "last_verified": "2026-11-30"},
+    {"brand_id": "maison_test", "line": "menswear", "active_from": "2010-01-01", "active_to": null, "note": "Menswear opens in 2010", "source_url": "https://fixture.invalid/lines", "last_verified": "2026-11-30"},
+    {"brand_id": "maison_test", "line": "couture", "active_from": "2000-01-01", "active_to": "2015-12-31", "note": "Couture closes after 2015", "source_url": "https://fixture.invalid/lines", "last_verified": "2026-11-30"},
+    {"brand_id": "maison_test", "line": "couture", "active_from": "2021-01-01", "active_to": null, "note": "Couture reopens in 2021", "source_url": "https://fixture.invalid/lines", "last_verified": "2026-11-30"}
+  ],
+  "tenures": [
+    {"brand_id": "maison_test", "director_ids": ["founder"], "role": "creative_director", "lines": ["womenswear_rtw", "menswear", "couture"], "start_date": "2000-01-01", "end_date": "2015-12-31", "first_collection": {"season_type": "FW", "year": 2000}, "last_collection": {"season_type": "COUTURE_FW", "year": 2015}, "source_url": "https://fixture.invalid/founder", "last_verified": "2026-11-30"},
+    {"brand_id": "maison_test", "director_ids": ["successor"], "role": "creative_director", "lines": ["menswear", "couture"], "start_date": "2021-01-01", "end_date": "2024-08-31", "first_collection": {"season_type": "COUTURE_SS", "year": 2021}, "last_collection": {"season_type": "COUTURE_FW", "year": 2024}, "source_url": "https://fixture.invalid/successor", "last_verified": "2026-11-30"},
+    {"brand_id": "maison_test", "director_ids": ["founder"], "role": "creative_director", "lines": ["womenswear_rtw", "menswear", "couture"], "start_date": "2024-09-01", "end_date": null, "first_collection": {"season_type": "SS", "year": 2025}, "last_collection": null, "source_url": "https://fixture.invalid/founder", "last_verified": "2026-11-30"}
+  ]
+}

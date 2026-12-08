@@ -1,0 +1,487 @@
+{
+  "key": "884c1ce62792505c",
+  "label": "Dior FW2016",
+  "saved_at": "2026-12-04T13:05:54.050345Z",
+  "query": {
+    "raw_query": "Dior FW2016",
+    "intent": "collection",
+    "targets": [
+      {
+        "brand": "Dior",
+        "director": null,
+        "season_type": "FW",
+        "season_candidates": [],
+        "season_year": 2016,
+        "line": "womenswear_rtw",
+        "collection_name": null,
+        "year_from": null,
+        "year_to": null,
+        "resolved_director_ids": [
+          "lucie-meier",
+          "serge-ruffieux"
+        ],
+        "resolution_outcome": "resolved",
+        "resolution_notes": [
+          "Lucie Meier & Serge Ruffieux (interim) inferred from seed tenure for womenswear_rtw FW 2016",
+          "first womenswear_rtw collection under Lucie Meier & Serge Ruffieux",
+          "previous: Raf Simons (creative_director, tenure ended 2015-10-22)",
+          "last womenswear_rtw collection under Lucie Meier & Serge Ruffieux; tenure ended 2016-07-08",
+          "other lines that season: menswear (FW 2016): Kris Van Assche"
+        ]
+      }
+    ],
+    "topic": null,
+    "comparison_axes": [],
+    "as_of_date": "2026-12-04",
+    "season_context": null,
+    "parse_notes": []
+  },
+  "report": {
+    "title": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+    "intent": "collection",
+    "header": {
+      "kind_label": "Collection report",
+      "headline": "Dior",
+      "subtitle": "Fall/Winter 2016",
+      "status": null,
+      "status_note": null,
+      "context_label": null,
+      "context_values": [],
+      "key_facts": [
+        {
+          "label": "House",
+          "value": "Dior",
+          "source_ids": []
+        },
+        {
+          "label": "Line",
+          "value": "Womenswear ready-to-wear",
+          "source_ids": []
+        },
+        {
+          "label": "Creative director",
+          "value": "Lucie Meier & Serge Ruffieux",
+          "source_ids": []
+        }
+      ],
+      "timeline": [],
+      "tenures": [],
+      "sides": [],
+      "uneven": false
+    },
+    "raw_query": "Dior FW2016",
+    "as_of_date": "2026-12-04",
+    "notices": [],
+    "sections": [
+      {
+        "title": "Collection Overview",
+        "claims": [
+          {
+            "text": "Dior’s Fall 2016 womenswear show was presented on Friday at a mirrored venue facade.",
+            "kind": "fact",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Historical Context",
+        "claims": [
+          {
+            "text": "Lucie Meier & Serge Ruffieux (interim) inferred from seed tenure for womenswear ready-to-wear FW 2016.",
+            "kind": "fact",
+            "source_ids": [
+              "S7"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "First womenswear ready-to-wear collection under Lucie Meier & Serge Ruffieux.",
+            "kind": "fact",
+            "source_ids": [
+              "S7"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Previous: Raf Simons (creative director, tenure ended 2015-10-22).",
+            "kind": "fact",
+            "source_ids": [
+              "S7"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Last womenswear ready-to-wear collection under Lucie Meier & Serge Ruffieux; tenure ended 2016-07-08.",
+            "kind": "fact",
+            "source_ids": [
+              "S7"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Other lines that season: menswear (FW 2016): Kris Van Assche.",
+            "kind": "fact",
+            "source_ids": [
+              "S7"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "The collection was the first womenswear RTW show under Lucie Meier and Serge Ruffieux.",
+            "kind": "fact",
+            "source_ids": [
+              "S1",
+              "S2"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "The show came after Raf Simons had left Dior.",
+            "kind": "fact",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Creative Direction",
+        "claims": [
+          {
+            "text": "Meier and Ruffieux approached the collection through basic black and the Bar jacket.",
+            "kind": "fact",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Design Language",
+        "claims": [
+          {
+            "text": "The designers aimed for a lean silhouette that felt sensual without becoming vulgar.",
+            "kind": "fact",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "The collection emphasized black, sturdy fabrics, and details such as a wide self-fabric X on a short coat and a V-shaped ruffle front on a knit top-and-skirt look.",
+            "kind": "fact",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Visual Research",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Critical Analysis",
+        "claims": [
+          {
+            "text": "WWD said the collection was attractive and often alluring, but also more of a placeholder than a full creative statement because of the designers’ interim status.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          },
+          {
+            "text": "WWD said the designers could make pretty dresses and smart coats in the manner of Dior’s previous creative leader, and that the brand’s clients would find wearable clothes in the collection.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "As the first and also last womenswear ready-to-wear collection under Lucie Meier and Serge Ruffieux’s interim tenure, this season can be read in a transitional frame rather than as a fully established authorship. The available critical account presents it as attractive and wearable, while also characterizing it as more of a holding position than a complete creative declaration, which aligns with the limited tenure context described in the claims. Because this assessment relies on a single cited critical source, it should be understood as a narrow reading rather than a broad consensus.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S7",
+              "S1"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Gaps & Conflicts",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "References",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      }
+    ],
+    "comparison": null,
+    "sources": [
+      {
+        "source_id": "S1",
+        "collection_id": null,
+        "title": "Dior RTW Fall 2016 Review",
+        "publisher": "WWD",
+        "url": "https://wwd.com/runway/fall-ready-to-wear-2016/paris/christian-dior/review",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-04T13:05:44.780576Z"
+      },
+      {
+        "source_id": "S2",
+        "collection_id": null,
+        "title": "Christian Dior RTW Fall 2016",
+        "publisher": "WWD",
+        "url": "https://wwd.com/fashion-news/shows-reviews/gallery/christian-dior-rtw-fall-10380071",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 1,
+        "retrieved_at": "2026-12-04T13:05:44.780576Z"
+      },
+      {
+        "source_id": "S3",
+        "collection_id": null,
+        "title": "Christian Dior Fall/Winter 2016",
+        "publisher": "Fashion Week Daily",
+        "url": "https://fashionweekdaily.com/dior-fallwinter-2016",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-04T13:05:44.780576Z"
+      },
+      {
+        "source_id": "S7",
+        "collection_id": null,
+        "title": "Curated tenure data source",
+        "publisher": "Dazed",
+        "url": "https://www.dazeddigital.com/fashion/article/29436/1/what-happened-at-dior-s-first-show-since-raf-s-departure",
+        "publication_date": null,
+        "source_type": "seed",
+        "tier": 2,
+        "retrieved_at": "2026-11-30T00:00:00Z"
+      }
+    ],
+    "context_sources": [
+      {
+        "source_id": "S4",
+        "collection_id": null,
+        "title": "Dior Talks | [Feminist Art] Maria Grazia Chiuri on how feminist art has shaped her creativity",
+        "publisher": "Dior",
+        "url": "https://podcasts.dior.com/maria-grazia-chiuri",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-04T13:05:44.780576Z"
+      },
+      {
+        "source_id": "S5",
+        "collection_id": null,
+        "title": "1958 – Dior (Yves Saint Laurent), L’Eléphant Blanc | Fashion History Timeline",
+        "publisher": "The Museum at FIT",
+        "url": "https://fashionhistory.fitnyc.edu/1958-dior-elephant-blanc",
+        "publication_date": null,
+        "source_type": "museum",
+        "tier": 1,
+        "retrieved_at": "2026-12-04T13:05:44.780576Z"
+      },
+      {
+        "source_id": "S6",
+        "collection_id": null,
+        "title": "150 Lucie Meier Serge Ruffieux Stock Photos and High-Res Images",
+        "publisher": "gettyimages.com",
+        "url": "https://www.gettyimages.com/photos/lucie-meier-serge-ruffieux",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:05:44.780576Z"
+      }
+    ],
+    "images": [
+      {
+        "image_id": "I1",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/6a58cb0646f909d879d2950e/master/w_2560%2Cc_limit/00001-christian-dior-fall-2016-ready-to-wear-credit-indigital-model-.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/christian-dior",
+        "caption": "Dior · Fall/Winter 2016 · womenswear ready-to-wear — Christian Dior Fall 2016 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "subject": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "target": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall 2016 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I2",
+        "collection_id": null,
+        "image_url": "https://hips.hearstapps.com/ell.h-cdn.co/assets/16/09/1457106226-elle-pfw-fw16-collections-christian-dior-00-index.jpg?crop=0.6666666666666666xw:1xh;center,top&resize=1200:*",
+        "source_url": "https://www.elle.com/runway/g27919/all-the-looks-from-the-christian-dior-fall-2016-ready-to-wear-show/",
+        "caption": "Dior · Fall/Winter 2016 · womenswear ready-to-wear — All the Looks From the Christian Dior Fall 2016 Ready-to-Wear Show",
+        "verification_status": "verified",
+        "verification_reason": "tier-2 page (ELLE) names Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "subject": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "target": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "fallback_note": null,
+        "source_title": "All the Looks From the Christian Dior Fall 2016 Ready-to-Wear Show",
+        "source_publisher": "ELLE",
+        "source_tier": 2
+      },
+      {
+        "image_id": "I3",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/6a58cb0661b6f5a2cf04f74e/master/w_2560%2Cc_limit/00003-christian-dior-fall-2016-ready-to-wear-credit-indigital-model-.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/christian-dior",
+        "caption": "Dior · Fall/Winter 2016 · womenswear ready-to-wear — Christian Dior Fall 2016 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "subject": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "target": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall 2016 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I4",
+        "collection_id": null,
+        "image_url": "https://fashionweekdaily.com/wp-content/uploads/2016/03/Screen-Shot-2016-03-04-at-1.21.19-PM.png",
+        "source_url": "https://fashionweekdaily.com/dior-fallwinter-2016/",
+        "caption": "Dior · Fall/Winter 2016 · womenswear ready-to-wear — Christian Dior Fall/Winter 2016 - Daily Front Row",
+        "verification_status": "verified",
+        "verification_reason": "tier-2 page (Fashion Week Daily) names Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "subject": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "target": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall/Winter 2016 - Daily Front Row",
+        "source_publisher": "Fashion Week Daily",
+        "source_tier": 2
+      },
+      {
+        "image_id": "I5",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/6a58ba10ad05c5c75d4322d2/master/w_2560%2Cc_limit/00008-christian-dior-fall-2016-ready-to-wear-atmosphere-credit-indigital.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/christian-dior",
+        "caption": "Dior · Fall/Winter 2016 · womenswear ready-to-wear — Christian Dior Fall 2016 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "subject": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "target": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall 2016 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I6",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/57e031a7328360864f79bb11/master/w_1280%2Cc_limit/_AAC0035.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2016-ready-to-wear/christian-dior",
+        "caption": "Dior · Fall/Winter 2016 · womenswear ready-to-wear — Christian Dior Fall 2016 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "subject": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "target": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall 2016 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I7",
+        "collection_id": null,
+        "image_url": "https://wwd.com/wp-content/uploads/2016/07/c-dior-amb-070416-sf0945.jpg?w=555&h=683&crop=1",
+        "source_url": "https://wwd.com/runway/fall-couture-2016/paris/christian-dior/review/",
+        "caption": "Dior · Fall/Winter 2016 · womenswear ready-to-wear — Dior Couture Fall 2016",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name FW 2016",
+        "subject": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "target": "Dior · Fall/Winter 2016 · womenswear ready-to-wear",
+        "fallback_note": null,
+        "source_title": "Dior Couture Fall 2016",
+        "source_publisher": "WWD",
+        "source_tier": 1
+      }
+    ],
+    "gaps_and_conflicts": [],
+    "errors": []
+  }
+}

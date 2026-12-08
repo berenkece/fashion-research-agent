@@ -1,0 +1,46 @@
+# Report content rules (D11). Applied deterministically to every claim and analysis
+# paragraph after the LLM steps; the prompts ask for the same, this is the safety net.
+#
+# Career facts only: exits are stated with the accurate verb and the date, without
+# reasons, allegations, legal proceedings, quotes or video content. A claim containing
+# one of these terms (whole word or phrase, case- and accent-insensitive) is dropped.
+excluded_terms:
+  - allegation
+  - allegations
+  - alleged
+  - allegedly
+  - accused
+  - arrest
+  - arrested
+  - police
+  - court
+  - trial
+  - tribunal
+  - convicted
+  - conviction
+  - lawsuit
+  - sued
+  - fined
+  - anti-semitic
+  - antisemitic
+  - racist
+  - slur
+  - slurs
+  - rant
+  - tirade
+  - drunk
+  - drunken
+  - intoxicated
+  - addiction
+  - rehab
+  - rehabilitation
+  - sobriety
+  - leaked video
+  - video footage
+  - caught on camera
+
+# D11: paraphrase, no long verbatim quotes. A claim is dropped if it
+# - contains a quotation of at least this many words, or
+max_quoted_words: 6
+# - copies at least this many consecutive words from its sources' text.
+max_copied_words: 12

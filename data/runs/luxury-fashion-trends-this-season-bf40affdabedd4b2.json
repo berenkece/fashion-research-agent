@@ -1,0 +1,417 @@
+{
+  "key": "bf40affdabedd4b2",
+  "label": "Luxury fashion trends this season",
+  "saved_at": "2026-12-04T13:05:41.611131Z",
+  "query": {
+    "raw_query": "Luxury fashion trends this season",
+    "intent": "general_topic",
+    "targets": [],
+    "topic": "Luxury fashion trends this season",
+    "comparison_axes": [],
+    "as_of_date": "2026-12-04",
+    "season_context": {
+      "season_type": "SS",
+      "year": 2027
+    },
+    "parse_notes": [
+      "'this season' resolved to SS 2027 from as_of_date 2026-12-04 (latest runway season shown by then, offset +0)"
+    ]
+  },
+  "report": {
+    "title": "Luxury fashion trends this season (SS 2027)",
+    "intent": "general_topic",
+    "header": {
+      "kind_label": "General topic",
+      "headline": "Luxury fashion trends this season",
+      "subtitle": null,
+      "status": null,
+      "status_note": null,
+      "context_label": "“This season” resolved as",
+      "context_values": [
+        "Spring/Summer 2027"
+      ],
+      "key_facts": [],
+      "timeline": [],
+      "tenures": [],
+      "sides": [],
+      "uneven": false
+    },
+    "raw_query": "Luxury fashion trends this season",
+    "as_of_date": "2026-12-04",
+    "notices": [],
+    "sections": [
+      {
+        "title": "Summary",
+        "claims": [
+          {
+            "text": "Spring 2027 runways leaned into glamour, with daytime dressing getting a more polished finish through pieces like cummerbunds, opera pumps, metallic gold, and feather boas.",
+            "kind": "fact",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "The season also emphasized personalization and self-expression, with designers using clashing statement pieces and styling choices to make getting dressed feel more individual.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Visual Research",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Key themes",
+        "claims": [
+          {
+            "text": "Accessories became more decorative and playful, especially through statement shoes, bows on footwear, brooches, scarves worn as belts, and oversized jewelry used in unexpected ways.",
+            "kind": "fact",
+            "source_ids": [
+              "S2",
+              "S8"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Vintage references were a notable Spring 2027 theme, with designers using antique textiles and decade-spanning styling to create a freer, less strictly period-bound look.",
+            "kind": "fact",
+            "source_ids": [
+              "S3"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Maximalism returned in Spring 2027, pushing quiet luxury aside in favor of clashing prints, three-dimensional florals, gold, and heavy embellishment.",
+            "kind": "fact",
+            "source_ids": [
+              "S4"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Skirts emerged as a major Spring 2027 trend, with embellished, embossed, and colorful versions overtaking the minimalist pencil skirts of the previous year.",
+            "kind": "fact",
+            "source_ids": [
+              "S7"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [
+          {
+            "text": "The season is described as moving away from restraint toward a more visibly expressive mode of luxury, with glamour, maximalism, and decorative styling appearing across both clothing and accessories. Across the claims, this shows up through polished daytime dressing, clashing statement elements, embellishment, gold, and playful accessory use, although several of the strongest trend statements are single-source or unverified and should be read with that limitation in mind. Skirts and vintage references also appear as important vehicles for this shift, suggesting that individuality was being communicated through both silhouette and styling rather than through minimalism alone.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S1",
+              "S4",
+              "S7",
+              "S2",
+              "S8",
+              "S3"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Examples",
+        "claims": [
+          {
+            "text": "At Chanel’s Spring 2027 show in Paris, Matthieu Blazy presented a collection that drew on vintage references and featured a highly individualized approach to styling and footwear.",
+            "kind": "fact",
+            "source_ids": [
+              "S2",
+              "S3"
+            ],
+            "status": "verified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Tory Burch used feather boas with daytime looks, pairing them with car coats, silky shirts, and trousers to make the accessory feel unexpected and wearable.",
+            "kind": "fact",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "single_source",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Ralph Lauren’s Spring/Summer 2027 collection paired polish with personality by mixing gold and blue, tailoring and metallics, and structured pieces with more sensual fabrics.",
+            "kind": "fact",
+            "source_ids": [
+              "S5",
+              "S8"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Saint Laurent’s Spring 2027 show made gold a dominant visual theme, with the collection and staging both built around a highly gilded effect.",
+            "kind": "fact",
+            "source_ids": [
+              "S7"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Gaps & Conflicts",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "References",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      }
+    ],
+    "comparison": null,
+    "sources": [
+      {
+        "source_id": "S1",
+        "collection_id": null,
+        "title": "The Biggest Spring 2027 Trends Celebrate Glamour and Individual Style",
+        "publisher": "Harper's Bazaar",
+        "url": "https://www.harpersbazaar.com/fashion/trends/a74425877/spring-2027-fashion-trends",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-04T13:05:27.868396Z"
+      },
+      {
+        "source_id": "S2",
+        "collection_id": null,
+        "title": "The 11 Biggest Accessories Trends From the Spring 2027 Runways",
+        "publisher": "W Magazine",
+        "url": "https://www.wmagazine.com/fashion/accessories-trends-spring-2027-bags-shoes-jewelry",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-04T13:05:27.868396Z"
+      },
+      {
+        "source_id": "S3",
+        "collection_id": null,
+        "title": "Why Everything New Looks a Little Vintage Right Now",
+        "publisher": "Harper's Bazaar",
+        "url": "https://www.harpersbazaar.com/fashion/a74444351/spring-2027-runway-trend-dressing-like-you-wear-vintage",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-04T13:05:27.868396Z"
+      },
+      {
+        "source_id": "S4",
+        "collection_id": null,
+        "title": "Fashion Trends 2027: What Garment Makers Need to Know | Svegea",
+        "publisher": "svegea.se",
+        "url": "https://svegea.se/fashion-trends-2027-garment-manufacturers",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:05:27.868396Z"
+      },
+      {
+        "source_id": "S5",
+        "collection_id": null,
+        "title": "Ralph Lauren Spring/Summer 2027: Key Trends from the New York Show | T-Fashion Blog",
+        "publisher": "tfashion.ai",
+        "url": "https://tfashion.ai/blog/ralph-lauren-spring-summer-2027-new-york-show-trends",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:05:27.868396Z"
+      },
+      {
+        "source_id": "S6",
+        "collection_id": null,
+        "title": "2027 Fashion Trends Key Colors for the Spring Summer Season",
+        "publisher": "c2fashionstudio.com",
+        "url": "https://c2fashionstudio.com/fashion-trends-2027-for-spring-summer-key-colors-for-the-ss27",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:05:27.868396Z"
+      },
+      {
+        "source_id": "S7",
+        "collection_id": null,
+        "title": "The 8 Top Fashion Trends to Know Ahead of 2027 | Who What Wear",
+        "publisher": "whowhatwear.com",
+        "url": "https://www.whowhatwear.com/fashion/trends/top-fashion-trends-2027",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:05:27.868396Z"
+      },
+      {
+        "source_id": "S8",
+        "collection_id": null,
+        "title": "The Styling Tips We're Stealing From Ralph Lauren's SS27 Runway",
+        "publisher": "coveteur.com",
+        "url": "https://coveteur.com/ralph-lauren-spring-summer-2027-trend",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:05:27.868396Z"
+      },
+      {
+        "source_id": "S9",
+        "collection_id": null,
+        "title": "Fashion Trend Forecasting 2027/2028/2029",
+        "publisher": "modacable.com",
+        "url": "https://www.modacable.com",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:05:27.868396Z"
+      }
+    ],
+    "context_sources": [],
+    "images": [
+      {
+        "image_id": "I1",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/6ac3cfb0368cdae4f04f53c2/master/w_1280%2Cc_limit/00001-gabriela-hearst-spring-2027-ready-to-wear-credit-gorunway.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear",
+        "caption": "Luxury fashion trends this season Spring 2027 — Spring 2027 Ready-to-Wear Fashion shows | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Luxury fashion trends this season Spring 2027",
+        "subject": "Luxury fashion trends this season Spring 2027",
+        "target": "Luxury fashion trends this season Spring 2027",
+        "fallback_note": null,
+        "source_title": "Spring 2027 Ready-to-Wear Fashion shows | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I2",
+        "collection_id": null,
+        "image_url": "https://wwd.com/wp-content/uploads/2026/11/Advisry-Spring-2027-CSTY-063.jpg?w=800",
+        "source_url": "https://wwd.com/fashion-news/fashion-trends/gallery/spring-2027-trends-bold-colors-1239407749/",
+        "caption": "Luxury fashion trends this season Spring 2027 — Spring 2027 Trends: Bold Colors [PHOTOS]",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (WWD) names Luxury fashion trends this season Spring 2027",
+        "subject": "Luxury fashion trends this season Spring 2027",
+        "target": "Luxury fashion trends this season Spring 2027",
+        "fallback_note": null,
+        "source_title": "Spring 2027 Trends: Bold Colors [PHOTOS]",
+        "source_publisher": "WWD",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I3",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/6ac5f1a78c0d85d71b8f5c0b/master/w_1280%2Cc_limit/00001-louis-vuitton-spring-2027-ready-to-wear-credit-gorunway.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear",
+        "caption": "Luxury fashion trends this season Spring 2027 — Spring 2027 Ready-to-Wear Fashion shows | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Luxury fashion trends this season Spring 2027",
+        "subject": "Luxury fashion trends this season Spring 2027",
+        "target": "Luxury fashion trends this season Spring 2027",
+        "fallback_note": null,
+        "source_title": "Spring 2027 Ready-to-Wear Fashion shows | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I4",
+        "collection_id": null,
+        "image_url": "https://cdn.mos.cms.futurecdn.net/5tstVvt6LA2NkYoXVZQVoU.jpg",
+        "source_url": "https://www.whowhatwear.com/fashion/runway/milan-fashion-week-trends-spring-summer-2027",
+        "caption": "Luxury fashion trends this season Spring 2027 — 7 Major Spring 2027 Trends, According to Milan Fashion Week | Who What Wear",
+        "verification_status": "unverified",
+        "verification_reason": "source page is tier 3 (whowhatwear.com)",
+        "subject": "Luxury fashion trends this season Spring 2027",
+        "target": "Luxury fashion trends this season Spring 2027",
+        "fallback_note": null,
+        "source_title": "7 Major Spring 2027 Trends, According to Milan Fashion Week | Who What Wear",
+        "source_publisher": "whowhatwear.com",
+        "source_tier": 3
+      },
+      {
+        "image_id": "I5",
+        "collection_id": null,
+        "image_url": "https://theimpression.com/wp-content/uploads/2026/06/Celine-Spring-2027-Mens-The-Impression-022-1-1.jpg",
+        "source_url": "https://theimpression.com/spring-2027-menswear-overview-a-season-of-purpose/",
+        "caption": "Luxury fashion trends this season Spring 2027 — Spring 2027 Menswear Overview: A Season of Purpose | The Impression",
+        "verification_status": "unverified",
+        "verification_reason": "source page is tier 3 (theimpression.com)",
+        "subject": "Luxury fashion trends this season Spring 2027",
+        "target": "Luxury fashion trends this season Spring 2027",
+        "fallback_note": null,
+        "source_title": "Spring 2027 Menswear Overview: A Season of Purpose | The Impression",
+        "source_publisher": "theimpression.com",
+        "source_tier": 3
+      },
+      {
+        "image_id": "I6",
+        "collection_id": null,
+        "image_url": "https://cdn.mos.cms.futurecdn.net/xxxrJeoWCSen3EMWPJ9QM5.png",
+        "source_url": "https://www.whowhatwear.com/fashion/runway/jacquemus-spring-summer-2027-runway",
+        "caption": "Luxury fashion trends this season Spring 2027 — Everything to Know From the Jacquemus Spring 2027 Runway | Who What Wear",
+        "verification_status": "unverified",
+        "verification_reason": "source page is tier 3 (whowhatwear.com)",
+        "subject": "Luxury fashion trends this season Spring 2027",
+        "target": "Luxury fashion trends this season Spring 2027",
+        "fallback_note": null,
+        "source_title": "Everything to Know From the Jacquemus Spring 2027 Runway | Who What Wear",
+        "source_publisher": "whowhatwear.com",
+        "source_tier": 3
+      }
+    ],
+    "gaps_and_conflicts": [],
+    "errors": []
+  }
+}

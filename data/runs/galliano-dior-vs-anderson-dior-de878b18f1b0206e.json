@@ -1,0 +1,1402 @@
+{
+  "key": "de878b18f1b0206e",
+  "label": "Galliano Dior vs Anderson Dior",
+  "saved_at": "2026-12-08T07:59:57.680348Z",
+  "query": {
+    "raw_query": "Galliano Dior vs Anderson Dior",
+    "intent": "comparison",
+    "targets": [
+      {
+        "brand": "Dior",
+        "director": "John Galliano",
+        "season_type": null,
+        "season_candidates": [],
+        "season_year": null,
+        "line": null,
+        "collection_name": null,
+        "year_from": null,
+        "year_to": null,
+        "resolved_director_ids": [
+          "john-galliano"
+        ],
+        "resolution_outcome": "resolved",
+        "resolution_notes": [
+          "director 'Galliano' matched seed director 'John Galliano'",
+          "John Galliano: 1996–2011 (womenswear_rtw, couture)"
+        ]
+      },
+      {
+        "brand": "Dior",
+        "director": "Jonathan Anderson",
+        "season_type": null,
+        "season_candidates": [],
+        "season_year": null,
+        "line": null,
+        "collection_name": null,
+        "year_from": null,
+        "year_to": null,
+        "resolved_director_ids": [
+          "jonathan-anderson"
+        ],
+        "resolution_outcome": "resolved",
+        "resolution_notes": [
+          "director 'Anderson' matched seed director 'Jonathan Anderson'",
+          "Jonathan Anderson: 2025–present (womenswear_rtw, menswear, couture, pre_collection)"
+        ]
+      }
+    ],
+    "topic": null,
+    "comparison_axes": [
+      "Creative direction",
+      "Design philosophy",
+      "Silhouette",
+      "Color palette",
+      "Fabrics and textures",
+      "Craftsmanship",
+      "Inspirations and themes",
+      "Historical context"
+    ],
+    "as_of_date": "2026-12-08",
+    "season_context": null,
+    "parse_notes": []
+  },
+  "report": {
+    "title": "Dior · John Galliano vs Dior · Jonathan Anderson",
+    "intent": "comparison",
+    "header": {
+      "kind_label": "Comparison",
+      "headline": "Dior · John Galliano vs Dior · Jonathan Anderson",
+      "subtitle": null,
+      "status": null,
+      "status_note": null,
+      "context_label": null,
+      "context_values": [],
+      "key_facts": [],
+      "timeline": [],
+      "tenures": [],
+      "sides": [
+        {
+          "label": "Dior · John Galliano",
+          "headline": "Galliano",
+          "period": "Dior 1996–2011",
+          "years": 15.0
+        },
+        {
+          "label": "Dior · Jonathan Anderson",
+          "headline": "Anderson",
+          "period": "Dior 2025–",
+          "years": 2.0
+        }
+      ],
+      "uneven": true
+    },
+    "raw_query": "Galliano Dior vs Anderson Dior",
+    "as_of_date": "2026-12-08",
+    "notices": [],
+    "sections": [
+      {
+        "title": "Overview",
+        "claims": [],
+        "analysis": [],
+        "subsections": [
+          {
+            "title": "Dior · John Galliano",
+            "claims": [
+              {
+                "text": "John Galliano: 1996–2011 (womenswear ready-to-wear, haute couture).",
+                "kind": "fact",
+                "source_ids": [
+                  "S46"
+                ],
+                "status": "verified",
+                "origin": "seed",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "The Met identifies a Dior dress from spring/summer 2003 as a John Galliano design.",
+                "kind": "fact",
+                "source_ids": [
+                  "S8"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "Dior’s official history page says Galliano was one of the house’s six successors to Christian Dior.",
+                "kind": "fact",
+                "source_ids": [
+                  "S5",
+                  "S6"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "Britannica says Galliano was appointed designer in chief at Dior in 1996.",
+                "kind": "fact",
+                "source_ids": [
+                  "S15"
+                ],
+                "status": "unverified",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "Britannica says Galliano was dismissed from Dior in 2011.",
+                "kind": "fact",
+                "source_ids": [
+                  "S15"
+                ],
+                "status": "unverified",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "Showstudio says Galliano’s first haute couture collection for Dior combined Maasai beading with couture historicism in evening gowns made with 410 metres of fabric.",
+                "kind": "fact",
+                "source_ids": [
+                  "S34"
+                ],
+                "status": "unverified",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "The NGV says Galliano’s first Dior couture collection used the same palette as Christian Dior’s Bar suit for the Diosera ensemble.",
+                "kind": "fact",
+                "source_ids": [
+                  "S40"
+                ],
+                "status": "unverified",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "Dior says John Galliano reinvented the house’s haute couture tradition in 1996 by combining it with his dreamlike imagination.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S9"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": "house",
+                "notes": []
+              },
+              {
+                "text": "Dior’s history page describes Galliano’s work at the house as a fusion of rock ’n’ roll extravagance, eclectic inspiration and virtuoso craftsmanship by the Dior ateliers.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S9"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": "house",
+                "notes": []
+              },
+              {
+                "text": "Sotheby’s says Galliano’s Dior work was marked by bold glamour, theatricality, sensual bias cuts, rich texture and careful embellishment.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S19"
+                ],
+                "status": "unverified",
+                "origin": "web",
+                "attribution": "critic",
+                "notes": []
+              },
+              {
+                "text": "The NGV says Galliano’s final Dior collection was an overtly romantic homage to the Christian Dior era.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S40"
+                ],
+                "status": "unverified",
+                "origin": "web",
+                "attribution": "critic",
+                "notes": []
+              }
+            ],
+            "analysis": [],
+            "subsections": [],
+            "note": null
+          },
+          {
+            "title": "Dior · Jonathan Anderson",
+            "claims": [
+              {
+                "text": "Jonathan Anderson: 2025–present (womenswear ready-to-wear, menswear, haute couture, pre-collections).",
+                "kind": "fact",
+                "source_ids": [
+                  "S14"
+                ],
+                "status": "verified",
+                "origin": "seed",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "Dior’s Summer 2026 collection under Jonathan Anderson drew on 18th-century French influences and was presented with a pared-down, modern romantic mood.",
+                "kind": "fact",
+                "source_ids": [
+                  "S1"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "For Dior’s latest fashion show, Peter Philips created the makeup look to match Jonathan Anderson’s runway clothes.",
+                "kind": "fact",
+                "source_ids": [
+                  "S2",
+                  "S3",
+                  "S4"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "Jonathan Anderson is the creative director overseeing Dior’s womenswear, menswear and couture collections in 2025 and beyond.",
+                "kind": "fact",
+                "source_ids": [
+                  "S14",
+                  "S17",
+                  "S20"
+                ],
+                "status": "unverified",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "Anderson’s debut couture show for Dior on 2026-01-26 used 63 looks and drew on Magdalene Odundo’s sculptural forms, flowers and the house’s archive.",
+                "kind": "fact",
+                "source_ids": [
+                  "S21",
+                  "S26"
+                ],
+                "status": "unverified",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "For Dior’s Summer 2026 menswear show, Anderson recoded the house language with modern tailcoats, 18th- and 19th-century waistcoats, floral knits, pleated cargo shorts and archive references such as the Bar jacket and Delft, Caprice and La Cigale dresses.",
+                "kind": "fact",
+                "source_ids": [
+                  "S36",
+                  "S37"
+                ],
+                "status": "unverified",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "For Dior Spring/Summer 2026 womenswear, Anderson shortened the New Look silhouette by cropping the jacket and skirt and reducing the row of buttons.",
+                "kind": "fact",
+                "source_ids": [
+                  "S38",
+                  "S33"
+                ],
+                "status": "unverified",
+                "origin": "web",
+                "attribution": null,
+                "notes": []
+              },
+              {
+                "text": "Anderson’s Dior debut was described as a search for silhouette, with abbreviated full skirts, a pulled-in waist, softened shoulders and a lighter, more modern take on the house’s codes.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S10"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": "critic",
+                "notes": []
+              },
+              {
+                "text": "At Dior Spring 2027, Anderson’s collection emphasized pleating, floral motifs, lightweight textures and softer tailoring.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S11"
+                ],
+                "status": "single_source",
+                "origin": "web",
+                "attribution": "critic",
+                "notes": []
+              }
+            ],
+            "analysis": [],
+            "subsections": [],
+            "note": null
+          }
+        ],
+        "note": null
+      },
+      {
+        "title": "Visual Research",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Comparison",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Gaps & Conflicts",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "References",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      }
+    ],
+    "comparison": {
+      "sides": [
+        "Dior · John Galliano",
+        "Dior · Jonathan Anderson"
+      ],
+      "axes": [
+        {
+          "axis": "Creative direction",
+          "cells": [
+            {
+              "side": "Dior · John Galliano",
+              "keywords": "haute couture reinvention, theatrical glamour",
+              "summary": {
+                "text": "Galliano’s Dior tenure is presented as a reinvention of the house’s haute couture tradition through dreamlike imagination, rock ’n’ roll extravagance and eclectic inspiration. His role covered womenswear ready-to-wear and haute couture over a long period at the house.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S46",
+                  "S9"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            },
+            {
+              "side": "Dior · Jonathan Anderson",
+              "keywords": "broad remit, modern recoding",
+              "summary": {
+                "text": "Anderson’s Dior role spans womenswear, menswear, haute couture and pre-collections, with his direction described as recoding house language in a lighter, more modern way. Early collections frame his work around a pared-down romantic mood and a renewed search for silhouette.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S14",
+                  "S17",
+                  "S20",
+                  "S1",
+                  "S10",
+                  "S36",
+                  "S37"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            }
+          ],
+          "comparison": {
+            "text": "Galliano’s direction is characterized by heightened couture spectacle and imaginative reinvention, while Anderson’s early Dior work is framed as a broader cross-category reset with a more pared-down and modern emphasis. Galliano’s much longer tenure gives a more extended picture of his contribution, whereas Anderson’s profile here is based on an early phase across more product lines.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S46",
+              "S14",
+              "S9",
+              "S17",
+              "S20",
+              "S1",
+              "S10",
+              "S36",
+              "S37"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        },
+        {
+          "axis": "Design philosophy",
+          "cells": [
+            {
+              "side": "Dior · John Galliano",
+              "keywords": "dreamlike, eclectic, glamorous",
+              "summary": {
+                "text": "Galliano’s approach is described through dreamlike imagination, eclectic inspiration, theatricality and bold glamour. His Dior work also joins couture historicism with elaborate surface treatment and embellishment.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S9",
+                  "S19",
+                  "S34"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            },
+            {
+              "side": "Dior · Jonathan Anderson",
+              "keywords": "modern romantic, house recoding",
+              "summary": {
+                "text": "Anderson’s early Dior philosophy is presented as a modern romantic recoding of house codes, with attention to silhouette, lighter construction and softened structure. Archive references are retained but reworked into a more contemporary register.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S1",
+                  "S10",
+                  "S36",
+                  "S37",
+                  "S38",
+                  "S33"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            }
+          ],
+          "comparison": {
+            "text": "Galliano’s philosophy leans toward fantasy, extravagance and ornate drama, whereas Anderson’s is oriented toward reduction, modernity and recalibration of established house codes. Both engage with Dior heritage, but Galliano does so through theatrical fusion and Anderson through streamlined reinterpretation.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S9",
+              "S19",
+              "S34",
+              "S1",
+              "S10",
+              "S36",
+              "S37",
+              "S38",
+              "S33"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        },
+        {
+          "axis": "Silhouette",
+          "cells": [
+            {
+              "side": "Dior · John Galliano",
+              "keywords": "bias cuts, evening volume",
+              "summary": {
+                "text": "Galliano’s Dior silhouette is associated with sensual bias cuts and expansive evening gowns. His early couture work also involved historically inflected forms built at large scale.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S19",
+                  "S34"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            },
+            {
+              "side": "Dior · Jonathan Anderson",
+              "keywords": "abbreviated skirts, pulled-in waist",
+              "summary": {
+                "text": "Anderson’s Dior silhouette centers on abbreviated full skirts, a pulled-in waist, softened shoulders and a shortened New Look proportion. Later work continues this with softer tailoring and pleating.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S10",
+                  "S11",
+                  "S38",
+                  "S33"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            }
+          ],
+          "comparison": {
+            "text": "Galliano’s silhouette language is presented as more dramatic and fluid, with bias-cut sensuality and large-scale gown construction. Anderson’s silhouette is more edited and architectural in proportion, focusing on shortened lengths, waist emphasis and softened tailoring.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S19",
+              "S34",
+              "S10",
+              "S11",
+              "S38",
+              "S33"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        },
+        {
+          "axis": "Fabrics and textures",
+          "cells": [
+            {
+              "side": "Dior · John Galliano",
+              "keywords": "rich texture, embellishment, beading",
+              "summary": {
+                "text": "Galliano’s Dior work is described as rich in texture and careful embellishment, with early couture incorporating Maasai beading and extensive fabric use in evening gowns.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S19",
+                  "S34"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            },
+            {
+              "side": "Dior · Jonathan Anderson",
+              "keywords": "lightweight textures, floral knits",
+              "summary": {
+                "text": "Anderson’s Dior collections emphasize lightweight textures, floral knits and pleating, contributing to a softer material impression.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S11",
+                  "S36",
+                  "S37"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            }
+          ],
+          "comparison": {
+            "text": "Galliano’s material language is presented as dense, embellished and opulent, while Anderson’s is lighter and more airy in handle and effect. The contrast is between richly worked surfaces and a softer, more reduced textural approach.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S19",
+              "S34",
+              "S11",
+              "S36",
+              "S37"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        },
+        {
+          "axis": "Inspirations and themes",
+          "cells": [
+            {
+              "side": "Dior · John Galliano",
+              "keywords": "rock ’n’ roll, couture historicism",
+              "summary": {
+                "text": "Galliano’s Dior themes combine rock ’n’ roll extravagance, eclectic inspiration and couture historicism. Specific references include Maasai beading and a romantic homage to the Christian Dior era.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S9",
+                  "S34",
+                  "S40"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            },
+            {
+              "side": "Dior · Jonathan Anderson",
+              "keywords": "18th-century, archive, sculptural flowers",
+              "summary": {
+                "text": "Anderson’s Dior inspirations include 18th-century French references, the house archive, sculptural forms, flowers and selected historical dress elements such as tailcoats and waistcoats. These themes are presented within a modern romantic mood.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S1",
+                  "S21",
+                  "S26",
+                  "S36",
+                  "S37"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            }
+          ],
+          "comparison": {
+            "text": "Both sides draw heavily on historical and referential material, but they channel it differently. Galliano’s themes are framed as eclectic and extravagant, while Anderson’s early work organizes historical and archival references into a more pared-down romantic structure.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S9",
+              "S34",
+              "S40",
+              "S1",
+              "S21",
+              "S26",
+              "S36",
+              "S37"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        },
+        {
+          "axis": "Historical context",
+          "cells": [
+            {
+              "side": "Dior · John Galliano",
+              "keywords": "1996–2011 successor, house era",
+              "summary": {
+                "text": "Galliano served at Dior from 1996 to 2011 and is identified by the house as one of Christian Dior’s successors. His work is also positioned in relation to the Christian Dior era through both palette reference and a final collection described as a romantic homage to that period.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S46",
+                  "S5",
+                  "S6",
+                  "S40"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            },
+            {
+              "side": "Dior · Jonathan Anderson",
+              "keywords": "2025–present, early tenure",
+              "summary": {
+                "text": "Anderson’s Dior tenure begins in 2025 and covers womenswear, menswear, haute couture and pre-collections. The work cited here belongs to an early stage of his time at the house and repeatedly engages with house codes and archive references.",
+                "kind": "interpretation",
+                "source_ids": [
+                  "S14",
+                  "S17",
+                  "S20",
+                  "S36",
+                  "S37"
+                ],
+                "status": "unverified",
+                "origin": "ai",
+                "attribution": null,
+                "notes": []
+              }
+            }
+          ],
+          "comparison": {
+            "text": "Galliano’s place in Dior history is shown through a long completed tenure and explicit positioning among the house’s successors, with multiple links back to the Christian Dior era. Anderson appears in a much earlier historical phase at Dior, with a broader formal remit but a shorter record so far.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S46",
+              "S14",
+              "S5",
+              "S6",
+              "S40",
+              "S17",
+              "S20",
+              "S36",
+              "S37"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        }
+      ],
+      "gaps": [
+        "Comparison — left out, not enough sourced material on every side: Color palette, Craftsmanship."
+      ],
+      "dropped": []
+    },
+    "sources": [
+      {
+        "source_id": "S1",
+        "collection_id": null,
+        "title": "Lady Dior by Jonathan Anderson - womens-fashion - Fashion & Accessories | DIOR",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/en_us/fashion/womens-fashion/bags/lady-dior-by-jonathan-anderson",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S2",
+        "collection_id": null,
+        "title": "Discover the makeup look from the latest Dior fashion show | DIOR",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/en_int/beauty/page/make-up-look-dior-ready-to-wear-show.html",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S3",
+        "collection_id": null,
+        "title": "Discover the makeup look from the latest Dior fashion show | DIOR CA",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/en_ca/beauty/page/make-up-look-dior-ready-to-wear-show.html",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S4",
+        "collection_id": null,
+        "title": "Make-up look : Dior prêt-à-porter lente-zomer 2024 show | DIOR BE",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/nl_be/beauty/page/make-up-look-dior-ready-to-wear-show.html",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S5",
+        "collection_id": null,
+        "title": "DIOR | Dior Galerie | FRANCE | Paris | 11 rue François Premier",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/fashion/stores/en_gb/france/paris/11-rue-fran%C3%A7ois-premier",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S6",
+        "collection_id": null,
+        "title": "DIOR | Dior Galerie | FRANCE | Paris | 11 rue François Premier",
+        "publisher": "Dior",
+        "url": "https://www.dior.com/fashion/stores/en_cz/france/paris/11-rue-fran%C3%A7ois-premier",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S7",
+        "collection_id": null,
+        "title": "AZZEDINE ALAÏA'S DIOR COLLECTION",
+        "publisher": "Dior",
+        "url": "https://www.galeriedior.com/en/events/the-azzedine-alaia-dior-collection",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S8",
+        "collection_id": null,
+        "title": "House of Dior - Dress - French - The Metropolitan Museum of Art",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/96340",
+        "publication_date": null,
+        "source_type": "museum",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S9",
+        "collection_id": null,
+        "title": "History",
+        "publisher": "Dior",
+        "url": "https://www.galeriedior.com/en/history",
+        "publication_date": null,
+        "source_type": "official",
+        "tier": 1,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S10",
+        "collection_id": null,
+        "title": "Jonathan Anderson Is “Moving the Heaviness of Heritage” at Dior | AnOther",
+        "publisher": "AnOther",
+        "url": "https://www.anothermag.com/fashion-beauty/17520/dior-jonathan-anderson-spring-summer-2027-review-paris-fashion-week",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S11",
+        "collection_id": null,
+        "title": "At Dior Spring 2027, Jonathan Anderson Presents a Garden of Floral Delights",
+        "publisher": "W Magazine",
+        "url": "https://www.wmagazine.com/fashion/dior-spring-2027-jonathan-anderson-runway-photos",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S12",
+        "collection_id": null,
+        "title": "Christian Dior by John Galliano: The greatest hits | Dazed",
+        "publisher": "Dazed",
+        "url": "https://www.dazeddigital.com/fashion/gallery/34621/0/christian-dior-by-john-galliano-the-greatest-hits",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S13",
+        "collection_id": null,
+        "title": "In conversation. Jonathan Anderson and Yorn Michaelsen. - Issue 25 - System Magazine",
+        "publisher": "System Magazine",
+        "url": "https://system-magazine.com/issues/issue-25/in-conversation-jonathan-anderson-yorn-michaelsen-olivier-flaviano",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S14",
+        "collection_id": null,
+        "title": "Jonathan Anderson (fashion designer)",
+        "publisher": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Jonathan_Anderson_(fashion_designer)",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S15",
+        "collection_id": null,
+        "title": "John Galliano | Dior, Met, Fashion, Maison Margiela, Clothing, Biography, & Facts",
+        "publisher": "britannica.com",
+        "url": "https://www.britannica.com/biography/John-Galliano",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S16",
+        "collection_id": null,
+        "title": "The Galliano Era: A Guide to John Galliano’s Legacy at Dior",
+        "publisher": "whatgoesaroundnyc.com",
+        "url": "https://www.whatgoesaroundnyc.com/en-us/blog-aguidetojohngallianoslegacyatdior.html",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S17",
+        "collection_id": null,
+        "title": "About Us",
+        "publisher": "jwanderson.com",
+        "url": "https://jwanderson.com/pages/about-us",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S18",
+        "collection_id": null,
+        "title": "Dior Doesn’t Belong to Jonathan Anderson",
+        "publisher": "thefashionnotebook.substack.com",
+        "url": "https://thefashionnotebook.substack.com/p/dior-doesnt-belong-to-jonathan-anderson",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S19",
+        "collection_id": null,
+        "title": "Dissecting the Genius of John Galliano | Handbags & Fashion | Sotheby’s",
+        "publisher": "sothebys.com",
+        "url": "https://www.sothebys.com/en/articles/designer-in-focus-dissecting-the-genius-of-john-galliano",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S20",
+        "collection_id": null,
+        "title": "Jonathan Anderson appointed new creative director of Dior Men.",
+        "publisher": "numero.com",
+        "url": "https://numero.com/en/fashion/who-is-jonathan-anderson-dior-mens-new-creative-director",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S21",
+        "collection_id": null,
+        "title": "Jonathan Anderson’s haute couture blossoms at Dior",
+        "publisher": "numero.com",
+        "url": "https://numero.com/en/fashion/fashion-week-en/jonathan-andersons-haute-couture-blossoms-at-dior",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S22",
+        "collection_id": null,
+        "title": "John Galliano Dior Collections, 1997–2011: Every Couture Show | Ayerhs",
+        "publisher": "ayerhsmagazine.com",
+        "url": "https://ayerhsmagazine.com/2026/11/09/john-galliano-dior-collections",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S23",
+        "collection_id": null,
+        "title": "Jonathan Anderson: Dior’s Visionary Creative Director Leading a New Fashion Era",
+        "publisher": "royalfashionpolice.substack.com",
+        "url": "https://royalfashionpolice.substack.com/p/jonathan-anderson-diors-visionary",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S24",
+        "collection_id": null,
+        "title": "John Galliano at Dior: The Theatrical Revolution of Fashion – MOVER MAGAZINE – INTERNATIONAL PRINT&DIGITAL MAGAZINE | Fashion | People| Culture | Events",
+        "publisher": "mover-magazine.com",
+        "url": "https://mover-magazine.com/fashion/john-galliano-at-dior-the-theatrical-revolution-of-fashion",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S25",
+        "collection_id": null,
+        "title": "Jonathan Anderson's Dior Haute Couture Debut at Musée Rodin",
+        "publisher": "galeriemagazine.com",
+        "url": "https://galeriemagazine.com/in-jonathan-andersons-dior-couture-debut-nature-is-high-art",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S26",
+        "collection_id": null,
+        "title": "Radical chic: Inside Jonathan Anderson’s modern vision for Dior - Vogue Scandinavia",
+        "publisher": "voguescandinavia.com",
+        "url": "https://www.voguescandinavia.com/articles/jonathan-anderson-dior-vision",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S27",
+        "collection_id": null,
+        "title": "Jonathan Anderson on Dior and Why ‘Quiet Luxury Is Like Carbon Monoxide’",
+        "publisher": "esquire.com",
+        "url": "https://www.esquire.com/style/mens-fashion/a70231174/jonathan-anderson-dior-interview-2026",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S28",
+        "collection_id": null,
+        "title": "John Galliano might be Balenciaga’s perfect new couturier",
+        "publisher": "noheelssociety.substack.com",
+        "url": "https://noheelssociety.substack.com/p/john-galliano-might-be-balenciagas",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S29",
+        "collection_id": null,
+        "title": "The Best of Dior 2025 Designs with Jonathan Anderson – Coco Approved Studio",
+        "publisher": "cocoapproved.com",
+        "url": "https://cocoapproved.com/blogs/style/dior-designs-under-jonathan-anderson-as-creative-director-2026-spring-summer-runway",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S30",
+        "collection_id": null,
+        "title": "Dior Bolt: A New Vision for the Modern Handbag by Jonathan Anderson | 3oud.com",
+        "publisher": "3oud.com",
+        "url": "https://www.3oud.com/en/posts/dior-bolt-a-new-vision-for-the-modern-handbag-by-jonathan-anderson",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S31",
+        "collection_id": null,
+        "title": "Jonathan Anderson’s Dior: Merging Raw Edge with Classicism",
+        "publisher": "lampoonmagazine.com",
+        "url": "https://lampoonmagazine.com/jonathan-anderson-dior-show-2025-men-roughness-classicism-dualism",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S32",
+        "collection_id": null,
+        "title": "John Galliano auctions, Price and Appraisal of collections",
+        "publisher": "penelopesauction.com",
+        "url": "https://www.penelopesauction.com/en/specialties/john-galliano-auctions-price-and-appraisal-of-the-dior-givenchy-and-margiela-collections-2",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S33",
+        "collection_id": null,
+        "title": "Paris Fashion Week: Jonathan Anderson's Dior Debut Review",
+        "publisher": "dianatsui.substack.com",
+        "url": "https://dianatsui.substack.com/p/paris-fashion-week-dior-review",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S34",
+        "collection_id": null,
+        "title": "Essay: John Galliano - Modernity and Spectacle | SHOWstudio",
+        "publisher": "showstudio.com",
+        "url": "https://www.showstudio.com/projects/past_present_couture/john_galliano_modernity_and_spectacle",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S35",
+        "collection_id": null,
+        "title": "John Galliano — Profile and career history | TheFashionDB",
+        "publisher": "thefashiondb.com",
+        "url": "https://thefashiondb.com/people/john-galliano",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S36",
+        "collection_id": null,
+        "title": "Jonathan Anderson presents debut collection for Di... - LVMH",
+        "publisher": "lvmh.com",
+        "url": "https://www.lvmh.com/en/news-lvmh/jonathan-anderson-presents-debut-collection-for-dior-at-mens-summer-2026-show",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S37",
+        "collection_id": null,
+        "title": "Jonathan Anderson Leads Dior Toward A New Chapter - Sharp Magazine",
+        "publisher": "sharpmagazine.com",
+        "url": "https://sharpmagazine.com/2025/10/14/jonathan-anderson-dior-new-chapter-savoir-faire",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S38",
+        "collection_id": null,
+        "title": "Jonathan Anderson’s debut womenswear show for Dior",
+        "publisher": "numero.com",
+        "url": "https://numero.com/en/fashion/fashion-week-en/dior-takeaways-from-jonathan-andersons-debut-womens-show",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S39",
+        "collection_id": null,
+        "title": "Bloomsbury Fashion Central",
+        "publisher": "bloomsburyfashioncentral.com",
+        "url": "https://www.bloomsburyfashioncentral.com/custom-browse?docid=JohnGalliano",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S40",
+        "collection_id": null,
+        "title": "The House of Dior: Seventy Years of Haute Couture - NGV",
+        "publisher": "ngv.vic.gov.au",
+        "url": "https://www.ngv.vic.gov.au/wp-content/uploads/2017/09/The-House-of-Dior-%E2%80%93-ArtworkLabels.pdf",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S41",
+        "collection_id": null,
+        "title": "THE NEW DIOR BY JONATHAN ANDERSON | OTTODISANPIETRO",
+        "publisher": "ottodisanpietro.com",
+        "url": "https://ottodisanpietro.com/blogs/editorial/the-new-dior-by-jonathan-anderson",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S42",
+        "collection_id": null,
+        "title": "We look back at 12 John Galliano legacy collections - RUSSH",
+        "publisher": "russh.com",
+        "url": "https://www.russh.com/john-galliano-best-collections-legacy",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S43",
+        "collection_id": null,
+        "title": "A Tour of Christian Dior: Designer of Dreams – Dr. Lizzie Rogers",
+        "publisher": "historylizzie.co.uk",
+        "url": "https://historylizzie.co.uk/2019/09/04/a-tour-of-christian-dior-designer-of-dreams",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S44",
+        "collection_id": null,
+        "title": "Jonathan Anderson's First Dior Couture Collection Is a Sculptural ...",
+        "publisher": "sidewalkhustle.com",
+        "url": "https://sidewalkhustle.com/jonathan-andersons-first-dior-couture-collection-is-a-sculptural-work-of-art",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S45",
+        "collection_id": null,
+        "title": "AMDmode - Dior Alps by Jonathan Anderson",
+        "publisher": "amdmode.com",
+        "url": "https://amdmode.com/Article/Dior-Alps-by-Jonathan-Anderson",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S46",
+        "collection_id": null,
+        "title": "John Galliano",
+        "publisher": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/John_Galliano",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      },
+      {
+        "source_id": "S47",
+        "collection_id": null,
+        "title": "Heritage in disguise: Jonathan Anderson plays with perception at Dior",
+        "publisher": "ee72.com",
+        "url": "https://ee72.com/heritage-in-disguise-jonathan-anderson-plays-with-perception-at-dior",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-08T07:59:57.658487Z"
+      }
+    ],
+    "context_sources": [],
+    "images": [
+      {
+        "image_id": "I1",
+        "collection_id": null,
+        "image_url": "https://img.businessoffashion.com/resizer/v2/YFRRWJF6J5DZBGYNHLAPRDMEGA.png?auth=6db2692ef4c835d8491dfdbe4ef01490d0e42b277bbc69d5e99e0b50bd7f9fd7&width=1440",
+        "source_url": "https://www.businessoffashion.com/articles/retail/zara-taps-john-galliano-to-design-seasonal-collections/",
+        "caption": "John Galliano — Zara Taps John Galliano to Design Seasonal Collections | BoF",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (The Business of Fashion) names John Galliano",
+        "subject": "John Galliano",
+        "target": "Dior · John Galliano",
+        "fallback_note": null,
+        "source_title": "Zara Taps John Galliano to Design Seasonal Collections | BoF",
+        "source_publisher": "The Business of Fashion",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I2",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/63108025af9bda83de929728/master/w_2560%2Cc_limit/00010h-hristian-dior-spring-2003-ready-to-wear-gisele-bundchen.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2003-ready-to-wear/christian-dior",
+        "caption": "Dior Spring/Summer 2003 — Christian Dior Spring 2003 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior Spring/Summer 2003",
+        "subject": "Dior Spring/Summer 2003",
+        "target": "Dior · John Galliano",
+        "fallback_note": null,
+        "source_title": "Christian Dior Spring 2003 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I3",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/63108029543b719723587023/master/w_2560%2Cc_limit/00050h-christian-dior-spring-2003-ready-to-wear-ai-tominaga.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2003-ready-to-wear/christian-dior",
+        "caption": "Dior Spring/Summer 2003 — Christian Dior Spring 2003 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior Spring/Summer 2003",
+        "subject": "Dior Spring/Summer 2003",
+        "target": "Dior · John Galliano",
+        "fallback_note": null,
+        "source_title": "Christian Dior Spring 2003 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I4",
+        "collection_id": null,
+        "image_url": "http://assets.vogue.com/photos/67b7627270d5e8d63eed7fc8/master/pass/JONATHANANDE-VOGUEB-20225-STORY.jpg",
+        "source_url": "https://www.vogue.com/article/who-is-the-next-jonathan-anderson",
+        "caption": "Jonathan Anderson — Who is the next Jonathan Anderson? | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Jonathan Anderson",
+        "subject": "Jonathan Anderson",
+        "target": "Dior · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Who is the next Jonathan Anderson? | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I5",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/69a7e5f9b22958e1d8d29394/master/w_1280%2Cc_limit/00001-christian-dior-fall-2026-ready-to-wear-credit-gorunway.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/christian-dior",
+        "caption": "Dior Spring/Summer 2026 — Christian Dior Spring 2026 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior Spring/Summer 2026",
+        "subject": "Dior Spring/Summer 2026",
+        "target": "Dior · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Christian Dior Spring 2026 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I6",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/68dd50fca33482233593a9e9/master/w_2560%2Cc_limit/00001-christian-dior-spring-2026-ready-to-wear-credit-gorunway.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2026-ready-to-wear/christian-dior/slideshow/collection",
+        "caption": "Dior Spring/Summer 2026 — Christian Dior Spring 2026 Ready-to-Wear Fashion Show | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior Spring/Summer 2026",
+        "subject": "Dior Spring/Summer 2026",
+        "target": "Dior · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Christian Dior Spring 2026 Ready-to-Wear Fashion Show | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I7",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/69779a0ca205e0602e471132/master/w_1280%2Cc_limit/00001-christian-dior-spring-2026-couture-credit-gorunway.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/spring-2026-couture/christian-dior",
+        "caption": "Dior Spring/Summer 2026 — Christian Dior Spring 2026 Couture Collection | Vogue",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name SS 2026",
+        "subject": "Dior Spring/Summer 2026",
+        "target": "Dior · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Christian Dior Spring 2026 Couture Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I8",
+        "collection_id": null,
+        "image_url": "https://images.prismic.io/lvmh-com/aN_FF55xUNkB1csT_CoverSite.jpg?auto=format,compress",
+        "source_url": "https://www.lvmh.com/en/news-lvmh/heritage-in-motion-at-dior-spring-summer-2026-womens-ready-to-wear-show",
+        "caption": "Dior Spring/Summer 2026 — Heritage in motion at Dior Spring-Summer 2026 Wome... - LVMH",
+        "verification_status": "unverified",
+        "verification_reason": "source page is tier 3 (lvmh.com)",
+        "subject": "Dior Spring/Summer 2026",
+        "target": "Dior · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Heritage in motion at Dior Spring-Summer 2026 Wome... - LVMH",
+        "source_publisher": "lvmh.com",
+        "source_tier": 3
+      },
+      {
+        "image_id": "I9",
+        "collection_id": null,
+        "image_url": "https://wwd.com/wp-content/uploads/2026/01/christian-dior-spring-2026-rtw-hc-r-gg-0002.jpg",
+        "source_url": "https://wwd.com/runway/spring-couture-2026/paris/christian-dior/review/",
+        "caption": "Dior Spring/Summer 2026 — Dior Couture Spring 2026 Runway, Fashion Show & Collection Review",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name SS 2026",
+        "subject": "Dior Spring/Summer 2026",
+        "target": "Dior · Jonathan Anderson",
+        "fallback_note": null,
+        "source_title": "Dior Couture Spring 2026 Runway, Fashion Show & Collection Review",
+        "source_publisher": "WWD",
+        "source_tier": 1
+      }
+    ],
+    "gaps_and_conflicts": [
+      "Comparison — left out, not enough sourced material on every side: Color palette, Craftsmanship."
+    ],
+    "errors": []
+  }
+}

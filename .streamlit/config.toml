@@ -1,0 +1,60 @@
+# Streamlit theme in the language of report design B: white paper, black rules, one magenta accent,
+# square corners, the same bundled OFL fonts as the PDF (served from static/fonts/).
+
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#d1006b"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f4f4"
+textColor = "#111111"
+linkColor = "#d1006b"
+borderColor = "#111111"
+showWidgetBorder = true
+baseRadius = "none"
+font = "Barlow, sans-serif"
+headingFont = "Barlow Condensed, sans-serif"
+
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/fonts/barlow/Barlow-Regular.ttf"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/fonts/barlow/Barlow-Medium.ttf"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/fonts/barlow/Barlow-SemiBold.ttf"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/fonts/barlow/Barlow-Bold.ttf"
+weight = 700
+
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/fonts/barlow/Barlow-Italic.ttf"
+weight = 400
+style = "italic"
+
+[[theme.fontFaces]]
+family = "Barlow Condensed"
+url = "app/static/fonts/barlowcondensed/BarlowCondensed-ExtraBold.ttf"
+weight = 800
+
+[[theme.fontFaces]]
+family = "Barlow Condensed"
+url = "app/static/fonts/barlowcondensed/BarlowCondensed-Black.ttf"
+weight = 900
+
+[theme.sidebar]
+backgroundColor = "#f4f4f4"

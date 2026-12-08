@@ -1,0 +1,466 @@
+{
+  "key": "1ae1b8c37d7482f7",
+  "label": "Dior Fall/Winter 2007",
+  "saved_at": "2026-12-04T13:03:11.074651Z",
+  "query": {
+    "raw_query": "Dior Fall/Winter 2007",
+    "intent": "collection",
+    "targets": [
+      {
+        "brand": "Dior",
+        "director": null,
+        "season_type": "FW",
+        "season_candidates": [],
+        "season_year": 2007,
+        "line": "womenswear_rtw",
+        "collection_name": null,
+        "year_from": null,
+        "year_to": null,
+        "resolved_director_ids": [
+          "john-galliano"
+        ],
+        "resolution_outcome": "resolved",
+        "resolution_notes": [
+          "John Galliano (creative_director) inferred from seed tenure for womenswear_rtw FW 2007",
+          "other lines that season: menswear (FW 2007): Hedi Slimane"
+        ]
+      }
+    ],
+    "topic": null,
+    "comparison_axes": [],
+    "as_of_date": "2026-12-04",
+    "season_context": null,
+    "parse_notes": []
+  },
+  "report": {
+    "title": "Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+    "intent": "collection",
+    "header": {
+      "kind_label": "Collection report",
+      "headline": "Dior",
+      "subtitle": "Fall/Winter 2007",
+      "status": null,
+      "status_note": null,
+      "context_label": null,
+      "context_values": [],
+      "key_facts": [
+        {
+          "label": "House",
+          "value": "Dior",
+          "source_ids": []
+        },
+        {
+          "label": "Line",
+          "value": "Womenswear ready-to-wear",
+          "source_ids": []
+        },
+        {
+          "label": "Creative director",
+          "value": "John Galliano",
+          "source_ids": []
+        },
+        {
+          "label": "Venue",
+          "value": "Paris",
+          "source_ids": [
+            "S3"
+          ]
+        }
+      ],
+      "timeline": [],
+      "tenures": [],
+      "sides": [],
+      "uneven": false
+    },
+    "raw_query": "Dior Fall/Winter 2007",
+    "as_of_date": "2026-12-04",
+    "notices": [],
+    "sections": [
+      {
+        "title": "Collection Overview",
+        "claims": [
+          {
+            "text": "Dior’s fall-winter 2007 ready-to-wear collection was presented under John Galliano’s artistic direction.",
+            "kind": "fact",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "The collection was referred to as “Fur and Pleats.”",
+            "kind": "fact",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "The source material places the collection in 2007 and identifies it as fall-winter ready-to-wear.",
+            "kind": "fact",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Getty Images captions identify looks from Christian Dior’s fall-winter 2007 ready-to-wear show in Paris.",
+            "kind": "fact",
+            "source_ids": [
+              "S3"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Historical Context",
+        "claims": [
+          {
+            "text": "John Galliano (creative director) inferred from seed tenure for womenswear ready-to-wear FW 2007.",
+            "kind": "fact",
+            "source_ids": [
+              "S9"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "Other lines that season: menswear (FW 2007): Hedi Slimane.",
+            "kind": "fact",
+            "source_ids": [
+              "S9"
+            ],
+            "status": "verified",
+            "origin": "seed",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "At the time, Dior’s womenswear ready-to-wear was designed by John Galliano.",
+            "kind": "fact",
+            "source_ids": [
+              "S1",
+              "S3"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Creative Direction",
+        "claims": [
+          {
+            "text": "The collection’s title suggests a focus on fur and pleating.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": "critic",
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Design Language",
+        "claims": [
+          {
+            "text": "The collection included pieces described as a jacket, ensemble, skirt, dress, and earrings within the “Fur and Pleats” line.",
+            "kind": "fact",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          },
+          {
+            "text": "The source material mentions a green silk pleated skirt and a jacket with fox-fur collar and matching pockets.",
+            "kind": "fact",
+            "source_ids": [
+              "S1"
+            ],
+            "status": "unverified",
+            "origin": "web",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Visual Research",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Critical Analysis",
+        "claims": [],
+        "analysis": [
+          {
+            "text": "The available claims frame this as Dior’s fall-winter 2007 womenswear ready-to-wear collection under John Galliano, with multiple tenure and overview claims aligning on his responsibility for the line in that season. The collection’s reported label, “Fur and Pleats,” and the cited garment examples point to a narrowly signposted design emphasis on pleating and fur-trimmed elements rather than a broader documented concept. Because the evidence here is sparse and largely unverified, the interpretation is limited to the naming and item-level descriptions that recur across the claims.",
+            "kind": "interpretation",
+            "source_ids": [
+              "S9",
+              "S1",
+              "S3"
+            ],
+            "status": "unverified",
+            "origin": "ai",
+            "attribution": null,
+            "notes": []
+          }
+        ],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "Gaps & Conflicts",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      },
+      {
+        "title": "References",
+        "claims": [],
+        "analysis": [],
+        "subsections": [],
+        "note": null
+      }
+    ],
+    "comparison": null,
+    "sources": [
+      {
+        "source_id": "S1",
+        "collection_id": null,
+        "title": "John Galliano For Dior Fall Winter 2007 - 16 For Sale on 1stDibs | dior fw 2007",
+        "publisher": "1stdibs.com",
+        "url": "https://www.1stdibs.com/buy/john-galliano-for-dior-fall-winter-2007",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:02:58.674183Z"
+      },
+      {
+        "source_id": "S2",
+        "collection_id": null,
+        "title": "566 Paris Fashion Week Fall Winter 2007 John Galliano Runway Stock Photos and High-Res Images - Getty Images",
+        "publisher": "gettyimages.com",
+        "url": "https://www.gettyimages.com/photos/paris-fashion-week-fall-winter-2007-john-galliano-runway",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:02:58.674183Z"
+      },
+      {
+        "source_id": "S3",
+        "collection_id": null,
+        "title": "2,508 Christian Dior Fall 2007 Stock Photos and High-Res Images - Getty Images",
+        "publisher": "gettyimages.com",
+        "url": "https://www.gettyimages.com/photos/christian-dior-fall-2007",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:02:58.674183Z"
+      },
+      {
+        "source_id": "S9",
+        "collection_id": null,
+        "title": "Curated tenure data source",
+        "publisher": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/John_Galliano",
+        "publication_date": null,
+        "source_type": "seed",
+        "tier": 3,
+        "retrieved_at": "2026-11-30T00:00:00Z"
+      }
+    ],
+    "context_sources": [
+      {
+        "source_id": "S4",
+        "collection_id": null,
+        "title": "Pat McGrath's Most Memorable Runway Makeup Looks Ever",
+        "publisher": "W Magazine",
+        "url": "https://www.wmagazine.com/beauty/pat-mcgrath-best-runway-makeup-john-galliano-dior-margiela",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-04T13:02:58.674183Z"
+      },
+      {
+        "source_id": "S5",
+        "collection_id": null,
+        "title": "Birthday bash for 60 years of Dior couture at Versailles",
+        "publisher": "FashionNetwork",
+        "url": "https://ww.fashionnetwork.com/news/Birthday-bash-for-60-years-of-dior-couture-at-versailles,19331.html",
+        "publication_date": null,
+        "source_type": "press",
+        "tier": 2,
+        "retrieved_at": "2026-12-04T13:02:58.674183Z"
+      },
+      {
+        "source_id": "S6",
+        "collection_id": null,
+        "title": "Dior's 'New Look'",
+        "publisher": "cbsnews.com",
+        "url": "https://www.cbsnews.com/pictures/diors-new-look",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:02:58.674183Z"
+      },
+      {
+        "source_id": "S7",
+        "collection_id": null,
+        "title": "Untitled Document",
+        "publisher": "thefashioniste.com",
+        "url": "https://www.thefashioniste.com/56.html",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:02:58.674183Z"
+      },
+      {
+        "source_id": "S8",
+        "collection_id": null,
+        "title": "Christian Dior 2007 collections videos | I want - I got",
+        "publisher": "iwantigot.geekigirl.com",
+        "url": "https://iwantigot.geekigirl.com/2007/03/christian-dior-2007-collections-videos",
+        "publication_date": null,
+        "source_type": "web",
+        "tier": 3,
+        "retrieved_at": "2026-12-04T13:02:58.674183Z"
+      }
+    ],
+    "images": [
+      {
+        "image_id": "I1",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/5ddd892f55ab3c0008807c11/master/w_1280%2Cc_limit/nina-ricci-fall-2007-ready-to-wear-00010h.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2007-ready-to-wear/christian-dior",
+        "caption": "Dior · Fall/Winter 2007 · womenswear ready-to-wear — Christian Dior Fall 2007 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "subject": "Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "target": "Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall 2007 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I2",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/55c6517a08298d8be2225e57/16:9/pass/00010m.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2007-ready-to-wear/christian-dior/slideshow/collection",
+        "caption": "Dior · Fall/Winter 2007 · womenswear ready-to-wear — Christian Dior Fall 2007 Ready-to-Wear Fashion Show | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "subject": "Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "target": "Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall 2007 Ready-to-Wear Fashion Show | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I3",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/55c6517a08298d8be2225e58/master/w_2560%2Cc_limit/00020m.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2007-ready-to-wear/christian-dior/slideshow/collection",
+        "caption": "Dior · Fall/Winter 2007 · womenswear ready-to-wear — Christian Dior Fall 2007 Ready-to-Wear Fashion Show | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "subject": "Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "target": "Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall 2007 Ready-to-Wear Fashion Show | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I4",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/55c6517a08298d8be2225e5b/master/w_2560%2Cc_limit/00050m.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2007-ready-to-wear/christian-dior",
+        "caption": "Dior · Fall/Winter 2007 · womenswear ready-to-wear — Christian Dior Fall 2007 Ready-to-Wear Collection | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "subject": "Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "target": "Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall 2007 Ready-to-Wear Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I5",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/55c6517a08298d8be2225e94/master/w_2560%2Cc_limit/00010m.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2007-ready-to-wear/christian-dior/slideshow/collection",
+        "caption": "Dior · Fall/Winter 2007 · womenswear ready-to-wear — Christian Dior Fall 2007 Ready-to-Wear Fashion Show | Vogue",
+        "verification_status": "verified",
+        "verification_reason": "tier-1 page (Vogue) names Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "subject": "Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "target": "Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall 2007 Ready-to-Wear Fashion Show | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      },
+      {
+        "image_id": "I6",
+        "collection_id": null,
+        "image_url": "https://assets.vogue.com/photos/55c6517e08298d8be222a079/master/w_2560%2Cc_limit/29m.jpg",
+        "source_url": "https://www.vogue.com/fashion-shows/fall-2007-couture/christian-dior",
+        "caption": "Dior · Fall/Winter 2007 · womenswear ready-to-wear — Christian Dior Fall 2007 Couture Collection | Vogue",
+        "verification_status": "unverified",
+        "verification_reason": "source page does not name FW 2007",
+        "subject": "Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "target": "Dior · Fall/Winter 2007 · womenswear ready-to-wear",
+        "fallback_note": null,
+        "source_title": "Christian Dior Fall 2007 Couture Collection | Vogue",
+        "source_publisher": "Vogue",
+        "source_tier": 1
+      }
+    ],
+    "gaps_and_conflicts": [
+      "Dior FW 2007 (womenswear ready-to-wear) — John Galliano: tier-3 sources only; facts would be unverified; 5 more shown as context only (season unconfirmed)."
+    ],
+    "errors": []
+  }
+}
