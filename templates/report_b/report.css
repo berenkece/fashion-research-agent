@@ -159,8 +159,7 @@ sup.cite { color: var(--accent); font-weight: 700; font-size: 8.5pt; line-height
 .seed-tag, .view-tag { font: 600 8.5pt var(--body); letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
 .view { color: #222; }
 
-.ai { font-family: var(--serif); font-style: italic; font-size: 17pt; line-height: 1.25; margin: 2pt 0 8pt; }
-.ai.long { font-size: 13.5pt; line-height: 1.35; }  /* long interpretations stay readable, not a wall */
+.ai { font-family: var(--serif); font-style: italic; font-size: 12pt; line-height: 1.4; margin: 2pt 0 8pt; }  /* reads as large as the 10.5pt body */
 .ai-basis { font-size: 8.5pt; color: var(--muted); margin: -4pt 0 8pt; }
 
 .columns { display: flex; gap: 0; }

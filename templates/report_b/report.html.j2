@@ -18,7 +18,7 @@
 {%- macro claims_block(section) -%}
 {%- for claim in section.claims %}<p>{{ claim_text(claim) }}</p>{% endfor -%}
 {%- for claim in section.analysis -%}
-<p class="ai{% if claim.text | length > 280 %} long{% endif %}">{{ claim.text }}</p>
+<p class="ai">{{ claim.text }}</p>
 {%- if claim.source_ids %}<p class="ai-basis">AI interpretation, based on {% for i in claim.source_ids %}[{{ i }}]{% endfor %}</p>{% endif -%}
 {%- endfor -%}
 {%- endmacro -%}
